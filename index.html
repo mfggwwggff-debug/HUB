@@ -371,7 +371,10 @@ const DEF = {
 };
 let C = Object.assign({}, DEF, store.get("cfg", {}));
 const save = () => store.set("cfg", C);
-const APP = () => (C.app || (location.hostname.endsWith("github.io") ? location.origin + "/mfggwwggff-HorairesBUS/" : "https://mfggwwggff-debug.github.io/mfggwwggff-HorairesBUS/")).replace(/\/?$/, "/");
+let BASE = "";
+const slash = (u) => u.replace(/\/?$/, "/");
+const APP_CANDIDATES = () => [...new Set([C.app && slash(C.app), location.hostname.endsWith("github.io") && location.origin + "/mfggwwggff-HorairesBUS/", location.hostname.endsWith("github.io") && location.origin + "/mfggwwggff-horairesbus/", "https://mfggwwggff-debug.github.io/mfggwwggff-HorairesBUS/"].filter(Boolean))];
+const APP = () => BASE || APP_CANDIDATES()[0];
 
 /* ================= thème ================= */
 function applyTheme() {
@@ -438,10 +441,12 @@ let net = null, NETERR = "", LOGOS = {}, RT = { ok: false, at: 0, feed: null, n:
 const loadScript = (src) => new Promise((ok, ko) => { const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => ko(new Error("script " + src)); document.head.appendChild(s); });
 async function loadNet() {
   try {
-    const base = APP();
+    let html = "", base = "";
+    for (const b of APP_CANDIDATES()) { try { const r = await fetch(b + "index.html", { cache: "no-cache" }); if (r.ok) { html = await r.text(); base = b; break; } } catch (e) {} }
+    if (!base) throw new Error("appli horaires injoignable");
+    BASE = base; loadTrafic(); loadPlans();
     await loadScript(base + "build/engine.js");
     await loadScript(base + "build/rt.js");
-    const html = await (await fetch(base + "index.html", { cache: "no-cache" })).text();
     const m = html.match(/<script[^>]*id="gtfs"[^>]*>([\s\S]*?)<\/script>/);
     if (!m) throw new Error("horaires introuvables");
     net = makeNet(JSON.parse(m[1]));
@@ -927,7 +932,7 @@ $("#start").addEventListener("click", async () => {
 if (/[?&]go=1/.test(location.search)) $("#start").hidden = true;
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
-loadNet(); loadWx(); loadTrafic(); loadPlans(); loadActu();
+loadNet(); loadWx(); loadActu();
 setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
 window.addEventListener("resize", () => { if (VIEW === "plans" && PL.fit) fitPlan(); });
 window.__hub = { C, go, showVeille, showNuit, openDepart, nextBuses, net: () => net, RT: () => RT };
