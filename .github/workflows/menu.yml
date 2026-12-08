@@ -1,0 +1,23 @@
+name: Menus Resto U
+on:
+  schedule:
+    - cron: "17 5,9,14 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  menu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/menu.py
+      - name: Publier si changement
+        run: |
+          git config user.name "hub-bot"
+          git config user.email "hub-bot@users.noreply.github.com"
+          git add menu.json
+          git diff --cached --quiet || (git commit -m "Menus Resto U : mise à jour" && git pull --rebase -q && git push)

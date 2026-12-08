@@ -1,0 +1,283 @@
+{
+ "at": "2026-12-08T19:40:18+00:00",
+ "resto": {
+  "id": "r103",
+  "name": "Resto U' Moulin de la Housse",
+  "hours": "11h30 - 13h45",
+  "addr": "4 chemin des Rouliers, 51100 Reims"
+ },
+ "days": [
+  {
+   "date": "2026-12-08",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Potage",
+        "Haricots verts en vinaigrette",
+        "Taboulé maison"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Veggie gnocchis pois chiches",
+        "Boulette d'agneau sauce tomate",
+        "Poisson à la bordelaise",
+        "Purée de carottes",
+        "Julienne de légumes"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Potage",
+        "Haricots verts en vinaigrette",
+        "Taboulé maison"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Mousse au chocolat blanc",
+        "Flan caramel",
+        "Cocktail de fruits"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Pâtes sauce grand-mère",
+        "Pâtes sauce gorgonzola",
+        "Pâtes sauce kebab"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Mousse au chocolat blanc",
+        "Flan caramel",
+        "Cocktail de fruits"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Blé méditerranéen",
+        "Céleri rémoulade",
+        "Farfalle au thon"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Tacos de haricots rouges",
+        "Salade mélangée",
+        "Cordon bleu vg",
+        "Escalope de dinde à la viennoise",
+        "Coquillettes",
+        "Salsifis persillés"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Blé méditerranéen",
+        "Céleri rémoulade",
+        "Farfalle au thon"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Entremet à la vanille",
+        "Fromage blanc méli mélo",
+        "Yaourt brassé aux fruits"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Tacos de haricots rouges",
+        "Salade mélangée",
+        "Calamars frits sauce aïoli",
+        "Nuggets de poulet",
+        "Pâtes"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Entremet à la vanille",
+        "Fromage blanc méli mélo",
+        "Yaourt brassé aux fruits"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-10",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Potage",
+        "Maïs en salade",
+        "Lentilles marocaines"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Aiguillette panée blé emmental",
+        "Poisson",
+        "Cuisse de poulet",
+        "Flageolets",
+        "Carottes duo"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Potage",
+        "Maïs en salade",
+        "Lentilles marocaines"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Crème au chocolat",
+        "Mousse de noix de coco",
+        "Compote"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Pâtes sauce dinde curry",
+        "Pâtes sauce provençale"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Crème au chocolat",
+        "Mousse de noix de coco",
+        "Compote"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Potage",
+        "Torsades au pesto",
+        "Tarte aux légumes"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Cordon bleu tomaté vg",
+        "Colin pané",
+        "Cervelas d'Alsace",
+        "Haricots verts",
+        "Pâtes spaghettis"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Potage",
+        "Torsades au pesto",
+        "Tarte aux légumes"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Donut nature",
+        "Compote",
+        "Fruit"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Pâtes à la carbonara",
+        "Pâtes à la mexicaine"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Donut nature",
+        "Compote",
+        "Fruit"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-21",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [],
+     "msg": "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+    }
+   ]
+  }
+ ],
+ "source": "CNOUS · data.gouv.fr (Licence Ouverte)"
+}
