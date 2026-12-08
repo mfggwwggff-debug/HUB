@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr" data-theme="givre" data-mode="light">
 <head>
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -574,7 +575,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.0 · 8 déc. 2026";
+const VERSION = "V2.1 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -1569,7 +1570,7 @@ $("#rg-body").addEventListener("click", (e) => {
     if (k === "son") chime();
     if (k === "veille") showVeille(); if (k === "nuit") showNuit();
     if (k === "alerte") alertBig("Pars maintenant", `${C.line} à ${C.stop} dans 5 min`, "bus", `<button class="btn pri" data-close>J'y vais</button>`);
-    if (k === "reload") location.reload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
+    if (k === "reload") hardReload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
 });
 let resetArm = 0; function confirmReset() { if (Date.now() - resetArm < 4000) return true; resetArm = Date.now(); toast("Touche encore pour tout remettre à zéro", "x"); return false; }
 $("#rg-body").addEventListener("change", async (e) => { if (e.target.id === "rg-bgfile" && e.target.files[0]) { if (C.theme !== "givre") C.theme = "givre"; await setBgPhoto(e.target.files[0]); applyTheme(); renderReglages(); return; } const k = e.target.dataset.in; if (!k) return; C[k] = typeof DEF[k] === "number" ? +e.target.value || DEF[k] : e.target.value; save(); applyTheme(); if (k === "scenes") renderAccueil(); });
@@ -1586,10 +1587,22 @@ function render(v) {
 let lastMin = -1;
 setInterval(() => {
   const p = paris();
-  if (p.min !== lastMin) { lastMin = p.min; applyTheme(); remTick(); if (VIEW !== "reglages" && VIEW !== "transports") render(VIEW); veilleTick(); sleepTick(); if (p.h === 3 && p.m === 30) location.reload(); }
+  if (p.min !== lastMin) { lastMin = p.min; applyTheme(); remTick(); if (VIEW !== "reglages" && VIEW !== "transports") render(VIEW); veilleTick(); sleepTick(); if (p.h === 3 && p.m === 30) hardReload(); if (p.m % 5 === 0) checkUpdate(); }
   else if (p.s % 15 === 0) { if (["accueil", "transports"].includes(VIEW)) render(VIEW); departTick(); }
   rotateTick();
 }, 1000);
+// mise à jour automatique : toutes les 5 min, le hub regarde si une nouvelle version est publiée et se recharge
+// (rechargement forcé, sans passer par le cache de Safari)
+function hardReload() { location.replace(location.pathname + "?r=" + Date.now() + location.search.replace(/^\?/, "&").replace(/&?r=\d+/, "") + location.hash); }
+async function checkUpdate() {
+  try {
+    const t = await (await fetch(location.pathname + "?check=" + Date.now(), { cache: "no-store" })).text();
+    const m = t.match(/const VERSION = "([^"]+)"/);
+    if (m && m[1] !== VERSION && !EDIT) { toast("Nouvelle version du hub : " + m[1], "rot"); setTimeout(hardReload, 2500); }
+  } catch (e) {}
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
+setTimeout(checkUpdate, 8000);
 document.addEventListener("pointerdown", () => userTouch(), { passive: true });
 let WL = null;
 async function keepAwake() { try { if ("wakeLock" in navigator) WL = await navigator.wakeLock.request("screen"); } catch (e) {} }
