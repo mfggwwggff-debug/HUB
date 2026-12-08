@@ -470,6 +470,19 @@ html[data-theme=givre][data-mode=light] .pg .card,html[data-theme=givre][data-mo
 #nuit .sub{display:flex;gap:22px;margin-top:26px;font-size:22px;color:#d9473a;align-items:center}
 #nuit .sub span{display:inline-flex;align-items:center;gap:8px}
 #off{background:#000;cursor:pointer}
+#lune{background:#000;color:#f6dfb8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:Manrope,sans-serif;cursor:pointer;overflow:hidden;animation:lu-out 1.4s ease-in var(--fin,8600ms) both}
+#lune .lu-sky{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,#151a33 0,#07080f 55%,#000 100%);animation:lu-fade 2s ease both}
+#lune .lu-sky i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;animation:lu-tw 2.6s ease-in-out infinite both}
+#lune .lu-moon{position:relative;width:min(30vh,220px);height:min(30vh,220px);filter:drop-shadow(0 0 28px rgba(255,214,150,.45));animation:lu-rise 2.6s cubic-bezier(.2,.8,.2,1) both}
+#lune .lu-cut{animation:lu-crois 3.2s cubic-bezier(.3,.7,.2,1) .4s both}
+#lune .lu-txt{position:relative;font-size:min(9vw,74px);font-weight:200;letter-spacing:-.03em;animation:lu-txt 1.6s ease 1s both}
+#lune .lu-sub{position:relative;font-size:16px;color:#9a8a75;animation:lu-txt 1.6s ease 1.8s both}
+@keyframes lu-fade{from{opacity:0}}
+@keyframes lu-rise{from{opacity:0;transform:translateY(60px) scale(.8)}}
+@keyframes lu-crois{from{transform:translate(80px,40px)}}
+@keyframes lu-txt{from{opacity:0;transform:translateY(14px);filter:blur(6px)}}
+@keyframes lu-tw{0%,100%{opacity:.15}50%{opacity:.9}}
+@keyframes lu-out{to{opacity:0}}
 #modal{background:rgba(5,8,14,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:30px}
 html[data-theme=givre] #modal .box{background:var(--bg)}
 #modal .box{width:min(620px,100%);max-height:100%;overflow:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:12px;padding:32px}
@@ -650,7 +663,6 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     <section class="view" id="v-maison" data-v="maison">
       <div class="head"><h1 class="h1">Maison</h1><span class="small" style="margin-left:auto">Scènes et appareils via Raccourcis · état réel avec Home Assistant (phase 2)</span></div>
       <div class="tiles scroll" id="mai-tiles"></div>
-      <div class="card row" style="flex-wrap:wrap" id="mai-clim"></div>
     </section>
 
     <section class="view" id="v-transports" data-v="transports">
@@ -740,6 +752,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 <div class="ov" id="veille" hidden></div>
 <div class="ov" id="nuit" hidden><div id="nu-time"></div><div class="sub" id="nu-sub"></div><div style="position:absolute;bottom:30px;font-size:14px;color:#d9473a">Rouge seulement · touchez pour revenir</div></div>
 <div class="ov" id="off" hidden></div>
+<div class="ov" id="lune" hidden></div>
 <div class="ov" id="modal" hidden><div class="hero box" id="modal-box"></div></div>
 <div class="ov" id="start"><div class="lg"><svg class="i"><use href="#i-home"/></svg></div><h1 class="h1" style="font-size:40px">Hub maison</h1><p class="dim" style="max-width:480px;margin:0">Touchez l'écran pour démarrer : bips d'alerte, écran toujours allumé et caméra (si elle est activée dans Rotation et capteurs).</p><p class="small" id="st-load">Chargement des horaires…</p></div>
 <div class="ov" id="intro" hidden><div class="st"></div><div class="skip">Touchez pour passer</div></div>
@@ -758,8 +771,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.7.1 · 8 déc. 2026";
-const NOTES = ["Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V2.8 · 8 déc. 2026";
+const NOTES = ["Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -773,8 +786,8 @@ const inWindow = (t, a, b) => (a <= b ? t >= a && t < b : t >= a || t < b);
 const DEF = {
   theme: "givre", mode: "auto", darkFrom: "19:00", darkTo: "07:30",
   app: "", stop: "Strasbourg", line: "U3", head: "Maurencienne", walk: 4,
-  scenes: "Salon | Salon allumé | canape\nTout éteindre | Salon éteint | eteint\nCinéma | Mode cinéma | tv\nNuit | Bonne nuit | nuit\nJe pars | Je pars | depart\nCuisine | Cuisine | cuisine",
-  clim: "Clim froid | Clim froid\nClim chaud | Clim chaud\nClim arrêt | Clim arret",
+  scenes: "Bonjour | Bonjour ! | soleil\nChill | Chill | canape\nBonsoir | Bonsoir ! | lampe\nTout éteindre | Tout éteindre | eteint\nBonne nuit | Sleep | nuit",
+  sleepSc: "Sleep",
   rem: "22:30 | 0-6 | Il est tard, mode nuit conseillé",
   departAlert: true, departFrom: "07:30", departTo: "08:30", departDays: "1-5",
   rot: ["accueil", "transports", "meteo", "trafic"], rotAfter: 2, rotSec: 30,
@@ -861,7 +874,7 @@ function moTo(el, kf, opt = SPRING) {
 /* ================= modules et navigation ================= */
 const MODS = {
   accueil: { n: "Accueil", i: "home", d: "Heure, bus, météo, scènes" },
-  maison: { n: "Maison", i: "sofa", d: "Scènes et clim via Raccourcis" },
+  maison: { n: "Maison", i: "sofa", d: "Scènes via Raccourcis" },
   transports: { n: "Transports", i: "bus", d: "Prochains passages, ligne et direction" },
   meteo: { n: "Météo", i: "cloudsun", d: "Maintenant, cette nuit, 7 jours" },
   actu: { n: "Actu", i: "news", d: "Titres des flux RSS" },
@@ -932,12 +945,13 @@ function chime(kind = "info") {
   notes.forEach((f, i) => { const o = AC.createOscillator(), g = AC.createGain(); o.type = "sine"; o.frequency.value = f; g.gain.setValueAtTime(0, t + i * .18); g.gain.linearRampToValueAtTime(.25, t + i * .18 + .02); g.gain.exponentialRampToValueAtTime(.001, t + i * .18 + .5); o.connect(g).connect(AC.destination); o.start(t + i * .18); o.stop(t + i * .18 + .55); });
 }
 let tT = 0;
-function toast(msg, icon = "bell") { const t = $("#toast"); t.innerHTML = ic(icon) + `<span>${esc(msg)}</span>`; t.classList.add("on"); clearTimeout(tT); tT = setTimeout(() => t.classList.remove("on"), 5500); }
+function toast(msg, icon = "bell") { if (typeof seqOn === "function" && seqOn()) return; const t = $("#toast"); t.innerHTML = ic(icon) + `<span>${esc(msg)}</span>`; t.classList.add("on"); clearTimeout(tT); tT = setTimeout(() => t.classList.remove("on"), 5500); }
 let modalT = 0;
-function modal(html, ms = 60000) { $("#modal-box").innerHTML = html; const was = $("#modal").hidden; $("#modal").hidden = false; if (MO && was) { $("#modal-box").style.animation = "none"; moTo($("#modal-box"), { opacity: [0, 1], transform: ["translateY(28px) scale(.92)", "translateY(0px) scale(1)"] }, { type: "spring", stiffness: 380, damping: 26 }); } clearTimeout(modalT); if (ms) modalT = setTimeout(closeModal, ms); }
+function modal(html, ms = 60000) { if (seqOn()) return; $("#modal-box").innerHTML = html; const was = $("#modal").hidden; $("#modal").hidden = false; if (MO && was) { $("#modal-box").style.animation = "none"; moTo($("#modal-box"), { opacity: [0, 1], transform: ["translateY(28px) scale(.92)", "translateY(0px) scale(1)"] }, { type: "spring", stiffness: 380, damping: 26 }); } clearTimeout(modalT); if (ms) modalT = setTimeout(closeModal, ms); }
 function closeModal() { $("#modal").hidden = true; clearTimeout(modalT); }
 $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal" || e.target.closest("[data-close]")) closeModal(); });
 function alertBig(title, sub, icon = "bell", buttons = "") {
+  if (seqOn()) return;
   wake("alerte");
   modal(`<span style="width:96px;height:96px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:46px">${ic(icon)}</span><div style="font-size:50px;font-weight:600;line-height:1.05;letter-spacing:-.04em">${esc(title)}</div><div class="dim" style="font-size:18px">${esc(sub)}</div><div class="row" style="gap:10px;margin-top:14px">${buttons || '<button class="btn pri" data-close>OK</button>'}</div>`);
   chime("alert");
@@ -1035,7 +1049,7 @@ function lineDirsAt(stopName) {
 function fillStops() { $("#tr-stops").innerHTML = net.P.map((p) => `<option value="${esc(p[0])}">`).join(""); }
 
 /* ================= accueil ================= */
-const SCN_IC = { canape: "sofa", lampe: "bulb", eteint: "bulboff", tv: "tv", nuit: "moon", depart: "door", cuisine: "cook", clim: "flake", chaud: "flame", arret: "power", maison: "home" };
+const SCN_IC = { soleil: "sun", canape: "sofa", lampe: "bulb", eteint: "bulboff", tv: "tv", nuit: "moon", depart: "door", cuisine: "cook", clim: "flake", chaud: "flame", arret: "power", maison: "home" };
 const guessIc = (l) => { const q = norm(l); return /\boff\b|etein/.test(q) ? "bulboff" : /cine|film|tv|tele/.test(q) ? "tv" : /nuit|dodo|couch/.test(q) ? "moon" : /depart|pars|sortie/.test(q) ? "door" : /cuisin|repas/.test(q) ? "cook" : /clim|froid/.test(q) ? "flake" : /chaud/.test(q) ? "flame" : /arret/.test(q) ? "power" : /\bon\b|allum|lumiere|lampe/.test(q) ? "bulb" : /salon|sejour/.test(q) ? "sofa" : "home"; };
 const parseList = (txt) => String(txt || "").split("\n").map((l) => l.split("|").map((s) => s.trim())).filter((p) => p[0] && p[1]).map(([label, sc, i]) => ({ label, sc, icon: SCN_IC[norm(i || "")] || guessIc(label + " " + sc) }));
 function runShortcut(name, label) {
@@ -1043,7 +1057,41 @@ function runShortcut(name, label) {
   const back = encodeURIComponent(location.href.split("#")[0]);
   location.href = `shortcuts://x-callback-url/run-shortcut?name=${encodeURIComponent(name)}&x-success=${back}&x-cancel=${back}&x-error=${back}`;
 }
-function runScene(s) { runShortcut(s.sc, s.label); }
+function runScene(s) { if (C.sleepSc && norm(s.sc) === norm(C.sleepSc)) goodNight(s); else runShortcut(s.sc, s.label); }
+/* ================= coucher : bonne nuit → lune 10 s → heure rouge 2 min → écran noir jusqu'au matin =================
+   L'état ne dépend que de l'heure de départ, gardée dans le navigateur : il survit au passage par l'app Raccourcis
+   et aux rechargements de la nuit. */
+const SEQ_LUNE = 10000, SEQ_ROUGE = 120000;
+let SEQ = store.get("coucher", null);
+function say(txt) { try { if (!("speechSynthesis" in window)) return null; const u = new SpeechSynthesisUtterance(txt); u.lang = "fr-FR"; u.rate = .92; speechSynthesis.cancel(); speechSynthesis.speak(u); return u; } catch (e) { return null; } }
+function seqOn() { return !!(SEQ && Date.now() < SEQ.wake); }
+function goodNight(s) {
+  const p = paris(), w = toMin(C.nightTo) ?? 390;
+  let d = (w - p.min + 1440) % 1440; if (!d) d = 1440;
+  SEQ = { t0: Date.now(), wake: Date.now() + d * 60000 - p.s * 1000 }; store.set("coucher", SEQ);
+  stopRotation(); closeModal(); chime();
+  let fired = !s; const fire = () => { if (fired) return; fired = true; runShortcut(s.sc, s.label); };
+  setTimeout(() => { const u = say("Bonne nuit"); if (u) u.onend = () => setTimeout(fire, 400); }, 450);
+  setTimeout(fire, 4000);
+  seqTick();
+}
+function endSeq() { SEQ = null; store.set("coucher", null); }
+function seqTick() {
+  if (!SEQ) return;
+  const e = Date.now() - SEQ.t0;
+  if (Date.now() >= SEQ.wake) { endSeq(); $("#lune").hidden = true; $("#off").hidden = true; CAM.darkNuit = false; showNuit(); return; }
+  if (e < SEQ_LUNE) { if ($("#lune").hidden) showLune(SEQ_LUNE - e); return; }
+  if (e < SEQ_LUNE + SEQ_ROUGE) { if (!$("#lune").hidden || $("#nuit").hidden) { $("#lune").hidden = true; $("#off").hidden = true; showNuit(); } return; }
+  if ($("#off").hidden) { $("#lune").hidden = true; screenOff(); }
+}
+function showLune(left) {
+  const el = $("#lune");
+  el.innerHTML = `<div class="lu-sky">${[[12, 18, 0], [24, 70, .8], [38, 30, 1.6], [62, 14, .4], [74, 64, 1.2], [86, 26, 2], [16, 82, 2.4], [55, 80, 1], [90, 78, .2], [45, 10, 2.8]].map(([x, y, d], i) => `<i style="left:${x}%;top:${y}%;animation-delay:${1.2 + d}s;--s:${i % 3 ? 2 : 3}px"></i>`).join("")}</div>
+    <svg class="lu-moon" viewBox="0 0 200 200" aria-hidden="true"><defs><mask id="lu-m"><rect width="200" height="200" fill="#fff"/><circle class="lu-cut" cx="132" cy="78" r="70" fill="#000"/></mask><radialGradient id="lu-g" cx="40%" cy="40%"><stop offset="0" stop-color="#fff4dc"/><stop offset="1" stop-color="#f3c98b"/></radialGradient></defs><circle cx="100" cy="100" r="74" fill="url(#lu-g)" mask="url(#lu-m)"/></svg>
+    <div class="lu-txt">Bonne nuit</div><div class="lu-sub">Extinction dans un instant</div>`;
+  el.style.setProperty("--fin", Math.max(0, (left || SEQ_LUNE) - 1400) + "ms");
+  $("#veille").hidden = true; $("#nuit").hidden = true; $("#off").hidden = true; el.hidden = false;
+}
 function wxIcon(c, day) { return c === 0 ? (day ? ["sun", "var(--sun)"] : ["moon", ""]) : c <= 2 ? ["cloudsun", day ? "var(--sun)" : ""] : c === 3 ? ["cloud", ""] : c <= 48 ? ["fog", ""] : c >= 95 ? ["storm", "var(--acc)"] : (c >= 71 && c <= 77) || c === 85 || c === 86 ? ["snow", "var(--acc)"] : ["rain", "var(--acc)"]; }
 const WMO = { 0: "Ciel clair", 1: "Peu nuageux", 2: "Nuageux", 3: "Couvert", 45: "Brouillard", 48: "Brouillard givrant", 51: "Bruine", 53: "Bruine", 55: "Bruine forte", 56: "Bruine verglaçante", 57: "Bruine verglaçante", 61: "Pluie faible", 63: "Pluie", 65: "Forte pluie", 66: "Pluie verglaçante", 67: "Pluie verglaçante", 71: "Neige faible", 73: "Neige", 75: "Forte neige", 77: "Grésil", 80: "Averses", 81: "Averses", 82: "Fortes averses", 85: "Averses de neige", 86: "Averses de neige", 95: "Orage", 96: "Orage et grêle", 99: "Orage et grêle" };
 // mini thermomètre de l'accueil : les 4 arrêts avant le vôtre, aux couleurs de la ligne, avec le bus qui arrive
@@ -1310,10 +1358,7 @@ function tcol(t) {
 function renderMaison() {
   const S = parseList(C.scenes);
   $("#mai-tiles").innerHTML = S.map((s, i) => `<button class="tile" data-scene="${i}"><span class="ico">${ic(s.icon)}</span><span>${esc(s.label)}</span></button>`).join("");
-  const K = parseList(C.clim);
-  $("#mai-clim").innerHTML = `<span class="ico" style="width:48px;height:48px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:24px">${ic("flake")}</span><div style="flex:1;min-width:160px"><b style="font-size:18px">Climatisation</b><div class="small">PortaSplit · commandes via Raccourcis</div></div>` + K.map((k, i) => `<button class="btn${i ? "" : " pri"}" data-clim="${i}">${ic(k.icon)}${esc(k.label)}</button>`).join("");
 }
-document.addEventListener("click", (e) => { const b = e.target.closest("[data-clim]"); if (b) { const k = parseList(C.clim)[+b.dataset.clim]; if (k) runShortcut(k.sc, k.label); } });
 
 /* ================= transports ================= */
 let TR = null;
@@ -1689,7 +1734,8 @@ async function startCam() {
       if (CAM.lum < 6) { if (!CAM.darkSince) CAM.darkSince = Date.now(); } else CAM.darkSince = 0;
       if (moved && CAM.lum >= 6) { CAM.lastMove = Date.now(); presence(); }
       const still = Date.now() - CAM.lastMove > 60000 && Date.now() - lastTouch > 60000;
-      if (C.dark !== "rien" && CAM.darkSince && Date.now() - CAM.darkSince > 20000 && still) {
+      if (seqOn()) {}
+      else if (C.dark !== "rien" && CAM.darkSince && Date.now() - CAM.darkSince > 20000 && still) {
         if (C.dark === "off") screenOff(); else if ($("#nuit").hidden) { stopRotation(); showNuit(); CAM.darkNuit = true; } }
       else if (CAM.lum >= 10 && (!$("#off").hidden || (CAM.darkNuit && !$("#nuit").hidden))) { CAM.darkNuit = false; wake("lumière"); }
     }, 800);
@@ -1697,6 +1743,7 @@ async function startCam() {
 }
 function stopCam() { clearInterval(CAM.t); if (CAM.stream) CAM.stream.getTracks().forEach((t) => t.stop()); CAM.on = false; }
 function presence() {
+  if (seqOn()) return;
   const sleeping = !$("#veille").hidden || !$("#nuit").hidden;
   // veille lancée à la main : la caméra ne la ferme pas (seul un toucher le fait)
   if (sleeping && !(VE.manual && !$("#veille").hidden)) { wake("mouvement"); if (C.presenceHome) go("accueil"); }
@@ -1707,15 +1754,15 @@ function presence() {
 let VE = { kind: "", since: 0, photos: [], pi: 0, schema: null };
 function idleMs() { return Math.min(Date.now() - lastTouch, C.cam && CAM.on ? Date.now() - CAM.lastMove : Infinity); }
 function sleepTick() {
-  if (!$("#modal").hidden || !$("#start").hidden) return;
+  if (seqOn() || !$("#modal").hidden || !$("#start").hidden) return;
   const p = paris(), night = C.nightOn && inWindow(p.min, toMin(C.nightFrom) ?? 1380, toMin(C.nightTo) ?? 390);
   const after = ((C.rotAfter && rotList().length ? C.rotAfter : 0) + C.idle) * 60000;
   if (C.idle && idleMs() > after && $("#off").hidden && $("#nuit").hidden) { stopRotation(); if (night) showNuit(); else if ($("#veille").hidden) showVeille(); }
   if (!$("#nuit").hidden) renderNuit();
 }
 function screenOff() { if (!$("#off").hidden) return; $("#veille").hidden = true; $("#nuit").hidden = true; $("#off").hidden = false; }
-function wake(why) { VE.manual = false; userTouch(); CAM.lastMove = Date.now(); ["#veille", "#nuit", "#off"].forEach((s) => { $(s).hidden = true; }); applyTheme(); render(VIEW); }
-["#veille", "#nuit", "#off"].forEach((s) => $(s).addEventListener("click", () => wake("toucher")));
+function wake(why) { if (seqOn() && why !== "toucher") return; if (why === "toucher") endSeq(); $("#lune").hidden = true; VE.manual = false; userTouch(); CAM.lastMove = Date.now(); ["#veille", "#nuit", "#off"].forEach((s) => { $(s).hidden = true; }); applyTheme(); render(VIEW); }
+["#veille", "#nuit", "#off", "#lune"].forEach((s) => $(s).addEventListener("click", () => wake("toucher")));
 const FONTS = { Manrope: 200, Poppins: 300, "Playfair Display": 400, "Space Grotesk": 300, "Bebas Neue": 400, "DM Serif Display": 400, Fraunces: 300 };
 const SIZES = { S: 120, M: 160, L: 205, XL: 260 };
 const COMPS = { date: "Date", bus: "Prochain bus", meteo: "Météo", rappel: "Prochain rappel" };
@@ -1892,9 +1939,9 @@ function renderReglages() {
   $("#rg-body").innerHTML = `
   <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
-  <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : canape, lampe, eteint, tv, nuit, depart, cuisine, clim, chaud, arret, maison</div><label for="rg-cl">Clim : Libellé | raccourci</label><textarea class="field" id="rg-cl" data-in="clim" style="min-height:80px">${esc(C.clim)}</textarea></div>
+  <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>
   <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
-  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:330px">${[[3, "Express"], [2, "Pervenche"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 3) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
+  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="coucher">${ic("moon")}Coucher (sans raccourci)</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:330px">${[[3, "Express"], [2, "Pervenche"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 3) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
 }
 $("#rg-body").addEventListener("click", (e) => {
@@ -1907,7 +1954,7 @@ $("#rg-body").addEventListener("click", (e) => {
   if (a) { const k = a.dataset.act;
     if (k === "son") chime();
     if (k === "intro") { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} } if (AC) AC.resume(); introPlay(); }
-    if (k === "veille") showVeille(); if (k === "nuit") showNuit();
+    if (k === "veille") showVeille(); if (k === "nuit") showNuit(); if (k === "coucher") goodNight(null);
     if (k === "alerte") alertBig("Partez maintenant", `${C.line} à ${C.stop} dans 5 min`, "bus", `<button class="btn pri" data-close>J'y vais</button>`);
     if (k === "reload") hardReload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
 });
@@ -1928,7 +1975,7 @@ setInterval(() => {
   const p = paris();
   if (p.min !== lastMin) { lastMin = p.min; applyTheme(); remTick(); if (VIEW !== "reglages" && VIEW !== "transports") render(VIEW); veilleTick(); sleepTick(); if (p.h === 3 && p.m === 30) hardReload(); if (p.m % 5 === 0) checkUpdate(); }
   else if (p.s % 15 === 0) { if (["accueil", "transports"].includes(VIEW)) render(VIEW); departTick(); }
-  rotateTick();
+  rotateTick(); seqTick();
 }, 1000);
 // mise à jour automatique : toutes les 5 min, le hub regarde si une nouvelle version est publiée et se recharge
 // (rechargement forcé, sans passer par le cache de Safari)
@@ -1937,7 +1984,7 @@ async function checkUpdate() {
   try {
     const t = await (await fetch(location.pathname + "?check=" + Date.now(), { cache: "no-store" })).text();
     const m = t.match(/const VERSION = "([^"]+)"/);
-    if (m && m[1] !== VERSION && !EDIT) { toast("Nouvelle version du hub : " + m[1], "rot"); setTimeout(hardReload, 2500); }
+    if (m && m[1] !== VERSION && !EDIT && !seqOn()) { toast("Nouvelle version du hub : " + m[1], "rot"); setTimeout(hardReload, 2500); }
   } catch (e) {}
 }
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") checkUpdate(); });
@@ -1945,7 +1992,7 @@ setTimeout(checkUpdate, 8000);
 document.addEventListener("pointerdown", () => userTouch(), { passive: true });
 let WL = null;
 async function keepAwake() { try { if ("wakeLock" in navigator) WL = await navigator.wakeLock.request("screen"); } catch (e) {} }
-document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { keepAwake(); pollRT(); loadWx(); } });
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") { keepAwake(); pollRT(); loadWx(); seqTick(); } });
 // ================= intro au lancement (≈ 30 s, musique originale synthétisée) =================
 const IN = { run: 0, mus: null };
 function introMusic() {
@@ -2313,11 +2360,15 @@ $("#start").addEventListener("click", async () => {
   if (C.cam) startCam();
   if (C.intro !== false) introPlay(); else chime();
 });
-if (/[?&]go=1/.test(location.search)) $("#start").hidden = true;
+if (/[?&]go=1/.test(location.search) || seqOn()) $("#start").hidden = true;
+else if (SEQ) endSeq();
+document.addEventListener("pointerdown", () => { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); AC.resume(); } catch (e) {} } keepAwake(); }, { passive: true });
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
 { const was = store.get("ver", ""); if (was && was !== VERSION) setTimeout(() => modal(`<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:10px 6px"><div style="width:72px;height:72px;border-radius:24px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:38px">${ic("check")}</div><div class="h1" style="font-size:30px">Mise à jour ${esc(VERSION.split(" · ")[0])} effectuée</div>${NOTES.length ? `<ul style="text-align:left;margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:16px">${NOTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<button class="btn pri" data-close style="margin-top:6px">Super</button></div>`, 12000), 1500); store.set("ver", VERSION); }
 loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000);
+if (!store.get("scenes3", false)) { store.set("scenes3", true); C.scenes = DEF.scenes; C.sleepSc = "Sleep"; delete C.clim; save(); render(VIEW); }
+seqTick();
 if (!store.get("introExpress", false)) { store.set("introExpress", true); C.introV = 3; C.intro = true; save(); }
 if (!store.get("restoAdded", false)) { store.set("restoAdded", true); if (!C.pinned.includes("resto")) { const i = C.pinned.indexOf("actu"); C.pinned.splice(i < 0 ? C.pinned.length : i + 1, 0, "resto"); save(); renderRail(); } }
 setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
