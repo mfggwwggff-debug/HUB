@@ -28,6 +28,14 @@ button,input,textarea,select{font:inherit;color:inherit}
 button{cursor:pointer;-webkit-appearance:none;appearance:none}
 .i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;flex:none;display:block}
 #bgart{position:fixed;inset:0;background:var(--bgimg)}
+#bgart{transition:background .6s}
+#bgart.photo::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.12)}
+html[data-mode=dark] #bgart.photo::before{background:rgba(6,10,20,.55)}
+.bgsw{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.bgsw button{height:58px;border-radius:16px;border:2px solid transparent;background-size:cover;background-position:center;font-size:12px;font-weight:700;color:#1b2a3c;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px;transition:border-color .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.bgsw button.on{border-color:var(--acc);box-shadow:0 0 0 3px color-mix(in srgb,var(--acc) 25%,transparent)}
+.artprev{display:flex;flex-direction:column;gap:14px;max-width:min(720px,80vw);text-align:left;align-items:flex-start}
+.artprev img{width:100%;max-height:320px;object-fit:cover;border-radius:22px}
 #bgart::after{content:"";position:absolute;inset:0;opacity:var(--stripes);background:repeating-linear-gradient(115deg,rgba(255,255,255,0) 0 22px,rgba(255,255,255,.5) 22px 23px)}
 #app{position:fixed;inset:0;display:flex;gap:18px;padding:max(20px,env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) max(20px,env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left))}
 .card{background:var(--panel);border:1px solid var(--pbd);border-radius:var(--rad);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);padding:20px 22px}
@@ -58,6 +66,13 @@ html[data-theme=studio] .h1{font-weight:500}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px;padding:5px;border-radius:999px;background:var(--chip)}
 .seg button{height:42px;border-radius:999px;border:0;background:transparent;font-weight:600;font-size:14px;white-space:nowrap;padding:0 6px}
 .seg button.on{background:var(--strong);color:var(--onstrong)}
+.seg{position:relative}
+.seg button{position:relative;z-index:1;transition:color .3s}
+.seg.pilled>button.on{background:transparent}
+.seg>.segpill{position:absolute;top:5px;bottom:5px;left:0;width:0;border-radius:999px;background:var(--strong);z-index:0;pointer-events:none;transition:transform .45s cubic-bezier(.34,1.28,.64,1),width .45s cubic-bezier(.34,1.28,.64,1),opacity .2s}
+.sw{transition:background .3s}.sw::after{transition:left .38s cubic-bezier(.34,1.5,.64,1),transform .2s}
+.sw:active::after{transform:scaleX(1.15)}
+.btn,.chip,.fontopt{transition:background .3s,color .3s,border-color .3s,box-shadow .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
 .scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .row{display:flex;align-items:center;gap:12px}
 /* animations : apparition, appui, valeurs qui changent */
@@ -76,7 +91,7 @@ html[data-theme=studio] .h1{font-weight:500}
 .press{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .25s;cursor:pointer;will-change:transform}
 .press.down{transform:scale(.955);transition-duration:.12s}
 .roll{display:inline-block;animation:roll .55s cubic-bezier(.2,.9,.25,1.2)}
-#veille,#nuit,#off,#modal,#rotpill{animation:fadein .6s ease both}
+#veille,#nuit,#off,#modal{animation:fadein .6s ease both}
 #modal .box{animation:popin .45s cubic-bezier(.2,.9,.25,1.2) both}
 .rail{position:relative;overflow:hidden;touch-action:none}
 .rail .glide{position:absolute;left:6px;right:6px;top:0;height:56px;border-radius:20px;background:var(--strong);z-index:0;transition:transform .45s cubic-bezier(.34,1.45,.64,1),opacity .2s,height .3s;pointer-events:none}
@@ -113,17 +128,48 @@ html[data-theme=givre] .rail .glide{background:var(--chip2);box-shadow:inset 0 1
 html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .rail .nv .dot{position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--ok)}
 .rail .sp{flex:1}
+.rail{transition:width .55s cubic-bezier(.3,1,.35,1),height .55s cubic-bezier(.3,1,.35,1),padding .55s,margin .55s,opacity .4s,transform .55s cubic-bezier(.3,1,.35,1),border-width .55s}
+#app.rot .rail{width:0;padding-left:0;padding-right:0;margin-right:-18px;opacity:0;transform:translateX(-40px) scale(.96);border-width:0;pointer-events:none}
 .rail .ib{width:56px;height:56px;margin:0 auto}
 #views{flex:1;min-width:0;position:relative}
 .view{position:absolute;inset:0;display:none}
 .view.on{display:grid}
 
 /* ---------- accueil ---------- */
-#v-accueil{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) 108px;grid-template-areas:"a b" "c b" "d d";gap:16px}
+#v-accueil{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr) 108px;grid-template-areas:"a b" "c b" "d d";gap:16px}
 #v-accueil .slot[data-slot=a]{grid-area:a}#v-accueil .slot[data-slot=b]{grid-area:b}#v-accueil .slot[data-slot=c]{grid-area:c}
-#acc-clock{display:flex;flex-direction:column;justify-content:space-between;gap:10px}
-#acc-clock .big{font-size:clamp(96px,12.5vw,150px)}
-#acc-bus{display:flex;flex-direction:column}
+#v-accueil .slot{container-type:size;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.wbox{flex:1;min-height:0;display:flex;flex-direction:column;animation:wswap .55s cubic-bezier(.2,.9,.25,1) both}
+@keyframes wswap{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.wclock{justify-content:space-between;gap:10px}
+.wclock .big{font-size:min(160px,30cqw,52cqh)}
+.slot .busmin .big{font-size:min(140px,30cqw,34cqh)}
+.wdots{position:absolute;right:16px;bottom:12px;display:flex;gap:5px;z-index:2}
+.wdots i{width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.25;transition:opacity .3s,width .3s}
+.wdots i.on{opacity:.8;width:16px;border-radius:3px}
+.wactu{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
+.wactu img{width:100%;flex:1 1 40%;min-height:0;object-fit:cover;border-radius:18px}
+.wactu .t{font-size:clamp(17px,6cqw,24px);font-weight:650;line-height:1.22;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.wtrafic{gap:6px}
+.wtrafic .it2{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line)}
+.wtrafic .it2 div{font-size:15px;font-weight:600;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.woeuvre{position:absolute;inset:0;border-radius:inherit;overflow:hidden}
+.woeuvre::after{content:"";position:absolute;inset:auto 0 0 0;height:40%;background:linear-gradient(transparent,rgba(0,0,0,.55))}
+.woeuvre img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.woeuvre span{z-index:1;position:absolute;left:18px;right:18px;bottom:16px;color:#fff;font-size:14px;font-weight:600;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@container (max-height:170px){.slot .hours{display:none}}
+@container (max-height:250px){.slot .track,.slot .wbus>.chip{display:none}.wactu img{display:none}.wtrafic .it2:nth-of-type(n+2){display:none}}
+@container (max-height:340px){.slot .wbus>.chip{display:none}}
+#v-accueil.editing .flipping{animation:none!important}
+#v-accueil.editing .slot::after{content:"Toucher pour choisir";position:absolute;top:12px;right:14px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--acc);color:#fff;z-index:3}
+.wpick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(540px,66vw)}
+.wpick button{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:20px;border:2px solid transparent;background:var(--herochip);color:inherit;font-weight:600;font-size:15px;transition:background .3s,border-color .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
+.wpick button .i{font-size:28px}
+.wpick button.on{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 22%,transparent)}
+.wpick button b{font-size:12px;opacity:.7;min-height:15px}
+#editbar .htab{background:rgba(127,127,127,.22);color:inherit;font-weight:600}
+#editbar .htab.on{background:var(--onstrong);color:var(--strong)}
+#editbar .htab.add{padding:0 12px}
 #tr-hero{display:flex;flex-direction:column}
 .busmin{display:flex;align-items:baseline;gap:10px;margin-top:auto}
 .busmin .big{font-size:clamp(90px,11vw,140px)}
@@ -138,7 +184,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .live{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
 .live.off::before{background:var(--herodim)}
-#acc-wx{display:flex;flex-direction:column;gap:14px}
+.wwx{gap:14px}
 .hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-top:12px;border-top:1px solid var(--line)}
 .hours div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px}
 .hours b{font-size:17px;font-weight:600}
@@ -217,9 +263,9 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   .rail .nv{flex:1;height:58px}
   .rail .sp{display:none}
   .rail .ib{width:58px;height:58px}
-  #v-accueil{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(320px,1fr) auto auto;grid-template-areas:"a" "b" "c" "d"}
-  #acc-clock .big{font-size:100px}
-  #acc-wx .hours{display:none}
+  #app.rot .rail{width:auto;height:0;padding:0 6px;margin:0 0 -18px;transform:translateY(40px) scale(.96)}
+  #v-accueil{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,.75fr) minmax(0,1.25fr) minmax(0,.75fr) auto;grid-template-areas:"a" "b" "c" "d"}
+
   .scenes{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:84px}
   #v-transports,#v-meteo,#v-art{grid-template-columns:minmax(0,1fr);overflow:auto}
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -281,13 +327,9 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   <main id="views">
 
     <section class="view" id="v-accueil" data-v="accueil">
-      <div class="card slot press" id="acc-clock" data-card="clock" data-open="art">
-        <div class="row" style="justify-content:space-between"><span class="chip" id="acc-date">&nbsp;</span><span id="acc-net" class="small"></span></div>
-        <div class="big" id="acc-time">--:--</div>
-        <div class="pill" id="acc-rem" hidden><svg class="i" style="color:var(--sun)"><use href="#i-bell"/></svg><span></span></div>
-      </div>
-      <div class="hero slot press" id="acc-bus" data-card="bus" data-open="transports"></div>
-      <div class="card slot press" id="acc-wx" data-card="wx" data-open="meteo"></div>
+      <div class="card slot press" data-w="0" data-fk="w0"></div>
+      <div class="card slot press" data-w="1" data-fk="w1"></div>
+      <div class="card slot press" data-w="2" data-fk="w2"></div>
       <div class="scenes" id="acc-scenes"></div>
     </section>
 
@@ -359,7 +401,8 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
       <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0">
         <div class="card scroll list" id="ro-list"></div>
         <div class="scroll" style="display:flex;flex-direction:column;gap:16px">
-          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div><div class="row"><label style="flex:1">Lancer seule après 2 min sans toucher l'écran</label><button class="sw" id="ro-on" aria-label="Rotation automatique"></button></div><div class="small">Un appui n'importe où arrête la rotation.</div></div>
+          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div><div class="small">Pendant la rotation la barre de gauche disparaît. Un appui n'importe où l'arrête.</div></div>
+          <div class="card set" id="ro-idle"></div>
           <div class="card set" id="ro-sensors"></div>
         </div>
       </div>
@@ -392,7 +435,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V1.1 · 8 déc. 2026";
+const VERSION = "V1.2 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -410,17 +453,22 @@ const DEF = {
   clim: "Clim froid | Clim froid\nClim chaud | Clim chaud\nClim arrêt | Clim arret",
   rem: "22:30 | 0-6 | Il est tard, mode nuit conseillé",
   departAlert: true, departFrom: "07:30", departTo: "08:30", departDays: "1-5",
-  rot: ["accueil", "transports", "meteo", "trafic"], rotOn: false, rotSec: 30,
+  rot: ["accueil", "transports", "meteo", "trafic"], rotAfter: 2, rotSec: 30,
   pinned: ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"],
-  layout: { clock: "a", bus: "b", wx: "c" },
+  homes: [{ n: "Journée", from: "00:00", cards: [{ pos: "a", ws: ["clock"] }, { pos: "b", ws: ["bus"] }, { pos: "c", ws: ["wx"] }] }], wRot: 12, bg: "defaut",
   vStyle: { font: "Manrope", size: "L", comps: ["date", "bus", "meteo"] },
   nStyle: { font: "Manrope", size: "XL", comps: ["bus", "meteo"] },
-  cam: false, darkOff: true, idle: 5, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
+  cam: false, dark: "nuit", idle: 10, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
   art: ["oeuvres", "coteaux", "reseau"], artMin: 10,
   feeds: "",
 };
 let C = Object.assign({}, DEF, store.get("cfg", {}));
 const save = () => store.set("cfg", C);
+{ const RAW = store.get("cfg", {});
+  if (RAW.rotAfter === undefined && RAW.rotOn !== undefined) C.rotAfter = RAW.rotOn ? 2 : 0;
+  if (RAW.dark === undefined && RAW.darkOff === false) C.dark = "rien";
+  if (!RAW.homes && RAW.layout) C.homes = [{ n: "Journée", from: "00:00", cards: ["clock", "bus", "wx"].map((k) => ({ pos: RAW.layout[k] || "a", ws: [k] })) }];
+  delete C.rotOn; delete C.darkOff; delete C.layout; }
 let BASE = "";
 const slash = (u) => u.replace(/\/?$/, "/");
 const APP_CANDIDATES = () => [...new Set([C.app && slash(C.app), location.hostname.endsWith("github.io") && location.origin + "/mfggwwggff-HorairesBUS/", location.hostname.endsWith("github.io") && location.origin + "/mfggwwggff-horairesbus/", "https://mfggwwggff-debug.github.io/mfggwwggff-HorairesBUS/"].filter(Boolean))];
@@ -435,6 +483,26 @@ function applyTheme() {
   const r = document.documentElement;
   if (r.dataset.theme !== C.theme) r.dataset.theme = C.theme;
   if (r.dataset.mode !== mode) { r.dataset.mode = mode; document.querySelectorAll("img[data-logo]").forEach(setLogo); }
+  applyBg();
+}
+const BGS = {
+  aube: "radial-gradient(circle at 80% 15%,#ffc3a0 0,rgba(255,195,160,0) 40%),radial-gradient(circle at 15% 85%,#f6a5c0 0,rgba(246,165,192,0) 42%),linear-gradient(160deg,#fde8d7,#f3c9d9 60%,#e7d3f5)",
+  lagune: "radial-gradient(circle at 75% 20%,#8fe3d8 0,rgba(143,227,216,0) 40%),radial-gradient(circle at 20% 80%,#7fb8f0 0,rgba(127,184,240,0) 42%),linear-gradient(165deg,#e2f6f3,#bfe1ee 55%,#cfe0f7)",
+  lavande: "radial-gradient(circle at 70% 25%,#d6c2ff 0,rgba(214,194,255,0) 40%),radial-gradient(circle at 25% 75%,#ffc8e8 0,rgba(255,200,232,0) 42%),linear-gradient(165deg,#efe8fb,#dccff5 55%,#f3dbee)",
+};
+let BGKEY = "";
+function applyBg() {
+  const el = $("#bgart"), k = C.theme === "givre" ? C.bg || "defaut" : "defaut", key = k + (k === "photo" ? store.get("bgimg", "").length : "");
+  if (key === BGKEY) return; BGKEY = key; el.classList.remove("photo"); el.style.background = "";
+  if (k === "photo") { const u = store.get("bgimg", ""); if (u) { el.style.background = `center/cover no-repeat url("${u}")`; el.classList.add("photo"); } }
+  else if (BGS[k]) { el.style.background = BGS[k]; el.classList.add("photo"); }
+}
+async function setBgPhoto(f) {
+  const img = new Image(), u = URL.createObjectURL(f); img.src = u; await img.decode();
+  const sc = Math.min(1, 1800 / Math.max(img.width, img.height)), cv = document.createElement("canvas"); cv.width = Math.round(img.width * sc); cv.height = Math.round(img.height * sc);
+  cv.getContext("2d").drawImage(img, 0, 0, cv.width, cv.height); URL.revokeObjectURL(u);
+  try { localStorage.setItem("hub:bgimg", JSON.stringify(cv.toDataURL("image/jpeg", .8))); C.bg = "photo"; save(); BGKEY = ""; applyBg(); toast("Fond d'écran changé", "check"); }
+  catch (e) { toast("Photo trop lourde, essaie une autre", "x"); }
 }
 const setLogo = (img) => { img.src = document.documentElement.dataset.mode === "dark" || document.documentElement.dataset.theme === "studio" && document.documentElement.dataset.mode === "dark" ? "assets/grm-sombre.svg" : "assets/grm-clair.svg"; };
 
@@ -454,16 +522,20 @@ const MODS = {
 let VIEW = "accueil";
 function renderRail() {
   const items = C.pinned.filter((k) => MODS[k] && !["galerie", "rotation", "reglages"].includes(k));
-  $("#rail").innerHTML = `<span class="glide"></span>` + items.map((k) => `<button class="nv${VIEW === k ? " on" : ""}" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}</button>`).join("")
-    + `<button class="nv${VIEW === "galerie" ? " on" : ""}" data-go="galerie" aria-label="Galerie">${ic("grid")}</button>`
-    + `<button class="nv${VIEW === "rotation" ? " on" : ""}" data-go="rotation" aria-label="Rotation et capteurs">${ic("rot")}${C.rotOn ? '<span class="dot"></span>' : ""}</button>`
-    + `<span class="sp"></span><button class="nv${VIEW === "reglages" ? " on" : ""}" data-go="reglages" aria-label="Réglages">${ic("sliders")}</button>`;
-  placeGlide();
+  const keys = [...items, "galerie", "rotation", "|", "reglages"], rail = $("#rail"), sig = keys.join(",") + (C.rotAfter ? "*" : "");
+  const fresh = rail.dataset.sig !== sig;
+  if (fresh) {
+    rail.dataset.sig = sig;
+    rail.innerHTML = `<span class="glide"></span>` + keys.map((k) => k === "|" ? `<span class="sp"></span>` : `<button class="nv" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}${k === "rotation" && C.rotAfter ? '<span class="dot"></span>' : ""}</button>`).join("");
+  }
+  rail.querySelectorAll(".nv").forEach((b) => b.classList.toggle("on", b.dataset.go === VIEW));
+  const g = rail.querySelector(".glide");
+  if (fresh) { g.style.transition = "none"; placeGlide(); g.offsetWidth; g.style.transition = ""; } else placeGlide();
 }
 function placeGlide(target) {
   const rail = $("#rail"), g = rail.querySelector(".glide"), on = target || rail.querySelector(".nv.on");
   if (!g) return;
-  if (!on) { g.style.opacity = 0; return; }
+  if (!on || !on.offsetHeight) { g.style.opacity = on ? g.style.opacity : 0; return; }
   const vert = getComputedStyle(rail).flexDirection === "column";
   g.style.opacity = 1;
   if (vert) { g.style.left = "6px"; g.style.right = "6px"; g.style.width = ""; g.style.height = on.offsetHeight + "px"; g.style.transform = `translateY(${on.offsetTop}px)`; }
@@ -599,26 +671,94 @@ function busCard(list, opts = {}) {
   return head + tfc + `<div class="busmin"><span class="big" data-roll="busmin">${w < 1 ? "0" : w}</span><small>min</small></div>
     <div class="dim" style="font-size:17px;margin-top:8px">Départ ${hm(f.t)}${late}${leave > 0 && leave < 30 ? ` · pars dans ${Math.floor(leave)} min` : leave <= 0 && f.wait > 0 ? " · pars maintenant" : ""}</div>${opts.track === false ? "" : track}`;
 }
-function renderAccueil() {
+const WIDGETS = {
+  clock: { n: "Heure", i: "timer", open: "art" },
+  bus: { n: "Mon bus", i: "bus", open: "transports" },
+  wx: { n: "Météo", i: "cloudsun", open: "meteo" },
+  actu: { n: "Actu", i: "news", open: "actu" },
+  trafic: { n: "Info trafic", i: "alert", open: "trafic" },
+  oeuvre: { n: "Œuvre", i: "art", open: "art" },
+};
+let EDITH = -1;
+function homeIdx() {
+  const p = paris(), H = C.homes.map((h, i) => ({ i, m: toMin(h.from) ?? 0 })).sort((a, b) => a.m - b.m);
+  let cur = H[H.length - 1]; for (const h of H) if (h.m <= p.min) cur = h; return cur ? cur.i : 0;
+}
+const curHome = () => C.homes[EDIT && EDITH >= 0 ? EDITH : homeIdx()] || C.homes[0];
+function widgetHTML(k, w) {
   const p = paris();
-  $("#acc-time").innerHTML = rolls(`${pad(p.h)}:${pad(p.m)}`, "t");
-  for (const [k, sl] of Object.entries(C.layout)) { const el = document.querySelector(`[data-card="${k}"]`); if (el) el.dataset.slot = sl; }
-  $("#acc-date").textContent = `${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}`;
-  $("#acc-net").innerHTML = navigator.onLine ? "" : ic("wifioff", "font-size:22px;color:var(--warn)");
-  const rem = nextReminder();
-  $("#acc-rem").hidden = !rem; if (rem) $("#acc-rem span").textContent = `${hm(rem.t)} · ${rem.msg}`;
-  $("#acc-bus").innerHTML = busCard(nextBuses(C.stop, C.line, C.head, 4));
-  $("#acc-wx").innerHTML = wxCard();
+  if (k === "clock") { const rem = nextReminder();
+    return `<div class="row" style="justify-content:space-between"><span class="chip">${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}</span><span class="small">${navigator.onLine ? "" : ic("wifioff", "font-size:22px;color:var(--warn)")}</span></div><div class="big">${rolls(`${pad(p.h)}:${pad(p.m)}`, "t" + w)}</div>${rem ? `<div class="pill">${ic("bell", "color:var(--sun)")}<span>${esc(hm(rem.t) + " · " + rem.msg)}</span></div>` : "<div></div>"}`; }
+  if (k === "bus") return busCard(nextBuses(C.stop, C.line, C.head, 4));
+  if (k === "wx") return wxCard();
+  if (k === "actu") { const L = AC_.items; if (!L.length) return `<div class="dim">Pas encore de titres.</div>`; const t = L[Math.floor(Date.now() / 45000) % Math.min(8, L.length)];
+    return `<div class="row" style="justify-content:space-between"><b style="font-size:17px">${ic("news", "font-size:20px;color:var(--acc)")}</b><span class="small">${esc(t.src)} · ${ago(t.at)}</span></div>${t.img ? `<img src="${esc(t.img)}" alt="" onerror="this.remove()">` : ""}<div class="t">${esc(t.t)}</div>`; }
+  if (k === "trafic") { const all = (TF && TF.items) || [], mine = trafficFor(C.line).filter((x) => !x.end || x.end >= p.iso), L = (mine.length ? mine : all).slice(0, 3);
+    return `<div class="row" style="gap:12px">${ic("alert", "font-size:26px;color:var(--warn)")}<div><b style="font-size:19px">${mine.length ? mine.length + " perturbation" + (mine.length > 1 ? "s" : "") + " sur ta ligne" : "Rien sur ta ligne"}</b><div class="small">${all.length} sur le réseau</div></div></div>` + L.map((x) => `<div class="it2">${(x.lines || []).slice(0, 2).map((l) => lineBadge(l, 22)).join("")}<div>${esc(x.t)}</div></div>`).join(""); }
+  if (k === "oeuvre") { const L = ARTLIB.items; if (!L.length) return `<div class="dim">Bibliothèque d'œuvres en chargement…</div>`; const o = L[Math.floor(Date.now() / 600000) % L.length];
+    return `<div class="woeuvre"><img src="${esc(o.th.replace("/200,/", "/843,/"))}" alt=""><span>${esc(o.t)}${o.a ? " · " + esc(o.a) : ""}</span></div>`; }
+  return "";
+}
+function renderAccueil() {
+  const h = curHome(), now = Date.now();
+  document.querySelectorAll("#v-accueil .slot").forEach((el) => {
+    const w = +el.dataset.w, c = h.cards[w]; if (!c) { el.hidden = true; return; } el.hidden = false;
+    el.dataset.slot = c.pos;
+    const ws = c.ws.filter((k) => WIDGETS[k]); if (!ws.length) ws.push("clock");
+    const k = ws.length > 1 ? ws[Math.floor((now + w * 4000) / (C.wRot * 1000)) % ws.length] : ws[0];
+    el.dataset.open = WIDGETS[k].open; el.classList.toggle("hero", k === "bus"); el.classList.toggle("card", k !== "bus");
+    const html = `<div class="wbox w${k}${k === "wx" ? " wwx" : ""}">${widgetHTML(k, w)}</div>` + (ws.length > 1 ? `<div class="wdots">${ws.map((x) => `<i class="${x === k ? "on" : ""}"></i>`).join("")}</div>` : "");
+    if (el.dataset.kind !== k) { el.dataset.kind = k; el.innerHTML = html; }
+    else { const b = el.querySelector(".wbox"); b.innerHTML = widgetHTML(k, w); const d = el.querySelector(".wdots"); if (d) d.outerHTML = html.slice(html.indexOf('<div class="wdots">')); }
+  });
   const S = parseList(C.scenes).slice(0, 6);
-  const html = S.map((s, i) => `<button class="sc press" data-scene="${i}">${ic(s.icon)}<span>${esc(s.label)}</span></button>`).join("");
+  const html = S.map((s, i) => `<button class="sc press" data-scene="${i}" data-fk="sc:${esc(s.label)}">${ic(s.icon)}<span>${esc(s.label)}</span></button>`).join("");
   if ($("#acc-scenes").dataset.h !== html) { $("#acc-scenes").innerHTML = html; $("#acc-scenes").dataset.h = html; }
   applyRolls($("#v-accueil"));
+}
+// animation « FLIP » : chaque bloc glisse de son ancienne place vers la nouvelle
+function flip(mutate) {
+  const root = $("#v-accueil"), before = new Map();
+  root.querySelectorAll("[data-fk]").forEach((el) => before.set(el.dataset.fk, el.getBoundingClientRect()));
+  mutate();
+  root.querySelectorAll("[data-fk]").forEach((el) => {
+    const b = before.get(el.dataset.fk); if (!b) return; const a = el.getBoundingClientRect(); if (!a.width) return;
+    const dx = b.left - a.left, dy = b.top - a.top, sx = b.width / a.width, sy = b.height / a.height;
+    if (Math.abs(dx) + Math.abs(dy) < 1 && Math.abs(sx - 1) < .01 && Math.abs(sy - 1) < .01) return;
+    el.classList.add("flipping"); el.style.transition = "none"; el.style.transformOrigin = "0 0"; el.style.transform = `translate(${dx}px,${dy}px) scale(${sx},${sy})`;
+    el.offsetWidth; el.style.transition = "transform .6s cubic-bezier(.3,1.25,.45,1)"; el.style.transform = "";
+    clearTimeout(el._ft); el._ft = setTimeout(() => { el.classList.remove("flipping"); el.style.transition = ""; el.style.transformOrigin = ""; }, 650);
+  });
 }
 document.addEventListener("click", (e) => {
   if (EDIT || Date.now() - LP.at < 700) return;
   const g = e.target.closest("[data-go-v]"); if (g) { e.stopPropagation(); go(g.dataset.goV); return; }
   const o = e.target.closest("[data-open]"); if (o && !e.target.closest("button")) go(o.dataset.open);
 });
+// curseurs et boutons d'option : la pastille glisse au lieu de se téléporter
+const SEGPOS = {}, ONST = {};
+const keyOf = (el) => { const v = el.closest(".view,#modal-box,.ov"); const d = Object.entries(el.dataset).filter(([k]) => k !== "st").map(([k, x]) => k + "=" + x).join("&"); return (v ? v.id : "") + "|" + el.className.replace(/\b(on|pri|press|down|st)\b/g, "").trim() + "|" + d + "|" + (el.getAttribute("aria-label") || ""); };
+function animSegs() {
+  document.querySelectorAll(".seg").forEach((sg) => {
+    if (!sg.offsetParent) return;
+    const on = sg.querySelector(":scope>button.on"), b0 = sg.querySelector(":scope>button"); if (!b0) return;
+    const v = sg.closest(".view,#modal-box,.ov"), k = (v ? v.id : "") + "|" + Object.keys(b0.dataset).join(".") + "|" + [...(v || document).querySelectorAll(".seg")].indexOf(sg);
+    let p = sg.querySelector(":scope>.segpill");
+    if (!on) { if (p) p.style.opacity = 0; return; }
+    const pos = { x: on.offsetLeft, w: on.offsetWidth };
+    if (!p) { p = document.createElement("i"); p.className = "segpill"; sg.prepend(p); sg.classList.add("pilled"); const pr = SEGPOS[k] || pos; p.style.transition = "none"; p.style.transform = `translateX(${pr.x}px)`; p.style.width = pr.w + "px"; p.offsetWidth; p.style.transition = ""; }
+    p.style.opacity = 1; if (p.style.transform !== `translateX(${pos.x}px)`) p.style.transform = `translateX(${pos.x}px)`; if (p.style.width !== pos.w + "px") p.style.width = pos.w + "px"; SEGPOS[k] = pos;
+  });
+}
+function animStates() {
+  document.querySelectorAll(".sw:not([data-st]),.btn[data-pin]:not([data-st]),.btn[data-rot]:not([data-st]),.fontopt:not([data-st]),.chip[data-cat]:not([data-st]),.bgsw button:not([data-st])").forEach((el) => {
+    const cls = el.matches(".btn") ? "pri" : "on", k = keyOf(el), now = el.classList.contains(cls), was = ONST[k];
+    el.dataset.st = 1; ONST[k] = now;
+    if (was === undefined || was === now) return;
+    el.classList.toggle(cls, was); el.offsetWidth; requestAnimationFrame(() => requestAnimationFrame(() => el.classList.toggle(cls, now)));
+  });
+}
+{ let q = 0; new MutationObserver(() => { if (q) return; q = requestAnimationFrame(() => { q = 0; animSegs(); animStates(); }); }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] }); }
 // valeurs qui changent : chiffre qui roule
 let ROLL = {};
 const rolls = (txt, key) => [...txt].map((ch, i) => `<span data-roll="${key}${i}">${ch}</span>`).join("");
@@ -628,15 +768,62 @@ document.addEventListener("pointerdown", (e) => { const t = e.target.closest(".p
 // appui long sur l'accueil : réarranger
 let EDIT = false; const LP = { t: 0, at: 0 };
 $("#v-accueil").addEventListener("pointerdown", (e) => { if (EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; const x = e.clientX, y = e.clientY; clearTimeout(LP.t); LP.t = setTimeout(() => { LP.at = Date.now(); startEdit(); }, 600); const mv = (ev) => { if (Math.abs(ev.clientX - x) + Math.abs(ev.clientY - y) > 10) cancel(); }; const cancel = () => { clearTimeout(LP.t); window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", cancel); }; window.addEventListener("pointermove", mv); window.addEventListener("pointerup", cancel); });
-function startEdit() { EDIT = true; $("#v-accueil").classList.add("editing"); const b = document.createElement("div"); b.id = "editbar"; b.innerHTML = `<span>Glisse les blocs pour les échanger</span><button id="edit-ok">Terminé</button>`; document.body.appendChild(b); $("#edit-ok").addEventListener("click", endEdit); }
-function endEdit() { EDIT = false; $("#v-accueil").classList.remove("editing"); const b = $("#editbar"); if (b) b.remove(); save(); LP.at = Date.now(); }
+function startEdit() { EDIT = true; EDITH = homeIdx(); $("#v-accueil").classList.add("editing"); const b = document.createElement("div"); b.id = "editbar"; document.body.appendChild(b); drawEditBar(); renderAccueil(); }
+function drawEditBar() {
+  const b = $("#editbar"); if (!b) return;
+  const H = C.homes.map((h, i) => ({ h, i })).sort((x, y) => (toMin(x.h.from) ?? 0) - (toMin(y.h.from) ?? 0));
+  b.innerHTML = H.map(({ h, i }) => `<button class="htab${i === EDITH ? " on" : ""}" data-home="${i}">${esc(h.n)} · ${esc(h.from)}</button>`).join("") + `<button class="htab add" data-home="new" aria-label="Nouvel écran d'accueil">${ic("plus")}</button><button id="edit-ok">Terminé</button>`;
+}
+function endEdit() { EDIT = false; EDITH = -1; $("#v-accueil").classList.remove("editing"); const b = $("#editbar"); if (b) b.remove(); save(); LP.at = Date.now(); renderAccueil(); }
+document.addEventListener("click", (e) => {
+  if (e.target.closest("#edit-ok")) { endEdit(); return; }
+  const t = e.target.closest("#editbar [data-home]"); if (!t) return;
+  if (t.dataset.home === "new") { const src = curHome(); C.homes.push({ n: "Écran " + (C.homes.length + 1), from: "18:00", cards: JSON.parse(JSON.stringify(src.cards)) }); EDITH = C.homes.length - 1; save(); flip(renderAccueil); drawEditBar(); homeModal(); return; }
+  const i = +t.dataset.home; if (i === EDITH) { homeModal(); return; } EDITH = i; drawEditBar(); flip(renderAccueil);
+});
+function homeModal() {
+  const h = C.homes[EDITH];
+  modal(`<div style="font-size:28px;font-weight:700">Écran d'accueil</div><div class="dim" style="max-width:440px">Il s'affiche à partir de l'heure choisie, jusqu'au début de l'écran suivant.</div>
+    <div class="row" style="gap:10px;width:min(440px,70vw)"><input class="field" id="hm-n" value="${esc(h.n)}" style="flex:1" aria-label="Nom"><input class="field" id="hm-f" value="${esc(h.from)}" style="width:110px" aria-label="À partir de"></div>
+    <div class="row" style="gap:10px;margin-top:6px">${C.homes.length > 1 ? `<button class="btn" data-hm="del">${ic("x")}Supprimer</button>` : ""}<button class="btn pri" data-hm="ok">${ic("check")}OK</button></div>`, 0);
+}
+$("#modal").addEventListener("click", (e) => {
+  const b = e.target.closest("[data-hm]"); if (!b) return;
+  if (b.dataset.hm === "del") { C.homes.splice(EDITH, 1); EDITH = homeIdx(); }
+  else { const h = C.homes[EDITH]; h.n = $("#hm-n").value.trim() || h.n; const f = $("#hm-f").value.trim(); if (toMin(f) !== null && toMin(f) !== undefined) h.from = f; }
+  save(); closeModal(); drawEditBar(); flip(renderAccueil);
+});
+function widgetModal(w) {
+  const c = curHome().cards[w];
+  modal(`<div style="font-size:28px;font-weight:700">Contenu du bloc</div><div class="dim">Choisis un ou plusieurs contenus. À plusieurs, ils tournent.</div>
+    <div class="wpick">${Object.entries(WIDGETS).map(([k, x]) => `<button class="${c.ws.includes(k) ? "on" : ""}" data-wk="${k}">${ic(x.i)}${esc(x.n)}<b>${c.ws.includes(k) ? c.ws.indexOf(k) + 1 : ""}</b></button>`).join("")}</div>
+    <label class="dim" style="margin-top:4px">Changer toutes les</label><div class="seg" style="width:min(420px,70vw)">${[6, 12, 30, 60].map((n) => `<button data-wrot="${n}" class="${C.wRot === n ? "on" : ""}">${n < 60 ? n + " s" : "1 min"}</button>`).join("")}</div>
+    <button class="btn pri" data-close style="margin-top:6px">${ic("check")}OK</button>`, 0);
+  $("#modal-box").dataset.w = w;
+}
+$("#modal").addEventListener("click", (e) => {
+  const w = +$("#modal-box").dataset.w, k = e.target.closest("[data-wk]"), r = e.target.closest("[data-wrot]");
+  if (!k && !r) return;
+  const c = curHome().cards[w];
+  if (k) { const x = k.dataset.wk; c.ws = c.ws.includes(x) ? c.ws.filter((y) => y !== x) : [...c.ws, x]; if (!c.ws.length) c.ws = [x];
+    $("#modal-box").querySelectorAll("[data-wk]").forEach((b) => { const on = c.ws.includes(b.dataset.wk); b.classList.toggle("on", on); b.querySelector("b").textContent = on ? c.ws.indexOf(b.dataset.wk) + 1 : ""; }); }
+  if (r) { C.wRot = +r.dataset.wrot; $("#modal-box").querySelectorAll("[data-wrot]").forEach((b) => b.classList.toggle("on", b === r)); }
+  save(); const el = document.querySelector(`#v-accueil .slot[data-w="${w}"]`); if (el) el.dataset.kind = ""; renderAccueil();
+});
 { let d = null;
-  $("#v-accueil").addEventListener("pointerdown", (e) => { if (!EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; e.preventDefault(); d = { c, x: e.clientX, y: e.clientY, over: null }; c.classList.add("dragging"); c.setPointerCapture(e.pointerId); });
-  $("#v-accueil").addEventListener("pointermove", (e) => { if (!d) return; d.c.style.transform = `translate(${e.clientX - d.x}px,${e.clientY - d.y}px) scale(1.03)`; d.c.style.visibility = "hidden"; const under = document.elementFromPoint(e.clientX, e.clientY); d.c.style.visibility = ""; const t = under && under.closest(d.c.classList.contains("sc") ? ".sc" : ".slot"); if (d.over && d.over !== t) d.over.classList.remove("drop-target"); d.over = t && t !== d.c ? t : null; if (d.over) d.over.classList.add("drop-target"); });
-  const drop = () => { if (!d) return; const { c, over } = d; d = null; c.classList.remove("dragging"); c.style.transform = ""; if (!over) return; over.classList.remove("drop-target");
-    if (c.classList.contains("sc")) { const L = C.scenes.split("\n"); const lines = parseList(C.scenes); const a = +c.dataset.scene, b = +over.dataset.scene; const raw = L.filter((l) => l.split("|").length >= 2 && l.split("|")[0].trim() && l.split("|")[1].trim()); [raw[a], raw[b]] = [raw[b], raw[a]]; C.scenes = raw.join("\n"); }
-    else { const ka = c.dataset.card, kb = over.dataset.card; [C.layout[ka], C.layout[kb]] = [C.layout[kb], C.layout[ka]]; }
-    save(); renderAccueil(); };
+  $("#v-accueil").addEventListener("pointerdown", (e) => { if (!EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; e.preventDefault(); d = { c, x: e.clientX, y: e.clientY, over: null, moved: false }; c.classList.add("dragging"); c.setPointerCapture(e.pointerId); });
+  $("#v-accueil").addEventListener("pointermove", (e) => { if (!d) return; if (Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) > 8) d.moved = true; d.c.style.transform = `translate(${e.clientX - d.x}px,${e.clientY - d.y}px) scale(1.03)`; d.c.style.visibility = "hidden"; const under = document.elementFromPoint(e.clientX, e.clientY); d.c.style.visibility = ""; const t = under && under.closest(d.c.classList.contains("sc") ? ".sc" : ".slot"); if (d.over && d.over !== t) d.over.classList.remove("drop-target"); d.over = t && t !== d.c ? t : null; if (d.over) d.over.classList.add("drop-target"); });
+  const drop = () => { if (!d) return; const { c, over, moved } = d; d = null;
+    if (!moved) { c.classList.remove("dragging"); c.style.transform = ""; if (c.classList.contains("slot")) widgetModal(+c.dataset.w); return; }
+    if (!over) { flip(() => { c.classList.remove("dragging"); c.style.transform = ""; }); return; }
+    over.classList.remove("drop-target");
+    flip(() => {
+      c.classList.remove("dragging"); c.style.transform = "";
+      if (c.classList.contains("sc")) { const L = C.scenes.split("\n"); const a = +c.dataset.scene, b = +over.dataset.scene; const raw = L.filter((l) => l.split("|").length >= 2 && l.split("|")[0].trim() && l.split("|")[1].trim()); [raw[a], raw[b]] = [raw[b], raw[a]]; C.scenes = raw.join("\n"); }
+      else { const h = curHome(), A = h.cards[+c.dataset.w], B = h.cards[+over.dataset.w]; [A.pos, B.pos] = [B.pos, A.pos]; }
+      renderAccueil();
+    });
+    save(); };
   $("#v-accueil").addEventListener("pointerup", drop); $("#v-accueil").addEventListener("pointercancel", drop); }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-scene]"); if (!b) return;
@@ -671,7 +858,13 @@ function renderMeteo() {
   $("#mt-days").innerHTML = `<div style="font-size:19px;font-weight:700">7 jours</div>` + d.time.map((t, i) => { const [dn, dc] = wxIcon(d.weather_code[i], 1); const a = d.temperature_2m_min[i], b = d.temperature_2m_max[i]; return `<div style="display:grid;grid-template-columns:48px 30px 34px minmax(0,1fr) 34px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)"><b>${i ? JOURS[new Date(t + "T12:00:00Z").getUTCDay()].slice(0, 3) : "Auj."}</b>${ic(dn, `font-size:24px;color:${dc || "inherit"}`)}<span class="dim" style="text-align:right">${Math.round(a)}°</span><span class="bar"><span style="left:${(a - lo) / sp * 100}%;width:${Math.max(4, (b - a) / sp * 100)}%;background:linear-gradient(90deg,#7fb3ea,#f2b45a)"></span></span><b>${Math.round(b)}°</b></div>`; }).join("");
   const h = WX.hourly, i0 = hourIdx();
   const cols = Array.from({ length: 10 }, (_, k) => i0 + 1 + k).filter((i) => h.time[i]);
-  $("#mt-hours").innerHTML = `<div class="row" style="justify-content:space-between"><b style="font-size:19px">Prochaines heures</b><span class="small">risque de pluie</span></div><div style="flex:1;display:grid;grid-template-columns:repeat(${cols.length},minmax(0,1fr));gap:6px;align-items:end;margin-top:10px">${cols.map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i] || 0; return `<div style="display:flex;flex-direction:column;align-items:center;gap:6px"><b>${Math.round(h.temperature_2m[i])}°</b>${ic(hn, `font-size:22px;color:${hc || "inherit"}`)}<span style="width:20px;height:${Math.round(pr / 100 * 70 + 6)}px;border-radius:8px;background:var(--acc);opacity:${pr >= 50 ? 1 : .4}"></span><span style="font-size:13px;color:var(--acc);font-weight:600">${pr}%</span><span class="small">${+h.time[i].slice(11, 13)} h</span></div>`; }).join("")}</div>`;
+  const T = cols.map((i) => h.temperature_2m[i]), tl = Math.min(...T), th = Math.max(...T), ts = Math.max(2, th - tl), nc = cols.length;
+  const pts = T.map((t, k) => [(k + .5) / nc * 100, 78 - (t - tl) / ts * 56]);
+  const path = pts.map((p, k) => (k ? "L" : "M") + p[0].toFixed(2) + " " + p[1].toFixed(2)).join(" ");
+  $("#mt-hours").innerHTML = `<div class="row" style="justify-content:space-between"><b style="font-size:19px">Prochaines heures</b><span class="small">température et risque de pluie</span></div>
+    <div style="flex:1;position:relative;min-height:90px;margin-top:6px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="${path} L${pts[nc - 1][0]} 100 L${pts[0][0]} 100 Z" fill="var(--acc)" opacity=".1"/><path d="${path}" fill="none" stroke="var(--acc)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    ${pts.map((p, k) => `<span style="position:absolute;left:${p[0]}%;top:${p[1]}%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px var(--panel)"></span><b style="position:absolute;left:${p[0]}%;top:${p[1]}%;transform:translate(-50%,-150%);font-size:16px">${Math.round(T[k])}°</b>`).join("")}</div>
+    <div style="display:grid;grid-template-columns:repeat(${nc},minmax(0,1fr));gap:6px;align-items:end;margin-top:8px">${cols.map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i] || 0; return `<div style="display:flex;flex-direction:column;align-items:center;gap:5px">${ic(hn, `font-size:22px;color:${hc || "inherit"}`)}<span style="width:18px;height:${Math.round(pr / 100 * 40 + 4)}px;border-radius:6px;background:var(--acc);opacity:${pr >= 50 ? 1 : .35}"></span><span style="font-size:13px;color:var(--acc);font-weight:600">${pr}%</span><span class="small">${+h.time[i].slice(11, 13)} h</span></div>`; }).join("")}</div>`;
 }
 
 /* ================= maison ================= */
@@ -741,9 +934,16 @@ function renderActu() {
   const L = AC_.items.filter((x) => AC_.cat === "Tout" || x.cat === AC_.cat);
   if (!L.length) { $("#ac-top").innerHTML = `<div class="dim">Pas encore de titres. Ils arrivent dès que la tâche « Actu » du dépôt a tourné une première fois.</div>`; $("#ac-list").innerHTML = ""; return; }
   const t = L[0];
+  AC_.L = L; $("#ac-top").dataset.ai = 0;
   $("#ac-top").innerHTML = `${t.img ? `<img src="${esc(t.img)}" alt="" style="width:100%;height:240px;object-fit:cover;border-radius:20px;flex:none">` : ""}<span class="chip on" style="align-self:flex-start;height:30px;background:var(--acc);border-color:var(--acc);color:#fff">${esc(t.cat || t.src)}</span><div style="font-size:27px;font-weight:600;line-height:1.2;letter-spacing:-.02em">${esc(t.t)}</div><div class="dim" style="line-height:1.5">${esc((t.d || "").slice(0, 260))}</div><div class="dim" style="margin-top:auto;font-size:13px">${esc(t.src)} · ${ago(t.at)}</div>`;
-  $("#ac-list").innerHTML = L.slice(1, 14).map((x) => `<div class="it" style="grid-template-columns:minmax(0,1fr)"><div style="font-size:16px;font-weight:600;line-height:1.3">${esc(x.t)}</div><div class="small">${esc(x.src)} · ${ago(x.at)}</div></div>`).join("");
+  $("#ac-list").innerHTML = L.slice(1, 14).map((x, i) => `<div class="it press" data-ai="${i + 1}" style="grid-template-columns:minmax(0,1fr)"><div style="font-size:16px;font-weight:600;line-height:1.3">${esc(x.t)}</div><div class="small">${esc(x.src)} · ${ago(x.at)}</div></div>`).join("");
 }
+function openArticle(x) {
+  modal(`<div class="artprev">${x.img ? `<img src="${esc(x.img)}" alt="">` : ""}<div class="row" style="gap:10px"><span class="chip" style="background:var(--acc);border-color:var(--acc);color:#fff">${esc(x.cat || x.src)}</span><span class="dim">${esc(x.src)} · ${ago(x.at)}</span></div>
+    <div style="font-size:30px;font-weight:650;line-height:1.18;letter-spacing:-.02em">${esc(x.t)}</div>${x.d ? `<div style="font-size:18px;line-height:1.55;opacity:.85">${esc(x.d)}</div>` : ""}
+    <div class="row" style="gap:10px;margin-top:6px">${x.u ? `<a class="btn pri" href="${esc(x.u)}" target="_blank" rel="noopener" style="text-decoration:none">${ic("news")}Lire l'article</a>` : ""}<button class="btn" data-close>${ic("x")}Fermer</button></div></div>`, 120000);
+}
+document.addEventListener("click", (e) => { const a = e.target.closest("#v-actu [data-ai]"); if (a && AC_.L && AC_.L[+a.dataset.ai]) openArticle(AC_.L[+a.dataset.ai]); });
 $("#ac-cats").addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) { AC_.cat = b.dataset.cat; renderActu(); } });
 
 /* ================= galerie ================= */
@@ -771,39 +971,40 @@ function renderRotation() {
   const all = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"];
   $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div><b>${esc(MODS[k].n)}</b><div class="small">${esc(MODS[k].d)}</div></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
   $("#ro-int").innerHTML = [15, 30, 60, 300].map((s) => `<button data-int="${s}" class="${C.rotSec === s ? "on" : ""}">${s < 60 ? s + " s" : s / 60 + " min"}</button>`).join("");
-  $("#ro-on").classList.toggle("on", C.rotOn);
+  const segI = (k, opts, f) => `<div class="seg">${opts.map((m) => `<button data-${k}="${m}" class="${C[f] === m ? "on" : ""}">${m ? (m < 60 ? m + " min" : m / 60 + " h") : "Jamais"}</button>`).join("")}</div>`;
+  const tot = (C.rotAfter && C.rot.length ? C.rotAfter : 0) + C.idle;
+  $("#ro-idle").innerHTML = `<label>Sans activité</label><div class="small">Personne ne touche l'écran${C.cam ? " ni ne bouge devant" : ""}.</div>
+    <div class="row"><span style="flex:1;font-weight:600">Rotation après</span></div>${segI("rafter", [0, 1, 2, 5, 10], "rotAfter")}
+    <div class="row"><span style="flex:1;font-weight:600">${C.rotAfter ? "Puis veille après" : "Veille après"}</span></div>${segI("idle", [0, 2, 5, 10, 30], "idle")}
+    <div class="row"><span style="flex:1;font-weight:600">Dans le noir, sans mouvement</span></div><div class="seg">${[["nuit", "Mode nuit"], ["off", "Écran noir"], ["rien", "Rien"]].map(([v, l]) => `<button data-darkm="${v}" class="${C.dark === v ? "on" : ""}">${l}</button>`).join("")}</div>
+    <div class="small">${C.rotAfter && C.rot.length ? `Rotation à ${C.rotAfter} min` : "Pas de rotation"}${C.idle ? `, veille à ${tot} min` : ", pas de veille"}${C.dark !== "rien" ? (C.cam ? ", puis " + (C.dark === "nuit" ? "mode nuit" : "écran noir") + " si la pièce est noire et vide." : ". Le noir se détecte avec la caméra (capteurs).") : "."}</div>`;
   const SW = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C[k] ? " on" : ""}" data-flag="${k}" aria-label="${esc(l)}"></button></div>`;
-  $("#ro-sensors").innerHTML = `<label>Capteurs</label>` + SW("cam", "Caméra frontale", "Détecte le mouvement et la lumière, rien n'est enregistré") + SW("darkOff", "Pièce dans le noir", "écran éteint, rallumé à la lumière") + SW("presenceHome", "Quelqu'un entre", "retour à l'accueil") + SW("nightOn", "Mode nuit", `heure en rouge de ${esc(C.nightFrom)} à ${esc(C.nightTo)}`) + SW("departAlert", "Alerte « pars maintenant »", `en semaine de ${esc(C.departFrom)} à ${esc(C.departTo)}, avec un bip`)
-    + `<div class="row"><label style="flex:1">Veille après</label><div class="seg" style="width:260px">${[2, 5, 10, 30].map((m) => `<button data-idle="${m}" class="${C.idle === m ? "on" : ""}">${m} min</button>`).join("")}</div></div>`;
+  $("#ro-sensors").innerHTML = `<label>Capteurs</label>` + SW("cam", "Caméra frontale", "Détecte le mouvement et la lumière, rien n'est enregistré") + SW("presenceHome", "Quelqu'un entre", "retour à l'accueil") + SW("nightOn", "Mode nuit", `heure en rouge de ${esc(C.nightFrom)} à ${esc(C.nightTo)}`) + SW("departAlert", "Alerte « pars maintenant »", `en semaine de ${esc(C.departFrom)} à ${esc(C.departTo)}, avec un bip`);
   $("#ro-status").innerHTML = CAM.on ? `<span class="live">caméra active · lumière ${CAM.lum}%</span>` : "caméra éteinte";
 }
 $("#v-rotation").addEventListener("click", (e) => {
-  const k = e.target.closest("[data-rotk]"), i = e.target.closest("[data-int]"), f = e.target.closest("[data-flag]"), id = e.target.closest("[data-idle]");
+  const k = e.target.closest("[data-rotk]"), i = e.target.closest("[data-int]"), f = e.target.closest("[data-flag]"), id = e.target.closest("[data-idle]"), ra = e.target.closest("[data-rafter]"), dm = e.target.closest("[data-darkm]");
+  if (ra) C.rotAfter = +ra.dataset.rafter; if (dm) C.dark = dm.dataset.darkm;
   if (k) { const x = k.dataset.rotk; C.rot = C.rot.includes(x) ? C.rot.filter((y) => y !== x) : [...C.rot, x]; }
   if (i) C.rotSec = +i.dataset.int;
-  if (e.target.closest("#ro-on")) C.rotOn = !C.rotOn;
   if (e.target.closest("#ro-go")) { startRotation(); return; }
   if (f) { C[f.dataset.flag] = !C[f.dataset.flag]; if (f.dataset.flag === "cam") C.cam ? startCam() : stopCam(); }
   if (id) C.idle = +id.dataset.idle;
-  if (k || i || f || id || e.target.closest("#ro-on")) { save(); renderRotation(); renderRail(); }
+  if (k || i || f || id || ra || dm) { save(); renderRotation(); renderRail(); }
 });
 let lastTouch = Date.now(), rotAt = Date.now(), ROTNOW = false;
 function userTouch() { lastTouch = Date.now(); rotAt = Date.now(); }
 function rotList() { return C.rot.filter((k) => MODS[k]); }
-function startRotation() { if (!rotList().length) { toast("Choisis d'abord des écrans à faire défiler", "rot"); return; } ROTNOW = true; rotAt = 0; const L = rotList(); go(L[0]); rotAt = Date.now(); drawRotPill(); }
-function stopRotation() { ROTNOW = false; const p = $("#rotpill"); if (p) p.remove(); }
-function drawRotPill() {
-  let p = $("#rotpill"); if (!ROTNOW) { if (p) p.remove(); return; }
-  if (!p) { p = document.createElement("div"); p.id = "rotpill"; p.innerHTML = `<svg class="i"><use href="#i-rot"/></svg><span id="rp-n"></span><span class="pb"><span id="rp-b"></span></span><button id="rp-stop">Arrêter</button>`; document.body.appendChild(p); $("#rp-stop").addEventListener("click", (e) => { e.stopPropagation(); stopRotation(); }); }
-  const L = rotList(); $("#rp-n").textContent = `${MODS[VIEW] ? MODS[VIEW].n : ""} · ${L.indexOf(VIEW) + 1}/${L.length}`;
-  $("#rp-b").style.transform = `scaleX(${Math.min(1, (Date.now() - rotAt) / (C.rotSec * 1000))})`;
-}
-document.addEventListener("pointerdown", (e) => { if (ROTNOW && !e.target.closest("#rotpill")) stopRotation(); }, true);
+function startRotation() { if (!rotList().length) { toast("Choisis d'abord des écrans à faire défiler", "rot"); return; } ROTNOW = true; const L = rotList(); go(L[0]); rotAt = Date.now(); $("#app").classList.add("rot"); }
+function stopRotation() { if (!ROTNOW) return; ROTNOW = false; $("#app").classList.remove("rot"); setTimeout(() => placeGlide(), 600); }
+let SWALLOW = 0;
+document.addEventListener("pointerdown", (e) => { if (!ROTNOW) return; stopRotation(); SWALLOW = Date.now(); e.preventDefault(); e.stopPropagation(); }, true);
+document.addEventListener("click", (e) => { if (Date.now() - SWALLOW < 700) { e.preventDefault(); e.stopPropagation(); } }, true);
 function rotateTick() {
   if (!$("#veille").hidden || !$("#modal").hidden) return;
   const L = rotList(); if (!L.length) return;
-  if (ROTNOW) { drawRotPill(); if (Date.now() - rotAt >= C.rotSec * 1000) { const i = L.indexOf(VIEW); go(L[(i + 1) % L.length]); rotAt = Date.now(); } return; }
-  if (!C.rotOn || Date.now() - lastTouch < 120000 || Date.now() - rotAt < C.rotSec * 1000) return;
+  if (ROTNOW) { if (Date.now() - rotAt >= C.rotSec * 1000) { const i = L.indexOf(VIEW); go(L[(i + 1) % L.length]); rotAt = Date.now(); } return; }
+  if (!C.rotAfter || EDIT || Date.now() - lastTouch < C.rotAfter * 60000) return;
   startRotation();
 }
 
@@ -823,8 +1024,10 @@ async function startCam() {
       const moved = diff / n > 6;
       if (CAM.lum < 6) { if (!CAM.darkSince) CAM.darkSince = Date.now(); } else CAM.darkSince = 0;
       if (moved && CAM.lum >= 6) { CAM.lastMove = Date.now(); presence(); }
-      if (C.darkOff && CAM.darkSince && Date.now() - CAM.darkSince > 20000) screenOff();
-      else if (!$("#off").hidden && CAM.lum >= 10) wake("lumière");
+      const still = Date.now() - CAM.lastMove > 60000 && Date.now() - lastTouch > 60000;
+      if (C.dark !== "rien" && CAM.darkSince && Date.now() - CAM.darkSince > 20000 && still) {
+        if (C.dark === "off") screenOff(); else if ($("#nuit").hidden) { stopRotation(); showNuit(); CAM.darkNuit = true; } }
+      else if (CAM.lum >= 10 && (!$("#off").hidden || (CAM.darkNuit && !$("#nuit").hidden))) { CAM.darkNuit = false; wake("lumière"); }
     }, 800);
   } catch (e) { CAM.on = false; toast("Caméra indisponible : " + (e.name || "refusée"), "cam"); }
 }
@@ -841,7 +1044,8 @@ function idleMs() { return Math.min(Date.now() - lastTouch, C.cam && CAM.on ? Da
 function sleepTick() {
   if (!$("#modal").hidden || !$("#start").hidden) return;
   const p = paris(), night = C.nightOn && inWindow(p.min, toMin(C.nightFrom) ?? 1380, toMin(C.nightTo) ?? 390);
-  if (idleMs() > C.idle * 60000 && $("#off").hidden) { if (night) showNuit(); else if ($("#veille").hidden) showVeille(); }
+  const after = ((C.rotAfter && rotList().length ? C.rotAfter : 0) + C.idle) * 60000;
+  if (C.idle && idleMs() > after && $("#off").hidden && $("#nuit").hidden) { stopRotation(); if (night) showNuit(); else if ($("#veille").hidden) showVeille(); }
   if (!$("#nuit").hidden) renderNuit();
 }
 function screenOff() { if (!$("#off").hidden) return; $("#veille").hidden = true; $("#nuit").hidden = true; $("#off").hidden = false; }
@@ -1003,7 +1207,7 @@ function renderReglages() {
   $("#rg-ver").textContent = VERSION;
   const seg = (k, opts) => `<div class="seg">${opts.map(([v, l]) => `<button data-set="${k}" data-val="${v}" class="${C[k] === v ? "on" : ""}">${l}</button>`).join("")}</div>`;
   $("#rg-body").innerHTML = `
-  <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
+  <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « pars maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
   <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : canape, lampe, eteint, tv, nuit, depart, cuisine, clim, chaud, arret, maison</div><label for="rg-cl">Clim : Libellé | raccourci</label><textarea class="field" id="rg-cl" data-in="clim" style="min-height:80px">${esc(C.clim)}</textarea></div>
   <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
@@ -1012,6 +1216,8 @@ function renderReglages() {
 }
 $("#rg-body").addEventListener("click", (e) => {
   const s = e.target.closest("[data-set]"), a = e.target.closest("[data-act]");
+  const bgb = e.target.closest("[data-bg]");
+  if (bgb) { if (bgb.dataset.bg === "photo" && !store.get("bgimg", "")) { $("#rg-bgfile").click(); return; } C.bg = bgb.dataset.bg; if (C.theme !== "givre") C.theme = "givre"; save(); applyTheme(); renderReglages(); return; }
   if (s) { C[s.dataset.set] = s.dataset.val; save(); applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo); renderReglages(); }
   if (a) { const k = a.dataset.act;
     if (k === "son") chime();
@@ -1020,7 +1226,7 @@ $("#rg-body").addEventListener("click", (e) => {
     if (k === "reload") location.reload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
 });
 let resetArm = 0; function confirmReset() { if (Date.now() - resetArm < 4000) return true; resetArm = Date.now(); toast("Touche encore pour tout remettre à zéro", "x"); return false; }
-$("#rg-body").addEventListener("change", (e) => { const k = e.target.dataset.in; if (!k) return; C[k] = typeof DEF[k] === "number" ? +e.target.value || DEF[k] : e.target.value; save(); applyTheme(); if (k === "scenes") renderAccueil(); });
+$("#rg-body").addEventListener("change", async (e) => { if (e.target.id === "rg-bgfile" && e.target.files[0]) { if (C.theme !== "givre") C.theme = "givre"; await setBgPhoto(e.target.files[0]); applyTheme(); renderReglages(); return; } const k = e.target.dataset.in; if (!k) return; C[k] = typeof DEF[k] === "number" ? +e.target.value || DEF[k] : e.target.value; save(); applyTheme(); if (k === "scenes") renderAccueil(); });
 
 /* ================= rendu, horloge, démarrage ================= */
 function render(v) {

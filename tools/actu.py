@@ -38,6 +38,10 @@ for f in cfg["feeds"]:
             if not t:
                 continue
             d = clean(txt(e, "description", "atom:summary", "atom:content"))
+            u = (txt(e, "link") or "").strip()
+            if not u:
+                l = e.find("atom:link", NS)
+                u = l.get("href", "") if l is not None else ""
             at = when(txt(e, "pubDate", "atom:updated", "atom:published", "{http://purl.org/dc/elements/1.1/}date"))
             img = ""
             m = e.find("enclosure")
@@ -50,7 +54,7 @@ for f in cfg["feeds"]:
                 img = m.get("url", "")
             if img and not img.startswith("https://"):
                 img = ""
-            items.append({"t": t[:200], "d": d[:400], "src": f["src"], "cat": f.get("cat", ""), "at": at, "img": img})
+            items.append({"t": t[:200], "d": d[:700], "u": u if u.startswith("http") else "", "src": f["src"], "cat": f.get("cat", ""), "at": at, "img": img})
     except Exception as ex:
         print("flux ignoré :", f["src"], ex)
 
