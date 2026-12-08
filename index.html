@@ -240,8 +240,9 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .tile.run{background:var(--acc);color:#fff}
 #v-transports{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px}
 .trtop{display:flex;align-items:center;gap:14px;min-width:0}
-.trtop .seg{width:380px}
-#tr-set{max-width:260px}#tr-set span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trtop .seg{width:470px}
+#tr-live .livetag{white-space:nowrap}
+#tr-set{max-width:200px;flex:none}#tr-set span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .trpane{min-height:0;display:grid;gap:16px}
 #tr-departs{grid-template-columns:minmax(0,1fr) 330px}
 .trside{display:flex;flex-direction:column;gap:16px;min-height:0}
@@ -481,7 +482,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     <section class="view" id="v-transports" data-v="transports">
       <div class="trtop">
         <img class="logo" data-logo style="height:32px" alt="Grand Reims Mobilités">
-        <div class="seg" id="tr-tabs"><button data-trtab="departs">Prochains départs</button><button data-trtab="ligne">Ligne en direct</button></div>
+        <div class="seg" id="tr-tabs"><button data-trtab="departs">Prochains départs</button><button data-trtab="ligne">Ma ligne</button><button data-trtab="auto">Prochain départ</button></div>
         <div style="flex:1"></div>
         <span id="tr-live"></span>
         <button class="btn" id="tr-set"><svg class="i"><use href="#i-pin"/></svg><span id="tr-stopname">Arrêt</span></button>
@@ -573,7 +574,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V1.9 · 8 déc. 2026";
+const VERSION = "V2.0 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -1111,9 +1112,10 @@ function stopDeps(stopName, horizon = 240, t = nowT()) {
 function renderTransports() {
   const tab = C.trTab || "departs";
   $("#tr-tabs").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.trtab === tab));
-  $("#tr-departs").hidden = tab !== "departs"; $("#tr-ligne").hidden = tab !== "ligne";
+  $("#tr-departs").hidden = tab !== "departs"; $("#tr-ligne").hidden = tab === "departs";
+  if (tab !== "departs") { const m = tab === "auto" ? "auto" : "ligne"; if (!C.lt || C.lt.mode !== m) { C.lt = { ...(C.lt || {}), mode: m }; LT.key = ""; $("#lt-bar").innerHTML = ""; } }
   $("#tr-stopname").textContent = C.stop;
-  $("#tr-live").innerHTML = `<span class="livetag small">${liveIc(RT.ok)}${RT.ok ? "Temps réel" : "Horaires théoriques"}</span>`;
+  $("#tr-live").innerHTML = `<span class="livetag small">${liveIc(RT.ok)}${RT.ok ? "Temps réel" : "Théorique"}</span>`;
   if (!net) { $("#tr-board").innerHTML = `<div class="dim">${esc(NETERR || "Chargement des horaires…")}</div>`; return; }
   if (tab === "departs") renderDeparts(); else renderLigne(!$("#lt-bar").children.length);
 }
@@ -1151,9 +1153,9 @@ function setupModal() {
 $("#modal").addEventListener("change", (e) => { if (e.target.id !== "ts-stop") return; const i = stopIdx(e.target.value); if (i < 0) return; C.stop = net.P[i][0]; const LD = lineDirsAt(C.stop); if (LD[0] && !LD.some((g) => g.line === C.line)) { C.line = LD[0].line; C.head = LD[0].head; } C.lt = null; save(); setupModal(); renderTransports(); });
 $("#modal").addEventListener("click", (e) => { const b = e.target.closest("[data-ts]"); if (!b) return; const [l, h] = b.dataset.ts.split("|"); C.line = l; C.head = h; save(); setupModal(); renderTransports(); });
 $("#v-transports").addEventListener("click", (e) => {
-  const tb = e.target.closest("[data-trtab]"); if (tb) { C.trTab = tb.dataset.trtab; save(); renderTransports(); return; }
+  const tb = e.target.closest("[data-trtab]"); if (tb) { C.trTab = tb.dataset.trtab; save(); $("#lt-bar").innerHTML = ""; renderTransports(); return; }
   if (e.target.closest("#tr-set")) { setupModal(); return; }
-  const r = e.target.closest("[data-lt]"); if (r && !r.classList.contains("none")) { const [l, h] = r.dataset.lt.split("|"); C.lt = { mode: "ligne", line: l, head: h }; C.trTab = "ligne"; save(); LT.key = ""; renderTransports(); return; }
+  const r = e.target.closest("[data-lt]"); if (r && !r.classList.contains("none")) { const [l, h] = r.dataset.lt.split("|"); C.lt = { mode: "ligne", line: l, head: h }; C.trTab = "ligne"; save(); LT.key = ""; $("#lt-bar").innerHTML = ""; renderTransports(); return; }
   const m = e.target.closest("[data-ltmode]"); if (m) { C.lt = { ...(C.lt || {}), mode: m.dataset.ltmode }; save(); LT.key = ""; renderLigne(true); return; }
   const pk = e.target.closest("[data-ltp]"); if (pk) { const [l, h] = pk.dataset.ltp.split("|"); C.lt = { mode: "ligne", line: l, head: h }; save(); LT.key = ""; renderLigne(true); return; }
   if (e.target.closest("#lt-test")) { SIM = SIM ? null : { r0: Date.now(), m0: paris().minF, speed: 30 }; LT.key = ""; renderLigne(true); toast(SIM ? "Test animé : le temps passe 30 fois plus vite" : "Retour à l'heure réelle", "play"); return; }
@@ -1177,12 +1179,11 @@ function ltPick() {
   return { lt, r: pool[0], next: pool.slice(1, 3) };
 }
 function renderLigne(full) {
-  if (!net || VIEW !== "transports" || (C.trTab || "departs") !== "ligne") return;
+  if (!net || VIEW !== "transports" || (C.trTab || "departs") === "departs") return;
   const t = nowT(), { lt, r, next } = ltPick();
   if (full) {
     const LD = lineDirsAt(C.stop), cur = { line: lt.line || C.line, head: lt.head || C.head };
-    $("#lt-bar").innerHTML = `<div class="seg"><button data-ltmode="ligne" class="${lt.mode !== "auto" ? "on" : ""}">Ma ligne</button><button data-ltmode="auto" class="${lt.mode === "auto" ? "on" : ""}">Prochain départ</button></div>
-      <div class="ltpick">${lt.mode === "auto" ? `<span class="small" style="align-self:center">Toutes les lignes de ${esc(C.stop)} : on suit le premier bus qui part, puis le suivant, quelle que soit la ligne.</span>` : LD.slice().sort((x, y) => (y.line === cur.line && norm(y.head) === norm(cur.head)) - (x.line === cur.line && norm(x.head) === norm(cur.head))).map((g) => `<button data-ltp="${esc(g.line)}|${esc(g.head)}" class="${g.line === cur.line && norm(g.head) === norm(cur.head) ? "on" : ""}">${badgeLv(g.line, 30)}${esc(g.head)}</button>`).join("")}</div>
+    $("#lt-bar").innerHTML = `<div class="ltpick">${lt.mode === "auto" ? `<span class="small" style="align-self:center">Toutes les lignes de ${esc(C.stop)} : on suit le premier bus qui part, puis le suivant, quelle que soit la ligne.</span>` : LD.slice().sort((x, y) => (y.line === cur.line && norm(y.head) === norm(cur.head)) - (x.line === cur.line && norm(x.head) === norm(cur.head))).map((g) => `<button data-ltp="${esc(g.line)}|${esc(g.head)}" class="${g.line === cur.line && norm(g.head) === norm(cur.head) ? "on" : ""}">${badgeLv(g.line, 30)}${esc(g.head)}</button>`).join("")}</div>
       <button class="btn${SIM ? " on" : ""}" id="lt-test">${ic(SIM ? "x" : "play")}${SIM ? "Arrêter le test" : "Test animé"}</button>`;
   }
   if (!r) { LT.key = ""; $("#lt-hero").innerHTML = `<div class="dim">Pas de passage dans les 4 prochaines heures.</div>`; $("#lt-info").innerHTML = ""; $("#lt-th").innerHTML = ""; return; }
@@ -1226,7 +1227,7 @@ function renderLigne(full) {
   bus.querySelector(".bt").textContent = T.state === "before" ? "au départ · " + hm(T.dp(0) % 1440) : wait < .75 ? (T.atStop && T.i === m ? "à quai" : "arrive") : Math.max(1, Math.floor(wait)) + " min" + (ahead ? " · à " + (m - T.next) + " arrêts" : "");
   const sc = $("#lt-th .simclk"); if (sc) sc.textContent = "Test animé · " + hm(Math.floor(t) % 1440);
 }
-setInterval(() => { if (VIEW === "transports" && (C.trTab || "departs") === "ligne" && !$("#tr-ligne").hidden) renderLigne(false); if (SIM && Date.now() - SIM.r0 > 6 * 60000) { SIM = null; LT.key = ""; } }, 300);
+setInterval(() => { if (VIEW === "transports" && (C.trTab || "departs") !== "departs" && !$("#tr-ligne").hidden) renderLigne(false); if (SIM && Date.now() - SIM.r0 > 6 * 60000) { SIM = null; LT.key = ""; } }, 300);
 
 /* ================= info trafic ================= */
 let TF = null;
