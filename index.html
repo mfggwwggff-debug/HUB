@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700&family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;500&family=Space+Grotesk:wght@300;500&family=Bebas+Neue&family=DM+Serif+Display&family=Fraunces:opsz,wght@9..144,300&display=swap" rel="stylesheet">
 <style>
 /* ---------- thèmes : Verre givré / Studio × clair / sombre ---------- */
 :root{--rail:68px}
@@ -60,11 +60,55 @@ html[data-theme=studio] .h1{font-weight:500}
 .seg button.on{background:var(--strong);color:var(--onstrong)}
 .scroll{overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
 .row{display:flex;align-items:center;gap:12px}
+/* animations : apparition, appui, valeurs qui changent */
+@keyframes popin{from{opacity:0;transform:translateY(14px) scale(.97)}}
+@keyframes fadein{from{opacity:0}}
+@keyframes roll{from{opacity:0;transform:translateY(.4em)}}
+@keyframes jig{from{transform:rotate(-.7deg)}to{transform:rotate(.7deg)}}
+.view.on>*{animation:popin .5s cubic-bezier(.2,.9,.25,1.15) both}
+.view.on>*:nth-child(2){animation-delay:.05s}.view.on>*:nth-child(3){animation-delay:.1s}.view.on>*:nth-child(4){animation-delay:.15s}
+.scenes>*,.tiles>*,.grid2>*,.grid3>*{animation:popin .45s cubic-bezier(.2,.9,.25,1.15) both}
+.scenes>*:nth-child(2),.tiles>*:nth-child(2),.grid3>*:nth-child(2),.grid2>*:nth-child(2){animation-delay:.04s}
+.scenes>*:nth-child(3),.tiles>*:nth-child(3),.grid3>*:nth-child(3),.grid2>*:nth-child(3){animation-delay:.08s}
+.scenes>*:nth-child(4),.tiles>*:nth-child(4),.grid3>*:nth-child(4),.grid2>*:nth-child(4){animation-delay:.12s}
+.scenes>*:nth-child(5),.tiles>*:nth-child(5),.grid3>*:nth-child(5),.grid2>*:nth-child(5){animation-delay:.16s}
+.scenes>*:nth-child(n+6),.tiles>*:nth-child(n+6),.grid3>*:nth-child(n+6),.grid2>*:nth-child(n+6){animation-delay:.2s}
+.press{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .25s;cursor:pointer;will-change:transform}
+.press.down{transform:scale(.955);transition-duration:.12s}
+.roll{display:inline-block;animation:roll .55s cubic-bezier(.2,.9,.25,1.2)}
+#veille,#nuit,#off,#modal,#rotpill{animation:fadein .6s ease both}
+#modal .box{animation:popin .45s cubic-bezier(.2,.9,.25,1.2) both}
+.rail{position:relative;overflow:hidden;touch-action:none}
+.rail .glide{position:absolute;left:6px;right:6px;top:0;height:56px;border-radius:20px;background:var(--strong);z-index:0;transition:transform .45s cubic-bezier(.34,1.45,.64,1),opacity .2s,height .3s;pointer-events:none}
+html[data-theme=givre] .rail .glide{background:var(--chip2);box-shadow:inset 0 1px 1px rgba(255,255,255,.6)}
+.rail.drag .glide{transition:transform .07s linear;transform-origin:center}
+.rail .nv{z-index:1;transition:transform .3s cubic-bezier(.34,1.56,.64,1),color .2s}
+.rail .nv.on{background:transparent!important}
+.rail .nv.hov{transform:scale(1.2)}
+#v-accueil.editing .slot,#v-accueil.editing .sc{animation:jig .28s ease-in-out infinite alternate}
+#v-accueil.editing .slot:nth-child(2n),#v-accueil.editing .sc:nth-child(2n){animation-delay:-.14s}
+.dragging{z-index:50;opacity:.92;box-shadow:0 30px 60px rgba(0,0,0,.25)!important;animation:none!important;transition:none!important}
+.drop-target{outline:3px dashed var(--acc);outline-offset:4px}
+#editbar{position:fixed;top:max(18px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);z-index:40;display:flex;gap:10px;align-items:center;padding:8px 8px 8px 18px;border-radius:999px;background:var(--strong);color:var(--onstrong);font-weight:600;box-shadow:0 10px 30px rgba(0,0,0,.25);animation:popin .4s cubic-bezier(.2,.9,.25,1.2)}
+#editbar button{border:0;border-radius:999px;height:40px;padding:0 16px;background:var(--acc);color:#fff;font-weight:700}
+#rotpill{position:fixed;bottom:max(18px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:15;display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;border-radius:999px;background:var(--strong);color:var(--onstrong);font-weight:600;font-size:15px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+#rotpill .pb{width:90px;height:6px;border-radius:999px;background:rgba(127,127,127,.35);overflow:hidden}
+#rotpill .pb span{display:block;height:100%;background:var(--acc);transform-origin:left}
+#rotpill button{border:0;border-radius:999px;height:38px;padding:0 14px;background:var(--acc);color:#fff;font-weight:700}
+.artgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.artgrid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:var(--chip);display:block}
+.prev{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#0b0f17;color:#fff}
+.prev .stage{position:absolute;left:0;top:0;width:1080px;height:810px;transform-origin:0 0}
+.prev .stage .clk{position:absolute;left:48px;bottom:40px}
+.prev .stage .comps{display:flex;gap:26px;font-size:24px;margin-top:14px;align-items:center}
+.prev .stage .comps span{display:inline-flex;align-items:center;gap:8px}
+.fontopt{min-height:46px;padding:0 14px;border-radius:14px;border:1px solid var(--pbd);background:var(--chip);font-size:20px}
+.fontopt.on{background:var(--strong);color:var(--onstrong)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 
 /* ---------- barre de navigation ---------- */
 .rail{width:var(--rail);flex:none;display:flex;flex-direction:column;gap:4px;padding:12px 6px;border-radius:var(--rad);background:var(--panel);border:1px solid var(--pbd);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow)}
-.rail .nv{height:56px;border-radius:20px;border:0;background:transparent;color:var(--dim);display:grid;place-items:center;font-size:24px;padding:0;position:relative}
+.rail .nv{height:56px;flex:0 1 56px;min-height:40px;border-radius:20px;border:0;background:transparent;color:var(--dim);display:grid;place-items:center;font-size:24px;padding:0;position:relative}
 .rail .nv.on{background:var(--strong);color:var(--onstrong)}
 html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .rail .nv .dot{position:absolute;top:9px;right:9px;width:8px;height:8px;border-radius:50%;background:var(--ok)}
@@ -75,10 +119,11 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .view.on{display:grid}
 
 /* ---------- accueil ---------- */
-#v-accueil{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) 108px;gap:16px}
+#v-accueil{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) 108px;grid-template-areas:"a b" "c b" "d d";gap:16px}
+#v-accueil .slot[data-slot=a]{grid-area:a}#v-accueil .slot[data-slot=b]{grid-area:b}#v-accueil .slot[data-slot=c]{grid-area:c}
 #acc-clock{display:flex;flex-direction:column;justify-content:space-between;gap:10px}
 #acc-clock .big{font-size:clamp(96px,12.5vw,150px)}
-#acc-bus{grid-row:1/3;grid-column:2;display:flex;flex-direction:column}
+#acc-bus{display:flex;flex-direction:column}
 #tr-hero{display:flex;flex-direction:column}
 .busmin{display:flex;align-items:baseline;gap:10px;margin-top:auto}
 .busmin .big{font-size:clamp(90px,11vw,140px)}
@@ -97,7 +142,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-top:12px;border-top:1px solid var(--line)}
 .hours div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px}
 .hours b{font-size:17px;font-weight:600}
-.scenes{grid-column:1/3;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}
+.scenes{grid-area:d;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}
 .sc{border-radius:24px;border:1px solid var(--pbd);background:var(--panel);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;padding:0 6px;transition:transform .12s}
 .sc .i{font-size:30px}
 .sc span{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -129,9 +174,7 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 #v-trafic,#v-actu,#v-galerie,#v-reglages,#v-rotation{grid-template-rows:auto minmax(0,1fr);gap:16px}
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start}
-#v-plans{grid-template-columns:minmax(0,1fr) 270px;gap:16px}
-#plan-box{position:relative;overflow:hidden;padding:0;background:#fff}
-#plan-img{position:absolute;left:50%;top:50%;transform-origin:center;max-width:none;touch-action:none}
+#v-art{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px}
 #v-meteo{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px}
 .mod{display:flex;flex-direction:column;gap:10px;padding:14px}
 .mod .pv{height:96px;border-radius:18px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between}
@@ -143,15 +186,20 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 .ov{position:fixed;inset:0;z-index:20}
 #veille{background:#0b0f17;color:#fff;cursor:pointer}
 #veille .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#veille .artbg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(30px) brightness(.55)}
+#veille .artfg{position:absolute;inset:6% 6% 14% 6%;width:88%;height:80%;object-fit:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+#veille .comps{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:22px;font-weight:300}
+#veille .comps span{display:inline-flex;align-items:center;gap:8px}
 #veille svg.art{background:#0b0f17}
 #veille .scrim{position:absolute;inset:0;background:radial-gradient(ellipse at 0% 100%,rgba(11,15,23,.85) 0,rgba(11,15,23,.55) 28%,rgba(11,15,23,0) 55%)}
 #veille .clk{position:absolute;left:44px;bottom:40px;text-shadow:0 2px 24px rgba(10,10,30,.45);font-family:Manrope,system-ui,sans-serif}
-#veille .clk .big{font-size:clamp(120px,18vw,200px);font-weight:200}
-#veille .bus{position:absolute;top:28px;right:30px;display:flex;align-items:center;gap:10px;height:46px;padding:0 16px 0 8px;border-radius:999px;background:rgba(11,15,23,.45);border:1px solid rgba(255,255,255,.25);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);font:500 16px Manrope,sans-serif}
+#veille .clk .big{font-weight:200}
+#veille .busold{position:absolute;top:28px;right:30px;display:flex;align-items:center;gap:10px;height:46px;padding:0 16px 0 8px;border-radius:999px;background:rgba(11,15,23,.45);border:1px solid rgba(255,255,255,.25);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);font:500 16px Manrope,sans-serif}
 #veille .cap{position:absolute;right:30px;bottom:30px;text-align:right;font:400 13px/1.5 Manrope,sans-serif;color:#d8dbe4}
 #nuit{background:#000;color:#e0533f;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Manrope,sans-serif;cursor:pointer}
-#nuit .big{font-size:clamp(160px,24vw,260px);font-weight:200}
-#nuit .sub{display:flex;gap:20px;margin-top:26px;font-size:22px;color:#d9473a}
+#nuit .big{font-weight:200;line-height:.9}
+#nuit .sub{display:flex;gap:22px;margin-top:26px;font-size:22px;color:#d9473a;align-items:center}
+#nuit .sub span{display:inline-flex;align-items:center;gap:8px}
 #off{background:#000;cursor:pointer}
 #modal{background:rgba(5,8,14,.45);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);display:flex;align-items:center;justify-content:center;padding:30px}
 html[data-theme=givre] #modal .box{background:var(--bg)}
@@ -169,13 +217,11 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   .rail .nv{flex:1;height:58px}
   .rail .sp{display:none}
   .rail .ib{width:58px;height:58px}
-  #v-accueil{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(320px,1fr) auto auto}
+  #v-accueil{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(320px,1fr) auto auto;grid-template-areas:"a" "b" "c" "d"}
   #acc-clock .big{font-size:100px}
   #acc-wx .hours{display:none}
-  #acc-bus{grid-row:2;grid-column:1}
-  #acc-wx{grid-row:3}
-  .scenes{grid-column:1;grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:84px}
-  #v-transports,#v-meteo,#v-plans{grid-template-columns:minmax(0,1fr);overflow:auto}
+  .scenes{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:84px}
+  #v-transports,#v-meteo,#v-art{grid-template-columns:minmax(0,1fr);overflow:auto}
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 </style>
@@ -235,13 +281,13 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   <main id="views">
 
     <section class="view" id="v-accueil" data-v="accueil">
-      <div class="card" id="acc-clock">
+      <div class="card slot press" id="acc-clock" data-card="clock" data-open="art">
         <div class="row" style="justify-content:space-between"><span class="chip" id="acc-date">&nbsp;</span><span id="acc-net" class="small"></span></div>
         <div class="big" id="acc-time">--:--</div>
         <div class="pill" id="acc-rem" hidden><svg class="i" style="color:var(--sun)"><use href="#i-bell"/></svg><span></span></div>
       </div>
-      <div class="hero" id="acc-bus"></div>
-      <div class="card" id="acc-wx"></div>
+      <div class="hero slot press" id="acc-bus" data-card="bus" data-open="transports"></div>
+      <div class="card slot press" id="acc-wx" data-card="wx" data-open="meteo"></div>
       <div class="scenes" id="acc-scenes"></div>
     </section>
 
@@ -278,14 +324,15 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
       </div>
     </section>
 
-    <section class="view" id="v-plans" data-v="plans">
-      <div class="card" id="plan-box"><img id="plan-img" alt="Plan du réseau" draggable="false">
-        <div style="position:absolute;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px">
-          <button class="ib pri" id="pl-in" aria-label="Zoomer"><svg class="i"><use href="#i-plus"/></svg></button>
-          <button class="ib pri" id="pl-out" aria-label="Dézoomer"><svg class="i"><use href="#i-minus"/></svg></button>
-        </div>
+    <section class="view" id="v-art" data-v="art">
+      <div class="head" style="grid-column:1/-1"><h1 class="h1">Mode Art</h1><span class="small">Écran de veille quand personne n'est là</span><button class="btn pri" id="art-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer maintenant</button></div>
+      <div class="scroll" style="display:flex;flex-direction:column;gap:16px;min-height:0">
+        <div class="card set" id="art-cols"></div>
+        <div class="card set" id="art-lib"></div>
       </div>
-      <div class="card scroll" style="display:flex;flex-direction:column;gap:10px"><img class="logo" data-logo alt="Grand Reims Mobilités" style="height:30px;align-self:flex-start"><h1 class="h1">Plans</h1><div id="pl-list" style="display:flex;flex-direction:column;gap:8px"></div></div>
+      <div class="scroll" style="display:flex;flex-direction:column;gap:16px;min-height:0">
+        <div class="card set" id="art-style"></div>
+      </div>
     </section>
 
     <section class="view" id="v-meteo" data-v="meteo">
@@ -308,11 +355,11 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-rotation" data-v="rotation">
-      <div class="head"><h1 class="h1">Rotation et capteurs</h1><span class="small" id="ro-status" style="margin-left:auto"></span></div>
+      <div class="head"><h1 class="h1">Rotation et capteurs</h1><span class="small" id="ro-status"></span><button class="btn pri" id="ro-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer la rotation</button></div>
       <div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0">
         <div class="card scroll list" id="ro-list"></div>
         <div class="scroll" style="display:flex;flex-direction:column;gap:16px">
-          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div><div class="row"><label style="flex:1">Rotation active</label><button class="sw" id="ro-on" aria-label="Rotation active"></button></div><div class="small">Pause de 2 min quand on touche l'écran.</div></div>
+          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div><div class="row"><label style="flex:1">Lancer seule après 2 min sans toucher l'écran</label><button class="sw" id="ro-on" aria-label="Rotation automatique"></button></div><div class="small">Un appui n'importe où arrête la rotation.</div></div>
           <div class="card set" id="ro-sensors"></div>
         </div>
       </div>
@@ -327,10 +374,10 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 </div>
 
 <div class="ov" id="veille" hidden></div>
-<div class="ov" id="nuit" hidden><div class="big" id="nu-time">--:--</div><div class="sub" id="nu-sub"></div><div style="position:absolute;bottom:30px;font-size:14px;color:#d9473a">Rouge seulement · touche pour revenir</div></div>
+<div class="ov" id="nuit" hidden><div id="nu-time"></div><div class="sub" id="nu-sub"></div><div style="position:absolute;bottom:30px;font-size:14px;color:#d9473a">Rouge seulement · touche pour revenir</div></div>
 <div class="ov" id="off" hidden></div>
 <div class="ov" id="modal" hidden><div class="hero box" id="modal-box"></div></div>
-<div class="ov" id="start"><div class="lg"><svg class="i"><use href="#i-home"/></svg></div><h1 class="h1" style="font-size:40px">Hub maison</h1><p class="dim" style="max-width:480px;margin:0">Touche l'écran pour démarrer : son, voix, écran toujours allumé et caméra (si elle est activée dans Rotation et capteurs).</p><p class="small" id="st-load">Chargement des horaires…</p></div>
+<div class="ov" id="start"><div class="lg"><svg class="i"><use href="#i-home"/></svg></div><h1 class="h1" style="font-size:40px">Hub maison</h1><p class="dim" style="max-width:480px;margin:0">Touche l'écran pour démarrer : bips d'alerte, écran toujours allumé et caméra (si elle est activée dans Rotation et capteurs).</p><p class="small" id="st-load">Chargement des horaires…</p></div>
 <div id="toast" role="status"></div>
 <video id="cam" playsinline muted style="display:none"></video>
 <canvas id="cv" width="48" height="36" style="display:none"></canvas>
@@ -345,7 +392,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V1 · 7 déc. 2026";
+const VERSION = "V1.1 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -364,9 +411,12 @@ const DEF = {
   rem: "22:30 | 0-6 | Il est tard, mode nuit conseillé",
   departAlert: true, departFrom: "07:30", departTo: "08:30", departDays: "1-5",
   rot: ["accueil", "transports", "meteo", "trafic"], rotOn: false, rotSec: 30,
-  pinned: ["accueil", "maison", "transports", "meteo", "actu", "trafic", "plans"],
+  pinned: ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"],
+  layout: { clock: "a", bus: "b", wx: "c" },
+  vStyle: { font: "Manrope", size: "L", comps: ["date", "bus", "meteo"] },
+  nStyle: { font: "Manrope", size: "XL", comps: ["bus", "meteo"] },
   cam: false, darkOff: true, idle: 5, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
-  art: ["coteaux", "reseau"], artMin: 10, artBus: true,
+  art: ["oeuvres", "coteaux", "reseau"], artMin: 10,
   feeds: "",
 };
 let C = Object.assign({}, DEF, store.get("cfg", {}));
@@ -396,26 +446,51 @@ const MODS = {
   meteo: { n: "Météo", i: "cloudsun", d: "Maintenant, cette nuit, 7 jours" },
   actu: { n: "Actu", i: "news", d: "Titres des flux RSS" },
   trafic: { n: "Info trafic", i: "alert", d: "Perturbations du réseau" },
-  plans: { n: "Plans", i: "map", d: "Plans officiels du réseau" },
+  art: { n: "Mode Art", i: "art", d: "Écran de veille, œuvres et heure" },
   galerie: { n: "Galerie", i: "grid", d: "Choisir les modules" },
   rotation: { n: "Rotation", i: "rot", d: "Défilement et capteurs" },
   reglages: { n: "Réglages", i: "sliders", d: "Apparence, arrêt, scènes" },
 };
 let VIEW = "accueil";
 function renderRail() {
-  const items = C.pinned.filter((k) => MODS[k] && k !== "galerie" && k !== "rotation" && k !== "reglages");
-  $("#rail").innerHTML = items.map((k) => `<button class="nv${VIEW === k ? " on" : ""}" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}</button>`).join("")
+  const items = C.pinned.filter((k) => MODS[k] && !["galerie", "rotation", "reglages"].includes(k));
+  $("#rail").innerHTML = `<span class="glide"></span>` + items.map((k) => `<button class="nv${VIEW === k ? " on" : ""}" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}</button>`).join("")
     + `<button class="nv${VIEW === "galerie" ? " on" : ""}" data-go="galerie" aria-label="Galerie">${ic("grid")}</button>`
     + `<button class="nv${VIEW === "rotation" ? " on" : ""}" data-go="rotation" aria-label="Rotation et capteurs">${ic("rot")}${C.rotOn ? '<span class="dot"></span>' : ""}</button>`
-    + `<span class="sp"></span><button class="ib pri" id="mic" aria-label="Commande vocale">${ic("mic")}</button><button class="nv${VIEW === "reglages" ? " on" : ""}" data-go="reglages" aria-label="Réglages">${ic("sliders")}</button>`;
+    + `<span class="sp"></span><button class="nv${VIEW === "reglages" ? " on" : ""}" data-go="reglages" aria-label="Réglages">${ic("sliders")}</button>`;
+  placeGlide();
 }
-function go(v) {
+function placeGlide(target) {
+  const rail = $("#rail"), g = rail.querySelector(".glide"), on = target || rail.querySelector(".nv.on");
+  if (!g) return;
+  if (!on) { g.style.opacity = 0; return; }
+  const vert = getComputedStyle(rail).flexDirection === "column";
+  g.style.opacity = 1;
+  if (vert) { g.style.left = "6px"; g.style.right = "6px"; g.style.width = ""; g.style.height = on.offsetHeight + "px"; g.style.transform = `translateY(${on.offsetTop}px)`; }
+  else { g.style.left = "0"; g.style.right = "auto"; g.style.width = on.offsetWidth + "px"; g.style.height = on.offsetHeight + "px"; g.style.top = on.offsetTop + "px"; g.style.transform = `translateX(${on.offsetLeft}px)`; }
+}
+function go(v, from) {
   if (!MODS[v]) v = "accueil";
+  if (EDIT) endEdit();
   VIEW = v;
   document.querySelectorAll(".view").forEach((s) => s.classList.toggle("on", s.dataset.v === v));
-  renderRail(); render(v);
+  renderRail(); ROLL = {}; render(v);
 }
-$("#rail").addEventListener("click", (e) => { const b = e.target.closest("[data-go]"); if (b) { userTouch(); go(b.dataset.go); } else if (e.target.closest("#mic")) listen(); });
+// barre : glisser le doigt d'un écran à l'autre, comme la barre d'onglets d'iOS
+{ const rail = $("#rail"); let drag = null;
+  const itemAt = (x, y) => { const el = document.elementFromPoint(x, y); return el && el.closest(".nv"); };
+  rail.addEventListener("pointerdown", (e) => { const b = e.target.closest(".nv"); if (!b) return; drag = { b, moved: false, y0: e.clientY, x0: e.clientX }; rail.setPointerCapture(e.pointerId); b.classList.add("hov"); placeGlide(b); });
+  rail.addEventListener("pointermove", (e) => {
+    if (!drag) return; if (Math.abs(e.clientY - drag.y0) + Math.abs(e.clientX - drag.x0) > 6) drag.moved = true;
+    if (!drag.moved) return; rail.classList.add("drag");
+    const g = rail.querySelector(".glide"), vert = getComputedStyle(rail).flexDirection === "column", r = rail.getBoundingClientRect();
+    if (vert) g.style.transform = `translateY(${Math.max(0, Math.min(r.height - g.offsetHeight, e.clientY - r.top - g.offsetHeight / 2))}px) scale(1.06)`;
+    else g.style.transform = `translateX(${Math.max(0, Math.min(r.width - g.offsetWidth, e.clientX - r.left - g.offsetWidth / 2))}px) scale(1.06)`;
+    const b = itemAt(e.clientX, e.clientY); if (b && b !== drag.b) { drag.b.classList.remove("hov"); drag.b = b; b.classList.add("hov"); }
+  });
+  const end = (e) => { if (!drag) return; rail.classList.remove("drag"); drag.b.classList.remove("hov"); const b = drag.b; drag = null; userTouch(); if (b.dataset.go) go(b.dataset.go); else placeGlide(); };
+  rail.addEventListener("pointerup", end); rail.addEventListener("pointercancel", end);
+  window.addEventListener("resize", () => placeGlide()); }
 
 /* ================= son, voix, bandeau, fenêtre ================= */
 let AC = null;
@@ -423,17 +498,16 @@ function chime(kind = "info") {
   if (!AC) return; const t = AC.currentTime, notes = kind === "alert" ? [880, 660, 880] : [660, 990];
   notes.forEach((f, i) => { const o = AC.createOscillator(), g = AC.createGain(); o.type = "sine"; o.frequency.value = f; g.gain.setValueAtTime(0, t + i * .18); g.gain.linearRampToValueAtTime(.25, t + i * .18 + .02); g.gain.exponentialRampToValueAtTime(.001, t + i * .18 + .5); o.connect(g).connect(AC.destination); o.start(t + i * .18); o.stop(t + i * .18 + .55); });
 }
-function say(txt) { try { if (!("speechSynthesis" in window)) return; const u = new SpeechSynthesisUtterance(txt); u.lang = "fr-FR"; u.rate = 1.02; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} }
 let tT = 0;
 function toast(msg, icon = "bell") { const t = $("#toast"); t.innerHTML = ic(icon) + `<span>${esc(msg)}</span>`; t.classList.add("on"); clearTimeout(tT); tT = setTimeout(() => t.classList.remove("on"), 5500); }
 let modalT = 0;
 function modal(html, ms = 60000) { $("#modal-box").innerHTML = html; $("#modal").hidden = false; clearTimeout(modalT); if (ms) modalT = setTimeout(closeModal, ms); }
-function closeModal() { $("#modal").hidden = true; clearTimeout(modalT); clearInterval(DEP.timer); }
+function closeModal() { $("#modal").hidden = true; clearTimeout(modalT); }
 $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal" || e.target.closest("[data-close]")) closeModal(); });
 function alertBig(title, sub, icon = "bell", buttons = "") {
   wake("alerte");
   modal(`<span style="width:96px;height:96px;border-radius:50%;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:46px">${ic(icon)}</span><div style="font-size:50px;font-weight:600;line-height:1.05;letter-spacing:-.04em">${esc(title)}</div><div class="dim" style="font-size:18px">${esc(sub)}</div><div class="row" style="gap:10px;margin-top:14px">${buttons || '<button class="btn pri" data-close>OK</button>'}</div>`);
-  chime("alert"); setTimeout(() => say(title + ". " + sub), 650);
+  chime("alert");
 }
 
 /* ================= données réseau (appli horaires) ================= */
@@ -444,7 +518,7 @@ async function loadNet() {
     let html = "", base = "";
     for (const b of APP_CANDIDATES()) { try { const r = await fetch(b + "index.html", { cache: "no-cache" }); if (r.ok) { html = await r.text(); base = b; break; } } catch (e) {} }
     if (!base) throw new Error("appli horaires injoignable");
-    BASE = base; loadTrafic(); loadPlans();
+    BASE = base; loadTrafic();
     await loadScript(base + "build/engine.js");
     await loadScript(base + "build/rt.js");
     const m = html.match(/<script[^>]*id="gtfs"[^>]*>([\s\S]*?)<\/script>/);
@@ -508,7 +582,7 @@ function runShortcut(name, label) {
   const back = encodeURIComponent(location.href.split("#")[0]);
   location.href = `shortcuts://x-callback-url/run-shortcut?name=${encodeURIComponent(name)}&x-success=${back}&x-cancel=${back}&x-error=${back}`;
 }
-function runScene(s) { if (/pars|depart/.test(norm(s.label + s.sc))) { openDepart(true); return; } runShortcut(s.sc, s.label); }
+function runScene(s) { runShortcut(s.sc, s.label); }
 function wxIcon(c, day) { return c === 0 ? (day ? ["sun", "var(--sun)"] : ["moon", ""]) : c <= 2 ? ["cloudsun", day ? "var(--sun)" : ""] : c === 3 ? ["cloud", ""] : c <= 48 ? ["fog", ""] : c >= 95 ? ["storm", "var(--acc)"] : (c >= 71 && c <= 77) || c === 85 || c === 86 ? ["snow", "var(--acc)"] : ["rain", "var(--acc)"]; }
 const WMO = { 0: "Ciel clair", 1: "Peu nuageux", 2: "Nuageux", 3: "Couvert", 45: "Brouillard", 48: "Brouillard givrant", 51: "Bruine", 53: "Bruine", 55: "Bruine forte", 56: "Bruine verglaçante", 57: "Bruine verglaçante", 61: "Pluie faible", 63: "Pluie", 65: "Forte pluie", 66: "Pluie verglaçante", 67: "Pluie verglaçante", 71: "Neige faible", 73: "Neige", 75: "Forte neige", 77: "Grésil", 80: "Averses", 81: "Averses", 82: "Fortes averses", 85: "Averses de neige", 86: "Averses de neige", 95: "Orage", 96: "Orage et grêle", 99: "Orage et grêle" };
 function busCard(list, opts = {}) {
@@ -522,12 +596,13 @@ function busCard(list, opts = {}) {
   const track = `<div class="track"><span class="now"></span>${list.slice(0, 4).map((b, i) => `<div class="stop${i ? "" : " first"}" style="left:${Math.min(Math.max(b.wait / span * 100, 5), 96)}%"><span class="pin">${i ? "" : ic("bus")}</span><span${i ? ' class="dim"' : ""}>${hm(b.t)}</span></div>`).join("")}</div>`;
   const tf = trafficFor(C.line).filter((x) => !x.end || x.end >= paris().iso);
   const tfc = opts.track === false || !tf.length ? "" : `<button class="chip" data-go-v="trafic" style="margin-top:16px;align-self:flex-start;background:var(--herochip);border-color:transparent;color:inherit">${ic("alert", "color:var(--warn)")}<span style="overflow:hidden;text-overflow:ellipsis;max-width:330px">${esc(tf[0].t)}</span>${tf.length > 1 ? `<b>+${tf.length - 1}</b>` : ""}</button>`;
-  return head + tfc + `<div class="busmin"><span class="big">${w < 1 ? "0" : w}</span><small>min</small></div>
+  return head + tfc + `<div class="busmin"><span class="big" data-roll="busmin">${w < 1 ? "0" : w}</span><small>min</small></div>
     <div class="dim" style="font-size:17px;margin-top:8px">Départ ${hm(f.t)}${late}${leave > 0 && leave < 30 ? ` · pars dans ${Math.floor(leave)} min` : leave <= 0 && f.wait > 0 ? " · pars maintenant" : ""}</div>${opts.track === false ? "" : track}`;
 }
 function renderAccueil() {
   const p = paris();
-  $("#acc-time").textContent = `${pad(p.h)}:${pad(p.m)}`;
+  $("#acc-time").innerHTML = rolls(`${pad(p.h)}:${pad(p.m)}`, "t");
+  for (const [k, sl] of Object.entries(C.layout)) { const el = document.querySelector(`[data-card="${k}"]`); if (el) el.dataset.slot = sl; }
   $("#acc-date").textContent = `${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}`;
   $("#acc-net").innerHTML = navigator.onLine ? "" : ic("wifioff", "font-size:22px;color:var(--warn)");
   const rem = nextReminder();
@@ -535,9 +610,34 @@ function renderAccueil() {
   $("#acc-bus").innerHTML = busCard(nextBuses(C.stop, C.line, C.head, 4));
   $("#acc-wx").innerHTML = wxCard();
   const S = parseList(C.scenes).slice(0, 6);
-  $("#acc-scenes").innerHTML = S.map((s, i) => `<button class="sc" data-scene="${i}">${ic(s.icon)}<span>${esc(s.label)}</span></button>`).join("");
+  const html = S.map((s, i) => `<button class="sc press" data-scene="${i}">${ic(s.icon)}<span>${esc(s.label)}</span></button>`).join("");
+  if ($("#acc-scenes").dataset.h !== html) { $("#acc-scenes").innerHTML = html; $("#acc-scenes").dataset.h = html; }
+  applyRolls($("#v-accueil"));
 }
-document.addEventListener("click", (e) => { const g = e.target.closest("[data-go-v]"); if (g) go(g.dataset.goV); });
+document.addEventListener("click", (e) => {
+  if (EDIT || Date.now() - LP.at < 700) return;
+  const g = e.target.closest("[data-go-v]"); if (g) { e.stopPropagation(); go(g.dataset.goV); return; }
+  const o = e.target.closest("[data-open]"); if (o && !e.target.closest("button")) go(o.dataset.open);
+});
+// valeurs qui changent : chiffre qui roule
+let ROLL = {};
+const rolls = (txt, key) => [...txt].map((ch, i) => `<span data-roll="${key}${i}">${ch}</span>`).join("");
+function applyRolls(root) { root.querySelectorAll("[data-roll]").forEach((el) => { const k = el.dataset.roll, v = el.textContent; if (ROLL[k] !== undefined && ROLL[k] !== v) el.classList.add("roll"); ROLL[k] = v; }); }
+// appui : petit rebond
+document.addEventListener("pointerdown", (e) => { const t = e.target.closest(".press,.sc,.tile,.btn,.chip,.ib,.lines button,.dirs button"); if (!t) return; t.classList.add("press", "down"); const up = () => { t.classList.remove("down"); window.removeEventListener("pointerup", up); window.removeEventListener("pointercancel", up); }; window.addEventListener("pointerup", up); window.addEventListener("pointercancel", up); }, { passive: true });
+// appui long sur l'accueil : réarranger
+let EDIT = false; const LP = { t: 0, at: 0 };
+$("#v-accueil").addEventListener("pointerdown", (e) => { if (EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; const x = e.clientX, y = e.clientY; clearTimeout(LP.t); LP.t = setTimeout(() => { LP.at = Date.now(); startEdit(); }, 600); const mv = (ev) => { if (Math.abs(ev.clientX - x) + Math.abs(ev.clientY - y) > 10) cancel(); }; const cancel = () => { clearTimeout(LP.t); window.removeEventListener("pointermove", mv); window.removeEventListener("pointerup", cancel); }; window.addEventListener("pointermove", mv); window.addEventListener("pointerup", cancel); });
+function startEdit() { EDIT = true; $("#v-accueil").classList.add("editing"); const b = document.createElement("div"); b.id = "editbar"; b.innerHTML = `<span>Glisse les blocs pour les échanger</span><button id="edit-ok">Terminé</button>`; document.body.appendChild(b); $("#edit-ok").addEventListener("click", endEdit); }
+function endEdit() { EDIT = false; $("#v-accueil").classList.remove("editing"); const b = $("#editbar"); if (b) b.remove(); save(); LP.at = Date.now(); }
+{ let d = null;
+  $("#v-accueil").addEventListener("pointerdown", (e) => { if (!EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; e.preventDefault(); d = { c, x: e.clientX, y: e.clientY, over: null }; c.classList.add("dragging"); c.setPointerCapture(e.pointerId); });
+  $("#v-accueil").addEventListener("pointermove", (e) => { if (!d) return; d.c.style.transform = `translate(${e.clientX - d.x}px,${e.clientY - d.y}px) scale(1.03)`; d.c.style.visibility = "hidden"; const under = document.elementFromPoint(e.clientX, e.clientY); d.c.style.visibility = ""; const t = under && under.closest(d.c.classList.contains("sc") ? ".sc" : ".slot"); if (d.over && d.over !== t) d.over.classList.remove("drop-target"); d.over = t && t !== d.c ? t : null; if (d.over) d.over.classList.add("drop-target"); });
+  const drop = () => { if (!d) return; const { c, over } = d; d = null; c.classList.remove("dragging"); c.style.transform = ""; if (!over) return; over.classList.remove("drop-target");
+    if (c.classList.contains("sc")) { const L = C.scenes.split("\n"); const lines = parseList(C.scenes); const a = +c.dataset.scene, b = +over.dataset.scene; const raw = L.filter((l) => l.split("|").length >= 2 && l.split("|")[0].trim() && l.split("|")[1].trim()); [raw[a], raw[b]] = [raw[b], raw[a]]; C.scenes = raw.join("\n"); }
+    else { const ka = c.dataset.card, kb = over.dataset.card; [C.layout[ka], C.layout[kb]] = [C.layout[kb], C.layout[ka]]; }
+    save(); renderAccueil(); };
+  $("#v-accueil").addEventListener("pointerup", drop); $("#v-accueil").addEventListener("pointercancel", drop); }
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-scene]"); if (!b) return;
   const s = parseList(C.scenes)[+b.dataset.scene]; if (!s) return;
@@ -558,7 +658,7 @@ function wxCard() {
   if (!WX || !WX.current) return `<div class="dim">Météo en chargement…</div>`;
   const c = WX.current, [n, col] = wxIcon(c.weather_code, c.is_day), h = WX.hourly, i0 = hourIdx();
   const hrs = [2, 4, 6, 8].map((d) => i0 + d).filter((i) => h.time[i]).map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i]; return `<div><span class="dim">${+h.time[i].slice(11, 13)} h</span>${ic(hn, `font-size:26px;color:${hc || "inherit"}`)}<b>${Math.round(h.temperature_2m[i])}°</b><span style="font-size:13px;color:var(--acc);min-height:17px">${pr >= 30 ? pr + " %" : ""}</span></div>`; }).join("");
-  return `<div class="row" style="gap:16px">${ic(n, `font-size:60px;stroke-width:1.4;color:${col || "inherit"}`)}<span class="big" style="font-size:58px">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:19px;font-weight:600">${esc(WMO[c.weather_code] || "")}</div><div class="dim">ressenti ${Math.round(c.apparent_temperature)}°</div></div></div><div class="hours">${hrs}</div>`;
+  return `<div class="row" style="gap:16px">${ic(n, `font-size:60px;stroke-width:1.4;color:${col || "inherit"}`)}<span class="big" style="font-size:58px" data-roll="temp">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:19px;font-weight:600">${esc(WMO[c.weather_code] || "")}</div><div class="dim">ressenti ${Math.round(c.apparent_temperature)}°</div></div></div><div class="hours">${hrs}</div>`;
 }
 function renderMeteo() {
   if (!WX || !WX.current) { $("#mt-now").innerHTML = `<div class="dim">Météo indisponible pour l'instant.</div>`; return; }
@@ -629,25 +729,6 @@ function renderTrafic() {
   $("#tf-list").innerHTML = sorted.map((x) => { const [t, c] = tag(x); const light = c === "var(--chip2)"; return `<div class="card" style="display:flex;flex-direction:column;gap:8px;padding:16px 18px"><div class="row" style="gap:6px;flex-wrap:wrap">${(x.lines || []).map((l) => lineBadge(l, 28)).join("")}<span style="margin-left:auto;padding:3px 10px;border-radius:999px;background:${c};color:${light ? "var(--ink)" : "#fff"};font-size:13px;font-weight:700">${t}</span></div><b style="font-size:16px;line-height:1.3">${esc(x.t)}</b><div class="small">${esc(x.p || (x.start ? "du " + frDate(x.start) + (x.end ? " au " + frDate(x.end) : "") : ""))}</div></div>`; }).join("");
 }
 
-/* ================= plans ================= */
-let PL = { list: [], i: 0, z: 1, x: 0, y: 0 };
-async function loadPlans() { try { const d = await (await fetch(APP() + "plans/plans.json", { cache: "no-cache" })).json(); PL.list = d.plans || []; } catch (e) {} if (VIEW === "plans") renderPlans(); }
-function renderPlans() {
-  const base = APP() + "plans/";
-  $("#pl-list").innerHTML = PL.list.map((p, i) => `<button class="row" data-plan="${i}" style="padding:8px;border-radius:18px;border:0;background:${i === PL.i ? "var(--strong)" : "var(--chip)"};color:${i === PL.i ? "var(--onstrong)" : "inherit"};text-align:left;font-weight:600;font-size:14px"><img src="${esc(base + p.thumb)}" alt="" style="width:60px;height:60px;border-radius:12px;object-fit:cover;background:#fff;flex:none"><span>${esc(p.title.replace(/\s*\(valable.*\)/i, ""))}</span></button>`).join("") || `<span class="small">Plans en chargement…</span>`;
-  const p = PL.list[PL.i]; if (!p) return;
-  const img = $("#plan-img"), src = base + (p.pages && p.pages[0] ? p.pages[0].src : p.thumb);
-  if (img.dataset.src !== src) { img.dataset.src = src; img.src = src; PL.z = 1; PL.x = 0; PL.y = 0; img.onload = fitPlan; } else applyPlan();
-}
-function fitPlan() { const b = $("#plan-box"), img = $("#plan-img"); PL.fit = Math.min(b.clientWidth / img.naturalWidth, b.clientHeight / img.naturalHeight); applyPlan(); }
-function applyPlan() { const img = $("#plan-img"); img.style.transform = `translate(-50%,-50%) translate(${PL.x}px,${PL.y}px) scale(${(PL.fit || .2) * PL.z})`; }
-$("#pl-list").addEventListener("click", (e) => { const b = e.target.closest("[data-plan]"); if (b) { PL.i = +b.dataset.plan; renderPlans(); } });
-$("#pl-in").addEventListener("click", () => { PL.z = Math.min(8, PL.z * 1.6); applyPlan(); });
-$("#pl-out").addEventListener("click", () => { PL.z = Math.max(1, PL.z / 1.6); if (PL.z === 1) { PL.x = 0; PL.y = 0; } applyPlan(); });
-{ let d = null; const box = $("#plan-box");
-  box.addEventListener("pointerdown", (e) => { if (e.target.closest("button")) return; d = { x: e.clientX - PL.x, y: e.clientY - PL.y }; box.setPointerCapture(e.pointerId); });
-  box.addEventListener("pointermove", (e) => { if (!d) return; PL.x = e.clientX - d.x; PL.y = e.clientY - d.y; applyPlan(); });
-  box.addEventListener("pointerup", () => { d = null; }); }
 
 /* ================= actu ================= */
 let AC_ = { items: [], at: null, cat: "Tout" };
@@ -667,21 +748,19 @@ $("#ac-cats").addEventListener("click", (e) => { const b = e.target.closest("[da
 
 /* ================= galerie ================= */
 function renderGalerie() {
-  const list = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "plans"];
+  const list = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"];
   $("#ga-list").innerHTML = list.map((k) => { const m = MODS[k], pin = C.pinned.includes(k), rot = C.rot.includes(k);
     return `<div class="card mod"><div class="pv" style="background:var(--chip)">${ic(m.i, "font-size:28px;color:var(--acc)")}<div><b style="font-size:18px">${esc(m.n)}</b><div class="small">${esc(m.d)}</div></div></div><div class="row"><span style="flex:1"></span><button class="btn${pin ? " pri" : ""}" data-pin="${k}" style="min-height:42px;padding:0 14px">${ic("pin")}${pin ? "Épinglé" : "Épingler"}</button><button class="btn${rot ? " pri" : ""}" data-rot="${k}" style="min-height:42px;padding:0 14px">${ic("rot")}${rot ? "En rotation" : "Rotation"}</button></div></div>`; }).join("")
-    + [["Plan du réseau en direct", "art", "Écran de veille : bus et trams sur le plan schématique", "reseau"], ["Illustration", "leaf", "Écran de veille : coteaux au crépuscule", "coteaux"], ["Mes photos", "art", "Écran de veille : photos ajoutées depuis l'iPad", "photos"]].map(([n, i, d, k]) => { const on = C.art.includes(k);
-      return `<div class="card mod"><div class="pv" style="background:var(--chip)">${ic(i, "font-size:28px;color:var(--acc)")}<div><b style="font-size:18px">${esc(n)}</b><div class="small">${esc(d)}</div></div></div><div class="row"><span style="flex:1"></span>${k === "photos" ? `<label class="btn" style="min-height:42px;padding:0 14px">${ic("plus")}Ajouter<input type="file" accept="image/*" multiple id="ga-photos" hidden></label>` : ""}<button class="btn${on ? " pri" : ""}" data-art="${k}" style="min-height:42px;padding:0 14px">${ic("eye")}${on ? "En veille" : "Pour la veille"}</button></div></div>`; }).join("");
+;
 }
 $("#ga-list").addEventListener("click", (e) => {
-  const p = e.target.closest("[data-pin]"), r = e.target.closest("[data-rot]"), a = e.target.closest("[data-art]");
+  const p = e.target.closest("[data-pin]"), r = e.target.closest("[data-rot]"), a = null;
   const tog = (arr, k) => arr.includes(k) ? arr.filter((x) => x !== k) : [...arr, k];
   if (p) { C.pinned = tog(C.pinned, p.dataset.pin); if (!C.pinned.length) C.pinned = ["accueil"]; }
   if (r) C.rot = tog(C.rot, r.dataset.rot);
   if (a) { C.art = tog(C.art, a.dataset.art); if (!C.art.length) C.art = ["coteaux"]; }
   if (p || r || a) { save(); renderGalerie(); renderRail(); }
 });
-$("#ga-list").addEventListener("change", async (e) => { if (e.target.id !== "ga-photos") return; let n = 0; for (const f of e.target.files) { await photoAdd(f); n++; } toast(n + " photo" + (n > 1 ? "s" : "") + " ajoutée" + (n > 1 ? "s" : ""), "check"); if (!C.art.includes("photos")) { C.art.push("photos"); save(); renderGalerie(); } });
 // photos : IndexedDB, sur cet iPad seulement
 const idb = () => new Promise((ok, ko) => { const r = indexedDB.open("hub", 1); r.onupgradeneeded = () => r.result.createObjectStore("photos", { autoIncrement: true }); r.onsuccess = () => ok(r.result); r.onerror = () => ko(r.error); });
 async function photoAdd(f) { const db = await idb(); await new Promise((ok) => { const t = db.transaction("photos", "readwrite"); t.objectStore("photos").add(f); t.oncomplete = ok; t.onerror = ok; }); }
@@ -689,12 +768,12 @@ async function photoAll() { try { const db = await idb(); return await new Promi
 
 /* ================= rotation et capteurs ================= */
 function renderRotation() {
-  const all = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "plans"];
+  const all = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"];
   $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div><b>${esc(MODS[k].n)}</b><div class="small">${esc(MODS[k].d)}</div></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
   $("#ro-int").innerHTML = [15, 30, 60, 300].map((s) => `<button data-int="${s}" class="${C.rotSec === s ? "on" : ""}">${s < 60 ? s + " s" : s / 60 + " min"}</button>`).join("");
   $("#ro-on").classList.toggle("on", C.rotOn);
   const SW = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C[k] ? " on" : ""}" data-flag="${k}" aria-label="${esc(l)}"></button></div>`;
-  $("#ro-sensors").innerHTML = `<label>Capteurs</label>` + SW("cam", "Caméra frontale", "Détecte le mouvement et la lumière, rien n'est enregistré") + SW("darkOff", "Pièce dans le noir", "écran éteint, rallumé à la lumière") + SW("presenceHome", "Quelqu'un entre", "retour à l'accueil") + SW("nightOn", "Mode nuit", `heure en rouge de ${esc(C.nightFrom)} à ${esc(C.nightTo)}`) + SW("departAlert", "Alerte « pars maintenant »", `en semaine de ${esc(C.departFrom)} à ${esc(C.departTo)}`)
+  $("#ro-sensors").innerHTML = `<label>Capteurs</label>` + SW("cam", "Caméra frontale", "Détecte le mouvement et la lumière, rien n'est enregistré") + SW("darkOff", "Pièce dans le noir", "écran éteint, rallumé à la lumière") + SW("presenceHome", "Quelqu'un entre", "retour à l'accueil") + SW("nightOn", "Mode nuit", `heure en rouge de ${esc(C.nightFrom)} à ${esc(C.nightTo)}`) + SW("departAlert", "Alerte « pars maintenant »", `en semaine de ${esc(C.departFrom)} à ${esc(C.departTo)}, avec un bip`)
     + `<div class="row"><label style="flex:1">Veille après</label><div class="seg" style="width:260px">${[2, 5, 10, 30].map((m) => `<button data-idle="${m}" class="${C.idle === m ? "on" : ""}">${m} min</button>`).join("")}</div></div>`;
   $("#ro-status").innerHTML = CAM.on ? `<span class="live">caméra active · lumière ${CAM.lum}%</span>` : "caméra éteinte";
 }
@@ -703,16 +782,29 @@ $("#v-rotation").addEventListener("click", (e) => {
   if (k) { const x = k.dataset.rotk; C.rot = C.rot.includes(x) ? C.rot.filter((y) => y !== x) : [...C.rot, x]; }
   if (i) C.rotSec = +i.dataset.int;
   if (e.target.closest("#ro-on")) C.rotOn = !C.rotOn;
+  if (e.target.closest("#ro-go")) { startRotation(); return; }
   if (f) { C[f.dataset.flag] = !C[f.dataset.flag]; if (f.dataset.flag === "cam") C.cam ? startCam() : stopCam(); }
   if (id) C.idle = +id.dataset.idle;
   if (k || i || f || id || e.target.closest("#ro-on")) { save(); renderRotation(); renderRail(); }
 });
-let lastTouch = Date.now(), rotAt = Date.now();
+let lastTouch = Date.now(), rotAt = Date.now(), ROTNOW = false;
 function userTouch() { lastTouch = Date.now(); rotAt = Date.now(); }
+function rotList() { return C.rot.filter((k) => MODS[k]); }
+function startRotation() { if (!rotList().length) { toast("Choisis d'abord des écrans à faire défiler", "rot"); return; } ROTNOW = true; rotAt = 0; const L = rotList(); go(L[0]); rotAt = Date.now(); drawRotPill(); }
+function stopRotation() { ROTNOW = false; const p = $("#rotpill"); if (p) p.remove(); }
+function drawRotPill() {
+  let p = $("#rotpill"); if (!ROTNOW) { if (p) p.remove(); return; }
+  if (!p) { p = document.createElement("div"); p.id = "rotpill"; p.innerHTML = `<svg class="i"><use href="#i-rot"/></svg><span id="rp-n"></span><span class="pb"><span id="rp-b"></span></span><button id="rp-stop">Arrêter</button>`; document.body.appendChild(p); $("#rp-stop").addEventListener("click", (e) => { e.stopPropagation(); stopRotation(); }); }
+  const L = rotList(); $("#rp-n").textContent = `${MODS[VIEW] ? MODS[VIEW].n : ""} · ${L.indexOf(VIEW) + 1}/${L.length}`;
+  $("#rp-b").style.transform = `scaleX(${Math.min(1, (Date.now() - rotAt) / (C.rotSec * 1000))})`;
+}
+document.addEventListener("pointerdown", (e) => { if (ROTNOW && !e.target.closest("#rotpill")) stopRotation(); }, true);
 function rotateTick() {
-  if (!C.rotOn || !C.rot.length || !$("#veille").hidden || !$("#modal").hidden) return;
-  if (Date.now() - lastTouch < 120000 || Date.now() - rotAt < C.rotSec * 1000) return;
-  rotAt = Date.now(); const L = C.rot.filter((k) => MODS[k]); const i = L.indexOf(VIEW); go(L[(i + 1) % L.length]);
+  if (!$("#veille").hidden || !$("#modal").hidden) return;
+  const L = rotList(); if (!L.length) return;
+  if (ROTNOW) { drawRotPill(); if (Date.now() - rotAt >= C.rotSec * 1000) { const i = L.indexOf(VIEW); go(L[(i + 1) % L.length]); rotAt = Date.now(); } return; }
+  if (!C.rotOn || Date.now() - lastTouch < 120000 || Date.now() - rotAt < C.rotSec * 1000) return;
+  startRotation();
 }
 
 /* ================= caméra : mouvement + lumière ================= */
@@ -739,7 +831,7 @@ async function startCam() {
 function stopCam() { clearInterval(CAM.t); if (CAM.stream) CAM.stream.getTracks().forEach((t) => t.stop()); CAM.on = false; }
 function presence() {
   const sleeping = !$("#veille").hidden || !$("#nuit").hidden;
-  if (sleeping) { wake("mouvement"); if (C.presenceHome) { go("accueil"); const b = nextBuses(C.stop, C.line, C.head, 1)[0]; if (b && b.wait < 30) say(`Prochain ${b.line} dans ${Math.floor(b.wait)} minutes.`); } }
+  if (sleeping) { wake("mouvement"); if (C.presenceHome) go("accueil"); }
   lastTouch = Math.max(lastTouch, Date.now() - 100000);
 }
 
@@ -755,26 +847,97 @@ function sleepTick() {
 function screenOff() { if (!$("#off").hidden) return; $("#veille").hidden = true; $("#nuit").hidden = true; $("#off").hidden = false; }
 function wake(why) { userTouch(); CAM.lastMove = Date.now(); ["#veille", "#nuit", "#off"].forEach((s) => { $(s).hidden = true; }); applyTheme(); render(VIEW); }
 ["#veille", "#nuit", "#off"].forEach((s) => $(s).addEventListener("click", () => wake("toucher")));
+const FONTS = { Manrope: 200, Poppins: 300, "Playfair Display": 400, "Space Grotesk": 300, "Bebas Neue": 400, "DM Serif Display": 400, Fraunces: 300 };
+const SIZES = { S: 120, M: 160, L: 205, XL: 260 };
+const COMPS = { date: "Date", bus: "Prochain bus", meteo: "Météo", rappel: "Prochain rappel" };
+function clockHTML(st, p, color) {
+  const f = FONTS[st.font] ? st.font : "Manrope", px = SIZES[st.size] || 205;
+  const scale = Math.min(1, innerWidth / 1080);
+  return `<div class="big" style="font-family:'${f}',sans-serif;font-weight:${FONTS[f]};font-size:${Math.round(px * scale)}px;letter-spacing:${f === "Bebas Neue" ? "0" : "-.05em"};line-height:.88">${pad(p.h)}:${pad(p.m)}</div>`;
+}
+function compsHTML(st, p) {
+  const out = [], b = st.comps.includes("bus") ? nextBuses(C.stop, C.line, C.head, 1)[0] : null;
+  if (st.comps.includes("date")) out.push(`<span>${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}</span>`);
+  if (b) out.push(`<span>${lineBadge(b.line, 28)}${Math.floor(b.wait)} min</span>`);
+  if (st.comps.includes("meteo") && WX && WX.current) { const [n] = wxIcon(WX.current.weather_code, WX.current.is_day); out.push(`<span>${ic(n)}${Math.round(WX.current.temperature_2m)}°</span>`); }
+  const r = st.comps.includes("rappel") && nextReminder(); if (r) out.push(`<span>${ic("bell")}${hm(r.t)} ${esc(r.msg)}</span>`);
+  return out.join("");
+}
 function showNuit() { $("#veille").hidden = true; $("#nuit").hidden = false; renderNuit(); }
-function renderNuit() { const p = paris(); $("#nu-time").textContent = `${p.h}:${pad(p.m)}`; const b = nextBuses(C.stop, C.line, C.head, 1)[0]; $("#nu-sub").innerHTML = b ? `<span>${esc(b.line)} à ${hm(b.t)}</span>` : (WX && WX.current ? `<span>${Math.round(WX.current.temperature_2m)}°</span>` : ""); }
+function renderNuit() { const p = paris(), st = C.nStyle; $("#nu-time").outerHTML = `<div id="nu-time">${clockHTML(st, p)}</div>`; $("#nu-sub").innerHTML = compsHTML(st, p); }
+// bibliothèque d'œuvres célèbres du domaine public (Art Institute of Chicago)
+let ARTLIB = store.get("artlib", { at: 0, items: [] });
+async function loadArtLib(force) {
+  if (!force && ARTLIB.items.length && Date.now() - ARTLIB.at < 7 * 864e5) return;
+  const fields = "fields=id,title,artist_title,date_display,image_id&limit=100";
+  const urls = [
+    `https://api.artic.edu/api/v1/artworks/search?query[bool][must][][term][is_public_domain]=true&query[bool][must][][term][is_boosted]=true&query[bool][must][][term][artwork_type_id]=1&${fields}`,
+    `https://api.artic.edu/api/v1/artworks/search?q=painting&query[term][is_public_domain]=true&${fields}`,
+  ];
+  for (const u of urls) {
+    try {
+      const d = await (await fetch(u)).json();
+      const items = (d.data || []).filter((x) => x.image_id).map((x) => ({ t: x.title, a: x.artist_title || "", d: x.date_display || "", img: `https://www.artic.edu/iiif/2/${x.image_id}/full/1686,/0/default.jpg`, th: `https://www.artic.edu/iiif/2/${x.image_id}/full/200,/0/default.jpg` }));
+      if (items.length >= 10) { ARTLIB = { at: Date.now(), items }; store.set("artlib", ARTLIB); break; }
+    } catch (e) {}
+  }
+  if (VIEW === "art") renderArt();
+}
 async function showVeille() {
   VE.photos = C.art.includes("photos") ? await photoAll() : [];
-  const kinds = C.art.filter((k) => k !== "photos" || VE.photos.length);
+  const kinds = C.art.filter((k) => (k !== "photos" || VE.photos.length) && (k !== "oeuvres" || ARTLIB.items.length));
   VE.kind = kinds[Math.floor(Math.random() * kinds.length)] || "coteaux"; VE.since = Date.now();
+  if (VE.kind === "oeuvres") VE.work = ARTLIB.items[Math.floor(Math.random() * ARTLIB.items.length)];
   $("#veille").hidden = false; renderVeille(true);
 }
 function veilleTick() { if ($("#veille").hidden) return; if (Date.now() - VE.since > C.artMin * 60000) { showVeille(); return; } renderVeille(); }
 function renderVeille(full) {
-  const el = $("#veille"), p = paris(), b = nextBuses(C.stop, C.line, C.head, 1)[0];
-  const bus = C.artBus && b ? `<div class="bus">${lineBadge(b.line, 30)}${Math.floor(b.wait)} min<span style="opacity:.5">·</span>${WX && WX.current ? Math.round(WX.current.temperature_2m) + "°" : ""}</div>` : "";
-  const clk = `<div class="clk"><div class="big">${pad(p.h)}:${pad(p.m)}</div><div style="font-size:24px;font-weight:300;margin-top:10px">${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}</div></div>`;
+  const el = $("#veille"), p = paris(), st = C.vStyle;
+  const clk = `<div class="clk">${clockHTML(st, p)}<div class="comps">${compsHTML(st, p)}</div></div>`;
   let art = "", cap = "";
   if (VE.kind === "reseau") { art = schemaSVG(); cap = `Plan schématique · ${RT.ok ? vehicles().length + " véhicules en direct" : "temps réel indisponible"}`; }
-  else if (VE.kind === "photos" && VE.photos.length) { if (full) VE.pi = (VE.pi + 1) % VE.photos.length; if (VE.url) URL.revokeObjectURL(VE.url); VE.url = full || !VE.url ? URL.createObjectURL(VE.photos[VE.pi]) : VE.url; art = `<img class="art" src="${VE.url}" alt="">`; cap = "Mes photos"; }
+  else if (VE.kind === "photos" && VE.photos.length) { if (full) VE.pi = (VE.pi + 1) % VE.photos.length; if (full || !VE.url) { if (VE.url) URL.revokeObjectURL(VE.url); VE.url = URL.createObjectURL(VE.photos[VE.pi]); } art = `<img class="art" src="${VE.url}" alt="">`; cap = "Mes photos"; }
+  else if (VE.kind === "oeuvres" && VE.work) { const w = VE.work; art = `<img class="artbg" src="${esc(w.th)}" alt=""><img class="artfg art" src="${esc(w.img)}" alt="${esc(w.t)}" style="position:absolute">`; cap = `${w.t}${w.a ? " · " + w.a : ""}${w.d ? ", " + w.d : ""} · Art Institute of Chicago`; }
   else { art = `<img class="art" src="assets/art-coteaux.svg" alt="">`; cap = "Coteaux de Champagne au crépuscule · illustration"; }
-  if (full || VE.kind === "reseau" || !el.querySelector(".art")) el.innerHTML = art + `<div class="scrim"></div>` + bus + clk + `<div class="cap">${esc(cap)}</div>`;
-  else { const c = el.querySelector(".clk"); if (c) c.outerHTML = clk; const bb = el.querySelector(".bus"); if (bb) bb.outerHTML = bus || "<span></span>"; }
+  if (full || VE.kind === "reseau" || !el.querySelector(".art")) el.innerHTML = art + `<div class="scrim"></div>` + clk + `<div class="cap">${esc(cap)}</div>`;
+  else { const c = el.querySelector(".clk"); if (c) c.outerHTML = clk; }
 }
+
+/* ================= écran Mode Art ================= */
+let ARTTAB = "vStyle";
+function renderArt() {
+  const T = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C.art.includes(k) ? " on" : ""}" data-artk="${k}" aria-label="${esc(l)}"></button></div>`;
+  $("#art-cols").innerHTML = `<label>Ce que montre la veille</label>`
+    + T("oeuvres", "Œuvres célèbres", `${ARTLIB.items.length} tableaux du domaine public`) + T("coteaux", "Illustration", "Coteaux de Champagne au crépuscule") + T("reseau", "Plan du réseau en direct", "Bus et trams en temps réel") + T("photos", "Mes photos", "Photos ajoutées depuis cet iPad")
+    + `<div class="row" style="flex-wrap:wrap"><label class="btn">${ic("plus")}Ajouter des photos<input type="file" accept="image/*" multiple id="art-photos" hidden></label></div>`
+    + `<label>Nouvelle image toutes les</label><div class="seg">${[1, 10, 30, 60].map((m) => `<button data-artmin="${m}" class="${C.artMin === m ? "on" : ""}">${m < 60 ? m + " min" : "1 h"}</button>`).join("")}</div>`;
+  $("#art-lib").innerHTML = `<div class="row"><label style="flex:1">Œuvres célèbres</label><button class="btn" data-act-art="reload">${ic("rot")}Actualiser</button></div>`
+    + (ARTLIB.items.length ? `<div class="artgrid">${ARTLIB.items.slice(0, 18).map((w, i) => `<img src="${esc(w.th)}" alt="${esc(w.t)}" title="${esc(w.t)}" loading="lazy" data-work="${i}" class="press">`).join("")}</div><div class="small">Touche une œuvre pour la voir en veille.</div>` : `<div class="small">Bibliothèque en téléchargement… (il faut une connexion internet)</div>`);
+  const st = C[ARTTAB], p = paris();
+  $("#art-style").innerHTML = `<label>Style de l'heure</label><div class="seg">${[["vStyle", "Veille"], ["nStyle", "Nuit"]].map(([k, l]) => `<button data-arttab="${k}" class="${ARTTAB === k ? "on" : ""}">${l}</button>`).join("")}</div>
+    <div class="prev" style="${ARTTAB === "nStyle" ? "background:#000;color:#e0533f" : ""}"><div class="stage">${ARTTAB === "vStyle" ? `<img src="assets/art-coteaux.svg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75">` : ""}<div class="clk" ${ARTTAB === "nStyle" ? 'style="left:0;right:0;bottom:auto;top:50%;transform:translateY(-50%);text-align:center;display:flex;flex-direction:column;align-items:center"' : ""}>${clockHTML(st, p).replace(/font-size:\d+px/, "font-size:" + (SIZES[st.size] || 205) + "px")}<div class="comps">${compsHTML(st, p)}</div></div></div></div>
+    <label>Police</label><div class="row" style="flex-wrap:wrap;gap:8px">${Object.keys(FONTS).map((f) => `<button class="fontopt${st.font === f ? " on" : ""}" data-font="${esc(f)}" style="font-family:'${esc(f)}',sans-serif;font-weight:${FONTS[f]}">21:19</button>`).join("")}</div>
+    <label>Taille</label><div class="seg">${Object.keys(SIZES).map((z) => `<button data-size="${z}" class="${st.size === z ? "on" : ""}">${z}</button>`).join("")}</div>
+    <label>Infos sous l'heure</label>${Object.entries(COMPS).map(([k, l]) => `<div class="row"><span style="flex:1;font-weight:600">${l}</span><button class="sw${st.comps.includes(k) ? " on" : ""}" data-comp="${k}" aria-label="${l}"></button></div>`).join("")}`;
+  fitPrev();
+}
+function fitPrev() { const pv = $("#art-style .prev"), sg = pv && pv.querySelector(".stage"); if (sg) sg.style.transform = `scale(${pv.clientWidth / 1080})`; }
+window.addEventListener("resize", fitPrev);
+$("#v-art").addEventListener("click", (e) => {
+  const t = (sel) => e.target.closest(sel);
+  if (t("#art-go")) { showVeille(); return; }
+  if (t("[data-artk]")) { const k = t("[data-artk]").dataset.artk; C.art = C.art.includes(k) ? C.art.filter((x) => x !== k) : [...C.art, k]; if (!C.art.length) C.art = ["coteaux"]; }
+  else if (t("[data-artmin]")) C.artMin = +t("[data-artmin]").dataset.artmin;
+  else if (t("[data-arttab]")) ARTTAB = t("[data-arttab]").dataset.arttab;
+  else if (t("[data-font]")) C[ARTTAB] = { ...C[ARTTAB], font: t("[data-font]").dataset.font };
+  else if (t("[data-size]")) C[ARTTAB] = { ...C[ARTTAB], size: t("[data-size]").dataset.size };
+  else if (t("[data-comp]")) { const k = t("[data-comp]").dataset.comp, cs = C[ARTTAB].comps; C[ARTTAB] = { ...C[ARTTAB], comps: cs.includes(k) ? cs.filter((x) => x !== k) : [...cs, k] }; }
+  else if (t("[data-act-art]")) { loadArtLib(true); toast("Bibliothèque en cours d'actualisation", "art"); return; }
+  else if (t("[data-work]")) { VE.work = ARTLIB.items[+t("[data-work]").dataset.work]; VE.kind = "oeuvres"; VE.since = Date.now(); $("#veille").hidden = false; renderVeille(true); return; }
+  else return;
+  save(); renderArt();
+});
+$("#v-art").addEventListener("change", async (e) => { if (e.target.id !== "art-photos") return; let n = 0; for (const f of e.target.files) { await photoAdd(f); n++; } toast(n + " photo" + (n > 1 ? "s" : "") + " ajoutée" + (n > 1 ? "s" : ""), "check"); if (!C.art.includes("photos")) { C.art.push("photos"); save(); } renderArt(); });
 
 /* ================= plan schématique du réseau ================= */
 function buildSchema() {
@@ -818,22 +981,7 @@ function schemaSVG() {
   return `<svg class="art" viewBox="0 0 1080 810" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Plan schématique du réseau">${g}</svg>`;
 }
 
-/* ================= mode départ ================= */
-const DEP = { timer: 0 };
-function openDepart(launch) {
-  const b = nextBuses(C.stop, C.line, C.head, 3).find((x) => x.wait - C.walk > -1);
-  if (launch) { const s = parseList(C.scenes).find((x) => /pars|depart/.test(norm(x.label + x.sc))); if (s) setTimeout(() => runShortcut(s.sc, s.label), 2500); }
-  const draw = () => {
-    const bb = nextBuses(C.stop, C.line, C.head, 3).find((x) => x.wait - C.walk > -1) || b;
-    const left = bb ? Math.max(0, (bb.wait - C.walk) * 60) : 0;
-    const out = WX && WX.current ? `${Math.round(WX.current.temperature_2m)}°, ${esc((WMO[WX.current.weather_code] || "").toLowerCase())}` : "";
-    modal(`<div class="row" style="width:100%;justify-content:space-between"><b style="font-size:24px">Je pars</b><button class="btn" data-close>Annuler</button></div>
-      <div style="font-size:16px" class="dim">Pars dans</div><div class="big" style="font-size:110px">${Math.floor(left / 60)}:${pad(Math.floor(left % 60))}</div>
-      ${bb ? `<div class="row" style="gap:10px">${lineBadge(bb.line, 34)}<b style="font-size:18px">${esc(bb.head)} · ${hm(bb.t)}</b>${bb.live && bb.late > 0 ? `<b style="color:var(--warn)">+${bb.late} min</b>` : ""}</div><div class="dim">${C.walk} min à pied jusqu'à ${esc(C.stop)}</div>` : `<div class="dim">Pas de bus prévu</div>`}
-      ${out ? `<div class="chip" style="margin-top:8px">${ic("cloud")}Dehors : ${out}</div>` : ""}`, 0);
-  };
-  draw(); clearInterval(DEP.timer); DEP.timer = setInterval(() => { if ($("#modal").hidden) clearInterval(DEP.timer); else draw(); }, 1000);
-}
+/* ================= alerte « pars maintenant » ================= */
 let departShown = "";
 function departTick() {
   if (!C.departAlert || !net) return;
@@ -858,56 +1006,27 @@ function renderReglages() {
   <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « pars maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
   <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : canape, lampe, eteint, tv, nuit, depart, cuisine, clim, chaud, arret, maison</div><label for="rg-cl">Clim : Libellé | raccourci</label><textarea class="field" id="rg-cl" data-in="clim" style="min-height:80px">${esc(C.clim)}</textarea></div>
-  <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="row"><label style="flex:1">Changer d'image de veille toutes les (min)</label><input class="field" style="width:90px" type="number" min="1" data-in="artMin" value="${C.artMin}"></div></div>
-  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Son et voix</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="depart">${ic("door")}Départ</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button></div></div>
+  <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
+  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
 }
 $("#rg-body").addEventListener("click", (e) => {
   const s = e.target.closest("[data-set]"), a = e.target.closest("[data-act]");
   if (s) { C[s.dataset.set] = s.dataset.val; save(); applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo); renderReglages(); }
   if (a) { const k = a.dataset.act;
-    if (k === "son") { chime(); setTimeout(() => say("Test du son et de la voix."), 400); }
-    if (k === "veille") showVeille(); if (k === "nuit") showNuit(); if (k === "depart") openDepart(false);
+    if (k === "son") chime();
+    if (k === "veille") showVeille(); if (k === "nuit") showNuit();
     if (k === "alerte") alertBig("Pars maintenant", `${C.line} à ${C.stop} dans 5 min`, "bus", `<button class="btn pri" data-close>J'y vais</button>`);
     if (k === "reload") location.reload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
 });
 let resetArm = 0; function confirmReset() { if (Date.now() - resetArm < 4000) return true; resetArm = Date.now(); toast("Touche encore pour tout remettre à zéro", "x"); return false; }
 $("#rg-body").addEventListener("change", (e) => { const k = e.target.dataset.in; if (!k) return; C[k] = typeof DEF[k] === "number" ? +e.target.value || DEF[k] : e.target.value; save(); applyTheme(); if (k === "scenes") renderAccueil(); });
 
-/* ================= voix ================= */
-const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null;
-function listen() {
-  if (!SR) { toast("Reconnaissance vocale indisponible sur cet appareil", "mic"); return; }
-  if (rec) { rec.stop(); return; }
-  rec = new SR(); rec.lang = "fr-FR"; rec.interimResults = false; $("#mic") && $("#mic").classList.add("live");
-  rec.onresult = (e) => command(e.results[0][0].transcript);
-  rec.onerror = (e) => { if (e.error !== "no-speech") toast("Voix : " + e.error, "mic"); };
-  rec.onend = () => { rec = null; $("#mic") && $("#mic").classList.remove("live"); };
-  try { rec.start(); } catch (e) { rec = null; }
-}
-function command(raw) {
-  const q = norm(raw); toast("« " + raw + " »", "mic");
-  if (/bus|passage|prochain/.test(q)) { const b = nextBuses(C.stop, C.line, C.head, 1)[0]; say(b ? `Prochain ${b.line} dans ${Math.floor(b.wait)} minutes, à ${hm(b.t).replace(":", " heures ")}.` : "Pas de bus prévu."); go("accueil"); return; }
-  if (/meteo|temps|temperature/.test(q)) { go("meteo"); if (WX && WX.current) say(`Il fait ${Math.round(WX.current.temperature_2m)} degrés, ${(WMO[WX.current.weather_code] || "").toLowerCase()}.`); return; }
-  if (/change (de )?style|autre theme/.test(q)) { C.theme = C.theme === "givre" ? "studio" : "givre"; save(); applyTheme(); return; }
-  if (/mode sombre|sombre/.test(q)) { C.mode = "dark"; save(); applyTheme(); return; }
-  if (/mode clair|clair/.test(q)) { C.mode = "light"; save(); applyTheme(); return; }
-  if (/veille/.test(q)) { showVeille(); return; }
-  if (/je pars|depart/.test(q)) { openDepart(true); return; }
-  if (/trafic|perturbation/.test(q)) { go("trafic"); return; }
-  if (/plan/.test(q)) { go("plans"); return; }
-  if (/actu|info/.test(q)) { go("actu"); return; }
-  if (/maison/.test(q)) { go("maison"); return; }
-  const S = parseList(C.scenes).concat(parseList(C.clim)); const hit = S.find((s) => q.includes(norm(s.label))) || S.find((s) => norm(s.label).split(" ").some((w) => w.length > 3 && q.includes(w)));
-  if (hit) { runShortcut(hit.sc, hit.label); return; }
-  say("Je n'ai pas compris.");
-}
-
 /* ================= rendu, horloge, démarrage ================= */
 function render(v) {
   try {
     if (v === "accueil") renderAccueil(); else if (v === "meteo") renderMeteo(); else if (v === "maison") renderMaison(); else if (v === "transports") renderTransports();
-    else if (v === "trafic") renderTrafic(); else if (v === "plans") renderPlans(); else if (v === "actu") renderActu(); else if (v === "galerie") renderGalerie();
+    else if (v === "trafic") renderTrafic(); else if (v === "art") renderArt(); else if (v === "actu") renderActu(); else if (v === "galerie") renderGalerie();
     else if (v === "rotation") renderRotation(); else if (v === "reglages") renderReglages();
   } catch (e) { console.error(e); }
 }
@@ -925,17 +1044,15 @@ document.addEventListener("visibilitychange", () => { if (document.visibilitySta
 $("#start").addEventListener("click", async () => {
   $("#start").hidden = true;
   try { AC = new (window.AudioContext || window.webkitAudioContext)(); await AC.resume(); } catch (e) {}
-  try { speechSynthesis.speak(Object.assign(new SpeechSynthesisUtterance(" "), { volume: 0 })); } catch (e) {}
   keepAwake(); chime(); userTouch();
   if (C.cam) startCam();
 });
 if (/[?&]go=1/.test(location.search)) $("#start").hidden = true;
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
-loadNet(); loadWx(); loadActu();
+loadNet(); loadWx(); loadActu(); loadArtLib();
 setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
-window.addEventListener("resize", () => { if (VIEW === "plans" && PL.fit) fitPlan(); });
-window.__hub = { C, go, showVeille, showNuit, openDepart, nextBuses, net: () => net, RT: () => RT };
+window.__hub = { C, go, showVeille, showNuit, startRotation, startEdit, nextBuses, net: () => net, RT: () => RT, art: () => ARTLIB };
 }
 </script>
 </body>
