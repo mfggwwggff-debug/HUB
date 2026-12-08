@@ -2,7 +2,7 @@
 
 Tableau de bord mural pour iPad (testé pour un iPad 7e génération en paysage, et en portrait). Une seule page web, publiée par GitHub Pages.
 
-- **Écrans** : Accueil, Maison (scènes via Raccourcis), Transports, Info trafic, Plans, Météo, Actu, Galerie, Rotation et capteurs, Réglages.
+- **Écrans** : Accueil, Maison (en pause, voir plus bas), Transports, Info trafic, Plans, Météo, Actu, Galerie, Rotation et capteurs, Réglages.
 - **Veille** : illustration, plan schématique du réseau avec les bus en temps réel, ou tes photos ; mode nuit en rouge ; écran noir quand la pièce est dans le noir (caméra).
 - **Deux thèmes** : Verre givré et Studio, chacun en clair ou sombre (ou selon l'heure).
 
@@ -25,7 +25,11 @@ Les réglages et les photos de veille restent dans le navigateur de l'iPad.
 3. Réglages de l'iPad : **Luminosité et affichage → Verrouillage auto → Jamais**, et **Accessibilité → Accès guidé** pour bloquer l'iPad sur le hub.
 4. Dans **Rotation et capteurs**, activer la caméra frontale si on veut la détection de présence et de lumière.
 
-## Raccourcis à créer (app Raccourcis)
+## Maison (en pause)
+
+L'écran Maison et les scènes de l'accueil sont désactivés (`MAISON_ON = false` dans `index.html`) : en Accès guidé, l'iPad ne peut pas ouvrir l'app Raccourcis, donc les tuiles ne faisaient rien. Ils reviendront avec Home Assistant, qui se pilote directement depuis la page. En attendant, le bouton lune de la barre lance la séquence Bonne nuit, écran seulement.
+
+## Raccourcis (quand la maison sera réactivée)
 
 Un raccourci par ligne du réglage *Scènes*, avec **exactement** le même nom. Par défaut : `Bonjour !`, `Chill`, `Bonsoir !`, `Tout éteindre` et `Sleep` (action « Contrôler la maison » → la scène voulue).
 

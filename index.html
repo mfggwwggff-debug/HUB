@@ -470,6 +470,9 @@ html[data-theme=givre][data-mode=light] .pg .card,html[data-theme=givre][data-mo
 #nuit .sub{display:flex;gap:22px;margin-top:26px;font-size:22px;color:#d9473a;align-items:center}
 #nuit .sub span{display:inline-flex;align-items:center;gap:8px}
 #off{background:#000;cursor:pointer}
+body.nomaison #acc-scenes{display:none}
+body.nomaison #v-accueil{grid-template-rows:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a b" "c b"}
+@media (orientation:portrait){body.nomaison #v-accueil{grid-template-rows:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,.8fr);grid-template-areas:"a" "b" "c"}}
 #lune{background:#000;color:#f6dfb8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:Manrope,sans-serif;cursor:pointer;overflow:hidden;animation:lu-out 1.4s ease-in var(--fin,8600ms) both}
 #lune .lu-sky{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,#151a33 0,#07080f 55%,#000 100%);animation:lu-fade 2s ease both}
 #lune .lu-sky i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;animation:lu-tw 2.6s ease-in-out infinite both}
@@ -771,8 +774,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.8 · 8 déc. 2026";
-const NOTES = ["Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V2.9 · 8 déc. 2026";
+const NOTES = ["Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -885,14 +888,17 @@ const MODS = {
   rotation: { n: "Rotation", i: "rot", d: "Défilement et capteurs" },
   reglages: { n: "Réglages", i: "sliders", d: "Apparence, arrêt, scènes" },
 };
+// Maison en pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. À remettre à true avec Home Assistant.
+const MAISON_ON = false;
+if (!MAISON_ON) { delete MODS.maison; MODS.accueil.d = "Heure, bus, météo"; MODS.reglages.d = "Apparence, arrêt, rappels"; document.body.classList.add("nomaison"); }
 let VIEW = "accueil";
 function renderRail() {
   const items = C.pinned.filter((k) => MODS[k] && !["galerie", "rotation", "reglages"].includes(k));
-  const keys = [...items, "galerie", "rotation", "|", "reglages"], rail = $("#rail"), sig = keys.join(",") + (C.rotAfter ? "*" : "");
+  const keys = [...items, "galerie", "rotation", "|", ...(MAISON_ON ? [] : ["nuit"]), "reglages"], rail = $("#rail"), sig = keys.join(",") + (C.rotAfter ? "*" : "");
   const fresh = rail.dataset.sig !== sig;
   if (fresh) {
     rail.dataset.sig = sig;
-    rail.innerHTML = `<span class="glide"></span>` + keys.map((k) => k === "|" ? `<span class="sp"></span>` : `<button class="nv" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}${k === "rotation" && C.rotAfter ? '<span class="dot"></span>' : ""}</button>`).join("");
+    rail.innerHTML = `<span class="glide"></span>` + keys.map((k) => k === "|" ? `<span class="sp"></span>` : k === "nuit" ? `<button class="nv" data-nuit aria-label="Bonne nuit">${ic("moon")}</button>` : `<button class="nv" data-go="${k}" aria-label="${esc(MODS[k].n)}">${ic(MODS[k].i)}${k === "rotation" && C.rotAfter ? '<span class="dot"></span>' : ""}</button>`).join("");
   }
   rail.querySelectorAll(".nv").forEach((b) => b.classList.toggle("on", b.dataset.go === VIEW));
   const g = rail.querySelector(".glide");
@@ -934,7 +940,7 @@ function go(v, from) {
     else g.style.transform = `translateX(${Math.max(0, Math.min(r.width - g.offsetWidth, e.clientX - r.left - g.offsetWidth / 2))}px) scale(1.06)`;
     const b = itemAt(e.clientX, e.clientY); if (b && b !== drag.b) { drag.b.classList.remove("hov"); drag.b = b; b.classList.add("hov"); }
   });
-  const end = (e) => { if (!drag) return; rail.classList.remove("drag"); drag.b.classList.remove("hov"); const b = drag.b; drag = null; userTouch(); if (b.dataset.go) go(b.dataset.go); else placeGlide(); };
+  const end = (e) => { if (!drag) return; rail.classList.remove("drag"); drag.b.classList.remove("hov"); const b = drag.b; drag = null; userTouch(); if (b.dataset.go) go(b.dataset.go); else { placeGlide(); if ("nuit" in b.dataset) goodNight(null); } };
   rail.addEventListener("pointerup", end); rail.addEventListener("pointercancel", end);
   window.addEventListener("resize", () => placeGlide()); }
 
@@ -1655,7 +1661,7 @@ $("#ac-cats").addEventListener("click", (e) => { const b = e.target.closest("[da
 
 /* ================= galerie ================= */
 function renderGalerie() {
-  const list = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"];
+  const list = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"].filter((k) => MODS[k]);
   if ($("#ga-list").dataset.ok) { document.querySelectorAll("#ga-list [data-pin]").forEach((b) => b.classList.toggle("on", C.pinned.includes(b.dataset.pin))); document.querySelectorAll("#ga-list [data-rot]").forEach((b) => b.classList.toggle("on", C.rot.includes(b.dataset.rot))); return; }
   $("#ga-list").dataset.ok = 1;
   $("#ga-list").innerHTML = list.map((k) => { const m = MODS[k], pin = C.pinned.includes(k), rot = C.rot.includes(k);
@@ -1679,7 +1685,7 @@ async function photoAll() { try { const db = await idb(); return await new Promi
 
 /* ================= rotation et capteurs ================= */
 function renderRotation() {
-  const all = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"];
+  const all = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"].filter((k) => MODS[k]);
   $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div style="align-self:center"><b>${esc(MODS[k].n)}</b></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
   $("#ro-int").innerHTML = [15, 30, 60, 300].map((s) => `<button data-int="${s}" class="${C.rotSec === s ? "on" : ""}">${s < 60 ? s + " s" : s / 60 + " min"}</button>`).join("");
   const segI = (k, opts, f) => `<div class="seg">${opts.map((m) => `<button data-${k}="${m}" class="${C[f] === m ? "on" : ""}">${m ? (m < 60 ? m + " min" : m / 60 + " h") : "Jamais"}</button>`).join("")}</div>`;
@@ -1939,7 +1945,7 @@ function renderReglages() {
   $("#rg-body").innerHTML = `
   <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
-  <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>
+  ${MAISON_ON ? `<div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>` : `<div class="card set"><label>Maison</label><div class="small">En pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. Les scènes reviendront avec Home Assistant. Le bouton lune de la barre lance la séquence Bonne nuit (écran seulement).</div></div>`}
   <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
   <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="coucher">${ic("moon")}Coucher (sans raccourci)</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:330px">${[[3, "Express"], [2, "Pervenche"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 3) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
