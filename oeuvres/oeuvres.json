@@ -1,12 +1,6 @@
 {
- "at": "2026-12-08T12:29:22Z",
+ "at": "2026-12-08T14:26:37Z",
  "cats": [
-  {
-   "k": "celebres",
-   "n": "Chefs-d'œuvre",
-   "type": "courant",
-   "nb": 30
-  },
   {
    "k": "renaissance",
    "n": "Renaissance",
@@ -51,9 +45,9 @@
   },
   {
    "k": "abstrait",
-   "n": "Abstrait",
+   "n": "Abstrait et géométrique",
    "type": "courant",
-   "nb": 30
+   "nb": 29
   },
   {
    "k": "hiver",
@@ -78,175 +72,75 @@
    "n": "Automne",
    "type": "saison",
    "nb": 30
+  },
+  {
+   "k": "noel",
+   "n": "Noël",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "cocooning",
+   "n": "Cocooning",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "calme",
+   "n": "Calme",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "excentrique",
+   "n": "Excentrique",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "villes",
+   "n": "Villes",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "fleurs",
+   "n": "Fleurs",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "mer",
+   "n": "Mer",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "nuit",
+   "n": "Nuit",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "animaux",
+   "n": "Animaux",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "montagne",
+   "n": "Montagne",
+   "type": "ambiance",
+   "nb": 30
+  },
+  {
+   "k": "jardins",
+   "n": "Jardins",
+   "type": "ambiance",
+   "nb": 30
   }
  ],
  "items": [
-  {
-   "t": "La Joconde",
-   "a": "Léonard de Vinci",
-   "d": "1503",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q12418.jpg",
-   "th": "oeuvres/wd-Q12418-t.jpg",
-   "r": 0.671,
-   "bg": "#262018",
-   "cats": [
-    "celebres",
-    "renaissance"
-   ]
-  },
-  {
-   "t": "La Jeune Fille à la perle",
-   "a": "Johannes Vermeer",
-   "d": "1665",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q185372.jpg",
-   "th": "oeuvres/wd-Q185372-t.jpg",
-   "r": 0.844,
-   "bg": "#221e17",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "La Liberté guidant le peuple",
-   "a": "Eugène Delacroix",
-   "d": "1830",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q29530.jpg",
-   "th": "oeuvres/wd-Q29530-t.jpg",
-   "r": 1.25,
-   "bg": "#2c2a2a",
-   "cats": [
-    "celebres",
-    "romantisme"
-   ]
-  },
-  {
-   "t": "La Grande Vague de Kanagawa",
-   "a": "Hokusai",
-   "d": "1830",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q252485.jpg",
-   "th": "oeuvres/wd-Q252485-t.jpg",
-   "r": 1.418,
-   "bg": "#484c47",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "La Ronde de nuit",
-   "a": "Rembrandt",
-   "d": "1642",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q219831.jpg",
-   "th": "oeuvres/wd-Q219831-t.jpg",
-   "r": 1.23,
-   "bg": "#171107",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "Les Ménines",
-   "a": "Diego Vélasquez",
-   "d": "1656",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q208758.jpg",
-   "th": "oeuvres/wd-Q208758-t.jpg",
-   "r": 0.869,
-   "bg": "#120e08",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "La Naissance de Vénus",
-   "a": "Sandro Botticelli",
-   "d": "1485",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q151047.jpg",
-   "th": "oeuvres/wd-Q151047-t.jpg",
-   "r": 1.592,
-   "bg": "#453f2f",
-   "cats": [
-    "celebres",
-    "renaissance"
-   ]
-  },
-  {
-   "t": "Les Mangeurs de pommes de terre",
-   "a": "Vincent van Gogh",
-   "d": "1885",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q154469.jpg",
-   "th": "oeuvres/wd-Q154469-t.jpg",
-   "r": 1.414,
-   "bg": "#0d0e08",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Impression, Soleil levant",
-   "a": "Claude Monet",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q328523.jpg",
-   "th": "oeuvres/wd-Q328523-t.jpg",
-   "r": 1.289,
-   "bg": "#31322c",
-   "cats": [
-    "celebres",
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "La Mort de Socrate",
-   "a": "Jacques-Louis David",
-   "d": "1787",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1752990.jpg",
-   "th": "oeuvres/wd-Q1752990-t.jpg",
-   "r": 1.503,
-   "bg": "#15100b",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "Le Baiser",
-   "a": "Gustav Klimt",
-   "d": "1907",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q698487.jpg",
-   "th": "oeuvres/wd-Q698487-t.jpg",
-   "r": 0.996,
-   "bg": "#423b22",
-   "cats": [
-    "celebres",
-    "moderne"
-   ]
-  },
-  {
-   "t": "La Dame à l'hermine",
-   "a": "Léonard de Vinci",
-   "d": "1490",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q474338.jpg",
-   "th": "oeuvres/wd-Q474338-t.jpg",
-   "r": 0.743,
-   "bg": "#1c1916",
-   "cats": [
-    "celebres",
-    "renaissance"
-   ]
-  },
   {
    "t": "Salvator Mundi",
    "a": "Léonard de Vinci",
@@ -257,208 +151,7 @@
    "r": 0.679,
    "bg": "#1e1a13",
    "cats": [
-    "celebres",
     "renaissance"
-   ]
-  },
-  {
-   "t": "Le Jardin des délices",
-   "a": "Jérôme Bosch",
-   "d": "1490",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q321303.jpg",
-   "th": "oeuvres/wd-Q321303-t.jpg",
-   "r": 1.773,
-   "bg": "#302e1f",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Le Voyageur contemplant une mer de nuages",
-   "a": "Caspar David Friedrich",
-   "d": "1817",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q311243.jpg",
-   "th": "oeuvres/wd-Q311243-t.jpg",
-   "r": 0.785,
-   "bg": "#383839",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Le Radeau de la Méduse",
-   "a": "Théodore Géricault",
-   "d": "1819",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q212616.jpg",
-   "th": "oeuvres/wd-Q212616-t.jpg",
-   "r": 1.465,
-   "bg": "#221b15",
-   "cats": [
-    "celebres",
-    "romantisme"
-   ]
-  },
-  {
-   "t": "Les Cosaques zaporogues écrivant une lettre au sultan de Turquie",
-   "a": "Ilia Répine",
-   "d": "1890",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q478271.jpg",
-   "th": "oeuvres/wd-Q478271-t.jpg",
-   "r": 1.691,
-   "bg": "#39332b",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "La Maja nue",
-   "a": "Francisco de Goya",
-   "d": "1795",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q152867.jpg",
-   "th": "oeuvres/wd-Q152867-t.jpg",
-   "r": 1.972,
-   "bg": "#211e16",
-   "cats": [
-    "celebres",
-    "romantisme"
-   ]
-  },
-  {
-   "t": "Tres de mayo",
-   "a": "Francisco de Goya",
-   "d": "1814",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1091086.jpg",
-   "th": "oeuvres/wd-Q1091086-t.jpg",
-   "r": 1.311,
-   "bg": "#1d1b18",
-   "cats": [
-    "celebres",
-    "romantisme"
-   ]
-  },
-  {
-   "t": "La Leçon d'anatomie du docteur Tulp",
-   "a": "Rembrandt",
-   "d": "1632",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q661378.jpg",
-   "th": "oeuvres/wd-Q661378-t.jpg",
-   "r": 1.327,
-   "bg": "#17120d",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "Le Déjeuner sur l'herbe",
-   "a": "Édouard Manet",
-   "d": "1863",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q152509.jpg",
-   "th": "oeuvres/wd-Q152509-t.jpg",
-   "r": 1.287,
-   "bg": "#1e1d15",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "American Gothic",
-   "a": "Grant Wood",
-   "d": "1930",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q464782.jpg",
-   "th": "oeuvres/wd-Q464782-t.jpg",
-   "r": 0.828,
-   "bg": "#2e2a22",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Bal du moulin de la Galette",
-   "a": "Auguste Renoir",
-   "d": "1876",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q683274.jpg",
-   "th": "oeuvres/wd-Q683274-t.jpg",
-   "r": 1.345,
-   "bg": "#222621",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "La Laitière",
-   "a": "Johannes Vermeer",
-   "d": "1660",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q167605.jpg",
-   "th": "oeuvres/wd-Q167605-t.jpg",
-   "r": 0.892,
-   "bg": "#332e28",
-   "cats": [
-    "celebres",
-    "classique"
-   ]
-  },
-  {
-   "t": "Iris",
-   "a": "Vincent van Gogh",
-   "d": "1889",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2282256.jpg",
-   "th": "oeuvres/wd-Q2282256-t.jpg",
-   "r": 1.309,
-   "bg": "#2f3731",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Champ de blé aux corbeaux",
-   "a": "Vincent van Gogh",
-   "d": "1890",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q634122.jpg",
-   "th": "oeuvres/wd-Q634122-t.jpg",
-   "r": 2.086,
-   "bg": "#3e3e2f",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Olympia",
-   "a": "Édouard Manet",
-   "d": "1863",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q737062.jpg",
-   "th": "oeuvres/wd-Q737062-t.jpg",
-   "r": 1.468,
-   "bg": "#35322b",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Les Époux Arnolfini",
-   "a": "Jan van Eyck",
-   "d": "1434",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q220859.jpg",
-   "th": "oeuvres/wd-Q220859-t.jpg",
-   "r": 0.731,
-   "bg": "#17130d",
-   "cats": [
-    "celebres"
    ]
   },
   {
@@ -471,48 +164,10 @@
    "r": 1.506,
    "bg": "#271f1a",
    "cats": [
-    "celebres",
     "renaissance",
-    "printemps"
-   ]
-  },
-  {
-   "t": "Le Serment des Horaces",
-   "a": "Jacques-Louis David",
-   "d": "1784",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q476458.jpg",
-   "th": "oeuvres/wd-Q476458-t.jpg",
-   "r": 1.289,
-   "bg": "#231f19",
-   "cats": [
-    "celebres"
-   ]
-  },
-  {
-   "t": "Vénus d'Urbin",
-   "a": "Titien",
-   "d": "1538",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q727875.jpg",
-   "th": "oeuvres/wd-Q727875-t.jpg",
-   "r": 1.412,
-   "bg": "#2f281d",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "Portrait de Ginevra de' Benci",
-   "a": "Léonard de Vinci",
-   "d": "1476",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1267893.jpg",
-   "th": "oeuvres/wd-Q1267893-t.jpg",
-   "r": 0.969,
-   "bg": "#252118",
-   "cats": [
-    "renaissance"
+    "printemps",
+    "fleurs",
+    "jardins"
    ]
   },
   {
@@ -526,7 +181,23 @@
    "bg": "#37352b",
    "cats": [
     "renaissance",
-    "hiver"
+    "hiver",
+    "calme",
+    "animaux",
+    "montagne"
+   ]
+  },
+  {
+   "t": "La Vierge, l'Enfant Jésus et sainte Anne",
+   "a": "Léonard de Vinci",
+   "d": "1511",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q563727.jpg",
+   "th": "oeuvres/wd-Q563727-t.jpg",
+   "r": 0.756,
+   "bg": "#292721",
+   "cats": [
+    "renaissance"
    ]
   },
   {
@@ -556,27 +227,27 @@
    ]
   },
   {
-   "t": "Vénus endormie",
-   "a": "Giorgione",
-   "d": "1509",
+   "t": "Saint Jean-Baptiste",
+   "a": "Léonard de Vinci",
+   "d": "1514",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q500812.jpg",
-   "th": "oeuvres/wd-Q500812-t.jpg",
-   "r": 1.623,
-   "bg": "#332a1f",
+   "img": "oeuvres/wd-Q783215.jpg",
+   "th": "oeuvres/wd-Q783215-t.jpg",
+   "r": 0.773,
+   "bg": "#151207",
    "cats": [
     "renaissance"
    ]
   },
   {
-   "t": "La Tempête",
-   "a": "Giorgione",
-   "d": "1506",
+   "t": "L'Adoration des mages",
+   "a": "Léonard de Vinci",
+   "d": "1482",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q930137.jpg",
-   "th": "oeuvres/wd-Q930137-t.jpg",
-   "r": 0.901,
-   "bg": "#242217",
+   "img": "oeuvres/wd-Q1638622.jpg",
+   "th": "oeuvres/wd-Q1638622-t.jpg",
+   "r": 1.003,
+   "bg": "#302314",
    "cats": [
     "renaissance"
    ]
@@ -591,7 +262,8 @@
    "r": 1.493,
    "bg": "#33332a",
    "cats": [
-    "renaissance"
+    "renaissance",
+    "animaux"
    ]
   },
   {
@@ -621,14 +293,14 @@
    ]
   },
   {
-   "t": "La Fornarina",
-   "a": "Raphaël",
-   "d": "1519",
+   "t": "Le Repas de noce",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1568",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q153441.jpg",
-   "th": "oeuvres/wd-Q153441-t.jpg",
-   "r": 0.721,
-   "bg": "#241d19",
+   "img": "oeuvres/wd-Q603751.jpg",
+   "th": "oeuvres/wd-Q603751-t.jpg",
+   "r": 1.445,
+   "bg": "#2b2216",
    "cats": [
     "renaissance"
    ]
@@ -647,19 +319,6 @@
    ]
   },
   {
-   "t": "Le Repas de noce",
-   "a": "Pieter Brueghel l'Ancien",
-   "d": "1568",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q603751.jpg",
-   "th": "oeuvres/wd-Q603751-t.jpg",
-   "r": 1.445,
-   "bg": "#2b2216",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
    "t": "Le Mariage de la Vierge",
    "a": "Raphaël",
    "d": "1504",
@@ -668,58 +327,6 @@
    "th": "oeuvres/wd-Q2030685-t.jpg",
    "r": 0.698,
    "bg": "#342c25",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "L'Assomption de la Vierge",
-   "a": "Titien",
-   "d": "1517",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1899740.jpg",
-   "th": "oeuvres/wd-Q1899740-t.jpg",
-   "r": 0.544,
-   "bg": "#362e27",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "Vénus et Mars",
-   "a": "Sandro Botticelli",
-   "d": "1485",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2293953.jpg",
-   "th": "oeuvres/wd-Q2293953-t.jpg",
-   "r": 2.508,
-   "bg": "#31291f",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "Amour sacré et Amour profane",
-   "a": "Titien",
-   "d": "1514",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q794077.jpg",
-   "th": "oeuvres/wd-Q794077-t.jpg",
-   "r": 2.52,
-   "bg": "#292525",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "L'Adoration des mages",
-   "a": "Sandro Botticelli",
-   "d": "1475",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q488825.jpg",
-   "th": "oeuvres/wd-Q488825-t.jpg",
-   "r": 1.224,
-   "bg": "#2e261b",
    "cats": [
     "renaissance"
    ]
@@ -735,31 +342,19 @@
    "bg": "#332b1e",
    "cats": [
     "renaissance",
-    "ete"
+    "ete",
+    "mer"
    ]
   },
   {
-   "t": "Charles Quint à cheval à Mühlberg",
-   "a": "Titien",
-   "d": "1548",
+   "t": "La Transfiguration",
+   "a": "Raphaël",
+   "d": "1518",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1123378.jpg",
-   "th": "oeuvres/wd-Q1123378-t.jpg",
-   "r": 0.843,
-   "bg": "#1b160e",
-   "cats": [
-    "renaissance"
-   ]
-  },
-  {
-   "t": "Le Tourment de saint Antoine",
-   "a": "Michel-Ange Buronarroti",
-   "d": "1487",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2327759.jpg",
-   "th": "oeuvres/wd-Q2327759-t.jpg",
-   "r": 0.731,
-   "bg": "#2e2e24",
+   "img": "oeuvres/wd-Q2344437.jpg",
+   "th": "oeuvres/wd-Q2344437-t.jpg",
+   "r": 0.686,
+   "bg": "#29221b",
    "cats": [
     "renaissance"
    ]
@@ -778,16 +373,17 @@
    ]
   },
   {
-   "t": "Le Portement de Croix",
-   "a": "Jérôme Bosch",
-   "d": "1515",
+   "t": "Charles Quint à cheval à Mühlberg",
+   "a": "Titien",
+   "d": "1548",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q680128.jpg",
-   "th": "oeuvres/wd-Q680128-t.jpg",
-   "r": 1.074,
-   "bg": "#1d1813",
+   "img": "oeuvres/wd-Q1123378.jpg",
+   "th": "oeuvres/wd-Q1123378-t.jpg",
+   "r": 0.843,
+   "bg": "#1b160e",
    "cats": [
-    "renaissance"
+    "renaissance",
+    "animaux"
    ]
   },
   {
@@ -804,6 +400,46 @@
    ]
   },
   {
+   "t": "Le Portement de Croix",
+   "a": "Jérôme Bosch",
+   "d": "1515",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q680128.jpg",
+   "th": "oeuvres/wd-Q680128-t.jpg",
+   "r": 1.074,
+   "bg": "#1d1813",
+   "cats": [
+    "renaissance",
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Le Tourment de saint Antoine",
+   "a": "Michel-Ange Buronarroti",
+   "d": "1487",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2327759.jpg",
+   "th": "oeuvres/wd-Q2327759-t.jpg",
+   "r": 0.731,
+   "bg": "#2e2e24",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "Flore",
+   "a": "Titien",
+   "d": "1517",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2046100.jpg",
+   "th": "oeuvres/wd-Q2046100-t.jpg",
+   "r": 0.75,
+   "bg": "#2b261e",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
    "t": "La Cène",
    "a": "Le Tintoret",
    "d": "1563",
@@ -813,7 +449,153 @@
    "r": 1.573,
    "bg": "#171513",
    "cats": [
+    "renaissance",
+    "animaux"
+   ]
+  },
+  {
+   "t": "Allégorie du Temps gouverné par la Prudence",
+   "a": "Titien",
+   "d": "1550",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2528145.jpg",
+   "th": "oeuvres/wd-Q2528145-t.jpg",
+   "r": 0.895,
+   "bg": "#18120c",
+   "cats": [
+    "renaissance",
+    "animaux"
+   ]
+  },
+  {
+   "t": "Pallas et le Centaure",
+   "a": "Sandro Botticelli",
+   "d": "1482",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2426058.jpg",
+   "th": "oeuvres/wd-Q2426058-t.jpg",
+   "r": 0.709,
+   "bg": "#2d281f",
+   "cats": [
     "renaissance"
+   ]
+  },
+  {
+   "t": "Le Baptême du Christ",
+   "a": "Piero della Francesca",
+   "d": "1448",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2632688.jpg",
+   "th": "oeuvres/wd-Q2632688-t.jpg",
+   "r": 0.696,
+   "bg": "#35332b",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "Pietà",
+   "a": "Titien",
+   "d": "1575",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2665840.jpg",
+   "th": "oeuvres/wd-Q2665840-t.jpg",
+   "r": 0.988,
+   "bg": "#252323",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "Le Triomphe de la chasteté",
+   "a": "Piero della Francesca",
+   "d": "1470",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1227359.jpg",
+   "th": "oeuvres/wd-Q1227359-t.jpg",
+   "r": 2.678,
+   "bg": "#36352c",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "Judith",
+   "a": "Giorgione",
+   "d": "1504",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2537695.jpg",
+   "th": "oeuvres/wd-Q2537695-t.jpg",
+   "r": 0.44,
+   "bg": "#342721",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "Miracle de l'esclave",
+   "a": "Le Tintoret",
+   "d": "1547",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2273890.jpg",
+   "th": "oeuvres/wd-Q2273890-t.jpg",
+   "r": 1.282,
+   "bg": "#28221e",
+   "cats": [
+    "renaissance"
+   ]
+  },
+  {
+   "t": "La Ronde de nuit",
+   "a": "Rembrandt",
+   "d": "1642",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q219831.jpg",
+   "th": "oeuvres/wd-Q219831-t.jpg",
+   "r": 1.23,
+   "bg": "#171107",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Les Ménines",
+   "a": "Diego Vélasquez",
+   "d": "1656",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q208758.jpg",
+   "th": "oeuvres/wd-Q208758-t.jpg",
+   "r": 0.869,
+   "bg": "#120e08",
+   "cats": [
+    "classique",
+    "animaux"
+   ]
+  },
+  {
+   "t": "La Mort de Socrate",
+   "a": "Jacques-Louis David",
+   "d": "1787",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1752990.jpg",
+   "th": "oeuvres/wd-Q1752990-t.jpg",
+   "r": 1.503,
+   "bg": "#15100b",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "La Laitière",
+   "a": "Johannes Vermeer",
+   "d": "1660",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q167605.jpg",
+   "th": "oeuvres/wd-Q167605-t.jpg",
+   "r": 0.892,
+   "bg": "#332e28",
+   "cats": [
+    "classique"
    ]
   },
   {
@@ -826,7 +608,8 @@
    "r": 1.199,
    "bg": "#4e4b46",
    "cats": [
-    "classique"
+    "classique",
+    "villes"
    ]
   },
   {
@@ -839,7 +622,8 @@
    "r": 1.213,
    "bg": "#2e2d28",
    "cats": [
-    "classique"
+    "classique",
+    "animaux"
    ]
   },
   {
@@ -869,27 +653,14 @@
    ]
   },
   {
-   "t": "La Fiancée juive",
-   "a": "Rembrandt",
+   "t": "L'Art de la peinture",
+   "a": "Johannes Vermeer",
    "d": "1667",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q766782.jpg",
-   "th": "oeuvres/wd-Q766782-t.jpg",
-   "r": 1.371,
-   "bg": "#1d120b",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "La Naissance de Vénus",
-   "a": "William Bouguereau",
-   "d": "1879",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1283024.jpg",
-   "th": "oeuvres/wd-Q1283024-t.jpg",
-   "r": 0.708,
-   "bg": "#453f3b",
+   "img": "oeuvres/wd-Q588695.jpg",
+   "th": "oeuvres/wd-Q588695-t.jpg",
+   "r": 0.841,
+   "bg": "#231e17",
    "cats": [
     "classique"
    ]
@@ -904,7 +675,8 @@
    "r": 0.805,
    "bg": "#211d1a",
    "cats": [
-    "classique"
+    "classique",
+    "mer"
    ]
   },
   {
@@ -916,33 +688,6 @@
    "th": "oeuvres/wd-Q2727560-t.jpg",
    "r": 1.447,
    "bg": "#161009",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "La Source",
-   "a": "Jean-Auguste-Dominique Ingres",
-   "d": "1856",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1215604.jpg",
-   "th": "oeuvres/wd-Q1215604-t.jpg",
-   "r": 0.501,
-   "bg": "#252019",
-   "cats": [
-    "classique",
-    "printemps"
-   ]
-  },
-  {
-   "t": "La Liseuse",
-   "a": "Jean-Honoré Fragonard",
-   "d": "1770",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2629423.jpg",
-   "th": "oeuvres/wd-Q2629423-t.jpg",
-   "r": 0.796,
-   "bg": "#362a1e",
    "cats": [
     "classique"
    ]
@@ -961,27 +706,14 @@
    ]
   },
   {
-   "t": "Judith décapitant Holopherne",
-   "a": "Le Caravage",
-   "d": "1599",
+   "t": "Le Festin de Balthazar",
+   "a": "Rembrandt",
+   "d": "1636",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2470123.jpg",
-   "th": "oeuvres/wd-Q2470123-t.jpg",
-   "r": 1.355,
-   "bg": "#201813",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "Madame X",
-   "a": "Q155626",
-   "d": "1884",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2664039.jpg",
-   "th": "oeuvres/wd-Q2664039-t.jpg",
-   "r": 0.529,
-   "bg": "#1b1711",
+   "img": "oeuvres/wd-Q1167932.jpg",
+   "th": "oeuvres/wd-Q1167932-t.jpg",
+   "r": 1.256,
+   "bg": "#1d1810",
    "cats": [
     "classique"
    ]
@@ -1009,31 +741,19 @@
    "r": 1.356,
    "bg": "#1b1713",
    "cats": [
-    "classique"
+    "classique",
+    "animaux"
    ]
   },
   {
-   "t": "Dante et Virgille en Enfer",
-   "a": "William Bouguereau",
-   "d": "1850",
+   "t": "Saint Matthieu et l'Ange",
+   "a": "Le Caravage",
+   "d": "1602",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2665048.jpg",
-   "th": "oeuvres/wd-Q2665048-t.jpg",
-   "r": 0.797,
-   "bg": "#2f2114",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "Les Sabines",
-   "a": "Jacques-Louis David",
-   "d": "1799",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1314013.jpg",
-   "th": "oeuvres/wd-Q1314013-t.jpg",
-   "r": 1.33,
-   "bg": "#36312e",
+   "img": "oeuvres/wd-Q2337873.jpg",
+   "th": "oeuvres/wd-Q2337873-t.jpg",
+   "r": 0.639,
+   "bg": "#22140e",
    "cats": [
     "classique"
    ]
@@ -1052,14 +772,14 @@
    ]
   },
   {
-   "t": "La Naissance de Vénus",
-   "a": "Alexandre Cabanel",
-   "d": "1863",
+   "t": "Le Syndic de la guilde des drapiers",
+   "a": "Rembrandt",
+   "d": "1662",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1212861.jpg",
-   "th": "oeuvres/wd-Q1212861-t.jpg",
-   "r": 1.762,
-   "bg": "#35373b",
+   "img": "oeuvres/wd-Q1170480.jpg",
+   "th": "oeuvres/wd-Q1170480-t.jpg",
+   "r": 1.48,
+   "bg": "#1c140d",
    "cats": [
     "classique"
    ]
@@ -1078,79 +798,187 @@
    ]
   },
   {
-   "t": "L'Enlèvement des filles de Leucippe",
-   "a": "Pierre Paul Rubens",
+   "t": "Pollice verso",
+   "a": "Jean-Léon Gérôme",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1237863.jpg",
+   "th": "oeuvres/wd-Q1237863-t.jpg",
+   "r": 1.488,
+   "bg": "#32241e",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Combat de femmes",
+   "a": "José de Ribera",
+   "d": "1636",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3716086.jpg",
+   "th": "oeuvres/wd-Q3716086-t.jpg",
+   "r": 0.906,
+   "bg": "#29241c",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Le Songe de Jacob",
+   "a": "José de Ribera",
+   "d": "1639",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2052008.jpg",
+   "th": "oeuvres/wd-Q2052008-t.jpg",
+   "r": 1.322,
+   "bg": "#1d190e",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Le Chardonneret",
+   "a": "Carel Fabritius",
+   "d": "1654",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q13726073.jpg",
+   "th": "oeuvres/wd-Q13726073-t.jpg",
+   "r": 0.655,
+   "bg": "#4d4941",
+   "cats": [
+    "classique",
+    "animaux"
+   ]
+  },
+  {
+   "t": "Le Porteur d'eau de Séville",
+   "a": "Diego Vélasquez",
+   "d": "1620",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2627810.jpg",
+   "th": "oeuvres/wd-Q2627810-t.jpg",
+   "r": 0.741,
+   "bg": "#211a18",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Trois musiciens",
+   "a": "Diego Vélasquez",
    "d": "1618",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q644936.jpg",
-   "th": "oeuvres/wd-Q644936-t.jpg",
-   "r": 0.943,
-   "bg": "#2e271d",
+   "img": "oeuvres/wd-Q389198.jpg",
+   "th": "oeuvres/wd-Q389198-t.jpg",
+   "r": 1.26,
+   "bg": "#16120c",
    "cats": [
     "classique"
    ]
   },
   {
-   "t": "L'Aurore",
-   "a": "William Bouguereau",
-   "d": "1881",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q5962062.jpg",
-   "th": "oeuvres/wd-Q5962062-t.jpg",
-   "r": 0.502,
-   "bg": "#403d3a",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "Napoléon Ier sur le trône impérial",
-   "a": "Jean-Auguste-Dominique Ingres",
-   "d": "1806",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1282840.jpg",
-   "th": "oeuvres/wd-Q1282840-t.jpg",
-   "r": 0.609,
-   "bg": "#2e2219",
-   "cats": [
-    "classique"
-   ]
-  },
-  {
-   "t": "Le Marché aux esclaves",
+   "t": "Bonaparte devant le Sphinx",
    "a": "Jean-Léon Gérôme",
-   "d": "1866",
+   "d": "1867",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3224275.jpg",
-   "th": "oeuvres/wd-Q3224275-t.jpg",
-   "r": 0.746,
-   "bg": "#201a11",
+   "img": "oeuvres/wd-Q2909909.jpg",
+   "th": "oeuvres/wd-Q2909909-t.jpg",
+   "r": 1.671,
+   "bg": "#3d4144",
+   "cats": [
+    "classique",
+    "animaux"
+   ]
+  },
+  {
+   "t": "Le Baiser à la dérobée",
+   "a": "Jean-Honoré Fragonard",
+   "d": "1787",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3220204.jpg",
+   "th": "oeuvres/wd-Q3220204-t.jpg",
+   "r": 1.22,
+   "bg": "#1d180e",
    "cats": [
     "classique"
    ]
   },
   {
-   "t": "L'Enfant bleu",
-   "a": "Thomas Gainsborough",
-   "d": "1770",
+   "t": "La Sœur aînée",
+   "a": "William Bouguereau",
+   "d": "1869",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q604761.jpg",
-   "th": "oeuvres/wd-Q604761-t.jpg",
-   "r": 0.687,
-   "bg": "#1d1a12",
+   "img": "oeuvres/wd-Q1220030.jpg",
+   "th": "oeuvres/wd-Q1220030-t.jpg",
+   "r": 0.741,
+   "bg": "#3c3931",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "Érasistrate découvrant la cause de la maladie d'Antiochus",
+   "a": "Jacques-Louis David",
+   "d": "1774",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3590926.jpg",
+   "th": "oeuvres/wd-Q3590926-t.jpg",
+   "r": 1.278,
+   "bg": "#271f1d",
+   "cats": [
+    "classique"
+   ]
+  },
+  {
+   "t": "La Marieuse",
+   "a": "Gerrit van Honthorst",
+   "d": "1625",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1897389.jpg",
+   "th": "oeuvres/wd-Q1897389-t.jpg",
+   "r": 1.475,
+   "bg": "#120c0c",
+   "cats": [
+    "classique",
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Liberté guidant le peuple",
+   "a": "Eugène Delacroix",
+   "d": "1830",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q29530.jpg",
+   "th": "oeuvres/wd-Q29530-t.jpg",
+   "r": 1.25,
+   "bg": "#2c2a2a",
    "cats": [
     "romantisme"
    ]
   },
   {
-   "t": "La Mort de Sardanapale",
-   "a": "Eugène Delacroix",
-   "d": "1827",
+   "t": "Le Radeau de la Méduse",
+   "a": "Théodore Géricault",
+   "d": "1819",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1133821.jpg",
-   "th": "oeuvres/wd-Q1133821-t.jpg",
-   "r": 1.277,
-   "bg": "#292521",
+   "img": "oeuvres/wd-Q212616.jpg",
+   "th": "oeuvres/wd-Q212616-t.jpg",
+   "r": 1.465,
+   "bg": "#221b15",
+   "cats": [
+    "romantisme",
+    "mer"
+   ]
+  },
+  {
+   "t": "Tres de mayo",
+   "a": "Francisco de Goya",
+   "d": "1814",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1091086.jpg",
+   "th": "oeuvres/wd-Q1091086-t.jpg",
+   "r": 1.311,
+   "bg": "#1d1b18",
    "cats": [
     "romantisme"
    ]
@@ -1178,7 +1006,8 @@
    "r": 1.451,
    "bg": "#282620",
    "cats": [
-    "romantisme"
+    "romantisme",
+    "animaux"
    ]
   },
   {
@@ -1190,19 +1019,6 @@
    "th": "oeuvres/wd-Q194137-t.jpg",
    "r": 1.319,
    "bg": "#37383c",
-   "cats": [
-    "romantisme"
-   ]
-  },
-  {
-   "t": "La Barque de Dante",
-   "a": "Eugène Delacroix",
-   "d": "1822",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2354251.jpg",
-   "th": "oeuvres/wd-Q2354251-t.jpg",
-   "r": 1.336,
-   "bg": "#1b160d",
    "cats": [
     "romantisme"
    ]
@@ -1230,7 +1046,8 @@
    "r": 1.347,
    "bg": "#443b31",
    "cats": [
-    "romantisme"
+    "romantisme",
+    "mer"
    ]
   },
   {
@@ -1243,7 +1060,8 @@
    "r": 1.234,
    "bg": "#141113",
    "cats": [
-    "romantisme"
+    "romantisme",
+    "animaux"
    ]
   },
   {
@@ -1282,7 +1100,8 @@
    "r": 1.287,
    "bg": "#3f3c35",
    "cats": [
-    "romantisme"
+    "romantisme",
+    "mer"
    ]
   },
   {
@@ -1299,19 +1118,6 @@
    ]
   },
   {
-   "t": "Le Sabbat des sorcières",
-   "a": "Francisco de Goya",
-   "d": "1820",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2528477.jpg",
-   "th": "oeuvres/wd-Q2528477-t.jpg",
-   "r": 3.156,
-   "bg": "#241f15",
-   "cats": [
-    "romantisme"
-   ]
-  },
-  {
    "t": "La Grèce sur les ruines de Missolonghi",
    "a": "Eugène Delacroix",
    "d": "1826",
@@ -1320,6 +1126,19 @@
    "th": "oeuvres/wd-Q3181999-t.jpg",
    "r": 0.673,
    "bg": "#1d1913",
+   "cats": [
+    "romantisme"
+   ]
+  },
+  {
+   "t": "Le Sabbat des sorcières",
+   "a": "Francisco de Goya",
+   "d": "1820",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2528477.jpg",
+   "th": "oeuvres/wd-Q2528477-t.jpg",
+   "r": 3.156,
+   "bg": "#241f15",
    "cats": [
     "romantisme"
    ]
@@ -1347,44 +1166,32 @@
    "r": 1.331,
    "bg": "#463a2a",
    "cats": [
-    "romantisme"
+    "romantisme",
+    "mer"
    ]
   },
   {
-   "t": "Paysage de montagne avec arc-en-ciel",
+   "t": "Le Retable de Tetschen",
    "a": "Caspar David Friedrich",
-   "d": "1809",
+   "d": "1807",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q507120.jpg",
-   "th": "oeuvres/wd-Q507120-t.jpg",
-   "r": 1.465,
-   "bg": "#201d17",
+   "img": "oeuvres/wd-Q884782.jpg",
+   "th": "oeuvres/wd-Q884782-t.jpg",
+   "r": 0.959,
+   "bg": "#342b1e",
    "cats": [
     "romantisme"
    ]
   },
   {
-   "t": "The Skating Minister",
-   "a": "Henry Raeburn",
-   "d": "1795",
+   "t": "Prise de Constantinople par les croisés (12 avril 1204)",
+   "a": "Eugène Delacroix",
+   "d": "1840",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2146810.jpg",
-   "th": "oeuvres/wd-Q2146810-t.jpg",
-   "r": 0.826,
-   "bg": "#2d2b25",
-   "cats": [
-    "romantisme"
-   ]
-  },
-  {
-   "t": "Tempête de neige - Bateau à vapeur au large de l'embouchure d'un port",
-   "a": "William Turner",
-   "d": "1842",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q16038731.jpg",
-   "th": "oeuvres/wd-Q16038731-t.jpg",
-   "r": 1.336,
-   "bg": "#37372f",
+   "img": "oeuvres/wd-Q3055367.jpg",
+   "th": "oeuvres/wd-Q3055367-t.jpg",
+   "r": 1.233,
+   "bg": "#282625",
    "cats": [
     "romantisme"
    ]
@@ -1403,14 +1210,28 @@
    ]
   },
   {
-   "t": "Ulysse se moquant de Polyphème",
+   "t": "Tempête de neige - Bateau à vapeur au large de l'embouchure d'un port",
    "a": "William Turner",
-   "d": "1829",
+   "d": "1842",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4003071.jpg",
-   "th": "oeuvres/wd-Q4003071-t.jpg",
-   "r": 1.6,
-   "bg": "#413627",
+   "img": "oeuvres/wd-Q16038731.jpg",
+   "th": "oeuvres/wd-Q16038731-t.jpg",
+   "r": 1.336,
+   "bg": "#37372f",
+   "cats": [
+    "romantisme",
+    "mer"
+   ]
+  },
+  {
+   "t": "Le Pèlerinage à l’ermitage de San Isidro",
+   "a": "Francisco de Goya",
+   "d": "1819",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3314110.jpg",
+   "th": "oeuvres/wd-Q3314110-t.jpg",
+   "r": 3.104,
+   "bg": "#1c1a15",
    "cats": [
     "romantisme"
    ]
@@ -1426,7 +1247,49 @@
    "bg": "#3b3c36",
    "cats": [
     "romantisme",
-    "hiver"
+    "hiver",
+    "calme",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Ulysse se moquant de Polyphème",
+   "a": "William Turner",
+   "d": "1829",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4003071.jpg",
+   "th": "oeuvres/wd-Q4003071-t.jpg",
+   "r": 1.6,
+   "bg": "#413627",
+   "cats": [
+    "romantisme"
+   ]
+  },
+  {
+   "t": "Vue de Stalheim",
+   "a": "Johan Christian Dahl",
+   "d": "1842",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6799225.jpg",
+   "th": "oeuvres/wd-Q6799225-t.jpg",
+   "r": 1.292,
+   "bg": "#29231d",
+   "cats": [
+    "romantisme",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Atala au tombeau",
+   "a": "Anne-Louis Girodet",
+   "d": "1808",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q9401827.jpg",
+   "th": "oeuvres/wd-Q9401827-t.jpg",
+   "r": 1.289,
+   "bg": "#10100f",
+   "cats": [
+    "romantisme"
    ]
   },
   {
@@ -1456,14 +1319,27 @@
    ]
   },
   {
-   "t": "Vue de Stalheim",
-   "a": "Johan Christian Dahl",
-   "d": "1842",
+   "t": "Dernières Paroles de l’empereur Marc Aurèle",
+   "a": "Eugène Delacroix",
+   "d": "1844",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q6799225.jpg",
-   "th": "oeuvres/wd-Q6799225-t.jpg",
-   "r": 1.292,
-   "bg": "#29231d",
+   "img": "oeuvres/wd-Q6494773.jpg",
+   "th": "oeuvres/wd-Q6494773-t.jpg",
+   "r": 1.286,
+   "bg": "#251f19",
+   "cats": [
+    "romantisme"
+   ]
+  },
+  {
+   "t": "Le grand jour de la colère de Dieu",
+   "a": "John Martin",
+   "d": "1851",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7732151.jpg",
+   "th": "oeuvres/wd-Q7732151-t.jpg",
+   "r": 1.55,
+   "bg": "#222424",
    "cats": [
     "romantisme"
    ]
@@ -1478,7 +1354,8 @@
    "r": 2.136,
    "bg": "#4e463b",
    "cats": [
-    "realisme"
+    "realisme",
+    "mer"
    ]
   },
   {
@@ -1491,7 +1368,8 @@
    "r": 2.143,
    "bg": "#25200c",
    "cats": [
-    "realisme"
+    "realisme",
+    "animaux"
    ]
   },
   {
@@ -1504,7 +1382,8 @@
    "r": 1.471,
    "bg": "#242416",
    "cats": [
-    "realisme"
+    "realisme",
+    "fleurs"
    ]
   },
   {
@@ -1530,7 +1409,8 @@
    "r": 0.999,
    "bg": "#442913",
    "cats": [
-    "realisme"
+    "realisme",
+    "fleurs"
    ]
   },
   {
@@ -1542,32 +1422,6 @@
    "th": "oeuvres/wd-Q2445726-t.jpg",
    "r": 1.303,
    "bg": "#1f1a16",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Écho et Narcisse",
-   "a": "John William Waterhouse",
-   "d": "1903",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q5332757.jpg",
-   "th": "oeuvres/wd-Q5332757-t.jpg",
-   "r": 1.752,
-   "bg": "#372e1e",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Circé présentant la coupe à Ulysse",
-   "a": "John William Waterhouse",
-   "d": "1891",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q39537.jpg",
-   "th": "oeuvres/wd-Q39537-t.jpg",
-   "r": 0.611,
-   "bg": "#2f2c29",
    "cats": [
     "realisme"
    ]
@@ -1586,6 +1440,19 @@
    ]
   },
   {
+   "t": "Circé présentant la coupe à Ulysse",
+   "a": "John William Waterhouse",
+   "d": "1891",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q39537.jpg",
+   "th": "oeuvres/wd-Q39537-t.jpg",
+   "r": 0.611,
+   "bg": "#2f2c29",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
    "t": "Le Christ dans la maison de ses parents",
    "a": "John Everett Millais",
    "d": "1849",
@@ -1594,6 +1461,19 @@
    "th": "oeuvres/wd-Q960157-t.jpg",
    "r": 1.648,
    "bg": "#3f3422",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "L'Enchantement de Merlin",
+   "a": "Edward Burne-Jones",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4188993.jpg",
+   "th": "oeuvres/wd-Q4188993-t.jpg",
+   "r": 0.57,
+   "bg": "#2f281f",
    "cats": [
     "realisme"
    ]
@@ -1625,19 +1505,6 @@
    ]
   },
   {
-   "t": "L'Enchantement de Merlin",
-   "a": "Edward Burne-Jones",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4188993.jpg",
-   "th": "oeuvres/wd-Q4188993-t.jpg",
-   "r": 0.57,
-   "bg": "#2f281f",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
    "t": "Perséphone",
    "a": "Dante Gabriel Rossetti",
    "d": "1874",
@@ -1651,27 +1518,28 @@
    ]
   },
   {
-   "t": "Beata Beatrix",
-   "a": "Dante Gabriel Rossetti",
-   "d": "1872",
+   "t": "Feuilles d'automne",
+   "a": "John Everett Millais",
+   "d": "1856",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2712679.jpg",
-   "th": "oeuvres/wd-Q2712679-t.jpg",
-   "r": 0.774,
-   "bg": "#1c150b",
+   "img": "oeuvres/wd-Q4148585.jpg",
+   "th": "oeuvres/wd-Q4148585-t.jpg",
+   "r": 0.7,
+   "bg": "#292115",
    "cats": [
-    "realisme"
+    "realisme",
+    "automne"
    ]
   },
   {
-   "t": "Isabella",
-   "a": "John Everett Millais",
-   "d": "1849",
+   "t": "Champs de fleurs en Hollande",
+   "a": "Vincent van Gogh",
+   "d": "1883",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q822535.jpg",
-   "th": "oeuvres/wd-Q822535-t.jpg",
-   "r": 1.417,
-   "bg": "#40382f",
+   "img": "oeuvres/wd-Q4987244.jpg",
+   "th": "oeuvres/wd-Q4987244-t.jpg",
+   "r": 1.363,
+   "bg": "#473f31",
    "cats": [
     "realisme"
    ]
@@ -1690,6 +1558,19 @@
    ]
   },
   {
+   "t": "Sainte Eulalie",
+   "a": "John William Waterhouse",
+   "d": "1885",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7401211.jpg",
+   "th": "oeuvres/wd-Q7401211-t.jpg",
+   "r": 0.607,
+   "bg": "#473d35",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
    "t": "L'Éveil de la Conscience",
    "a": "William Holman Hunt",
    "d": "1853",
@@ -1699,83 +1580,32 @@
    "r": 0.729,
    "bg": "#241a15",
    "cats": [
-    "realisme"
+    "realisme",
+    "cocooning"
    ]
   },
   {
-   "t": "La Nymphe surprise",
-   "a": "Édouard Manet",
-   "d": "1860",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3088614.jpg",
-   "th": "oeuvres/wd-Q3088614-t.jpg",
-   "r": 0.773,
-   "bg": "#2c241e",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Femme nue couchée",
-   "a": "Gustave Courbet",
-   "d": "1862",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4808368.jpg",
-   "th": "oeuvres/wd-Q4808368-t.jpg",
-   "r": 1.291,
-   "bg": "#221b17",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Champs de fleurs en Hollande",
-   "a": "Vincent van Gogh",
-   "d": "1883",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4987244.jpg",
-   "th": "oeuvres/wd-Q4987244-t.jpg",
-   "r": 1.363,
-   "bg": "#473f31",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Bocca Baciata",
+   "t": "Ecce Ancilla Domini",
    "a": "Dante Gabriel Rossetti",
-   "d": "1859",
+   "d": "1850",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4936154.jpg",
-   "th": "oeuvres/wd-Q4936154-t.jpg",
-   "r": 0.85,
-   "bg": "#33271c",
+   "img": "oeuvres/wd-Q2425901.jpg",
+   "th": "oeuvres/wd-Q2425901-t.jpg",
+   "r": 0.568,
+   "bg": "#3c3933",
    "cats": [
     "realisme"
    ]
   },
   {
-   "t": "Lady Godiva",
-   "a": "John Collier",
-   "d": "1897",
+   "t": "Le Bouc émissaire",
+   "a": "William Holman Hunt",
+   "d": "1854",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17300273.jpg",
-   "th": "oeuvres/wd-Q17300273-t.jpg",
-   "r": 1.293,
-   "bg": "#2e2518",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Autoportrait au chien noir",
-   "a": "Gustave Courbet",
-   "d": "1842",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q48651005.jpg",
-   "th": "oeuvres/wd-Q48651005-t.jpg",
-   "r": 1.205,
-   "bg": "#363329",
+   "img": "oeuvres/wd-Q3402890.jpg",
+   "th": "oeuvres/wd-Q3402890-t.jpg",
+   "r": 1.629,
+   "bg": "#3b332a",
    "cats": [
     "realisme"
    ]
@@ -1807,40 +1637,14 @@
    ]
   },
   {
-   "t": "Ecce Ancilla Domini",
+   "t": "Lady Lilith",
    "a": "Dante Gabriel Rossetti",
-   "d": "1850",
+   "d": "1866",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2425901.jpg",
-   "th": "oeuvres/wd-Q2425901-t.jpg",
-   "r": 0.568,
-   "bg": "#3c3933",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Le Bouc émissaire",
-   "a": "William Holman Hunt",
-   "d": "1854",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3402890.jpg",
-   "th": "oeuvres/wd-Q3402890-t.jpg",
-   "r": 1.629,
-   "bg": "#3b332a",
-   "cats": [
-    "realisme"
-   ]
-  },
-  {
-   "t": "Le Roi Cophetua et la Jeune Mendiante",
-   "a": "Edward Burne-Jones",
-   "d": "1884",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q6411359.jpg",
-   "th": "oeuvres/wd-Q6411359-t.jpg",
-   "r": 0.455,
-   "bg": "#231b16",
+   "img": "oeuvres/wd-Q6470337.jpg",
+   "th": "oeuvres/wd-Q6470337-t.jpg",
+   "r": 0.852,
+   "bg": "#403328",
    "cats": [
     "realisme"
    ]
@@ -1859,16 +1663,96 @@
    ]
   },
   {
-   "t": "Un bar aux Folies Bergère",
-   "a": "Édouard Manet",
-   "d": "1882",
+   "t": "Le Roi Cophetua et la Jeune Mendiante",
+   "a": "Edward Burne-Jones",
+   "d": "1884",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1245354.jpg",
-   "th": "oeuvres/wd-Q1245354-t.jpg",
-   "r": 1.344,
-   "bg": "#2c2925",
+   "img": "oeuvres/wd-Q6411359.jpg",
+   "th": "oeuvres/wd-Q6411359-t.jpg",
+   "r": 0.455,
+   "bg": "#231b16",
    "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "Une après-dinée à Ornans",
+   "a": "Gustave Courbet",
+   "d": "1848",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q12901580.jpg",
+   "th": "oeuvres/wd-Q12901580-t.jpg",
+   "r": 1.345,
+   "bg": "#1f1c1a",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "En bateau",
+   "a": "Édouard Manet",
+   "d": "1874",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q15290965.jpg",
+   "th": "oeuvres/wd-Q15290965-t.jpg",
+   "r": 1.325,
+   "bg": "#32363b",
+   "cats": [
+    "realisme",
     "impressionnisme"
+   ]
+  },
+  {
+   "t": "Le Rêve de Dante",
+   "a": "Dante Gabriel Rossetti",
+   "d": "1900",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q632603.jpg",
+   "th": "oeuvres/wd-Q632603-t.jpg",
+   "r": 1.444,
+   "bg": "#16100d",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "Monastère silencieux",
+   "a": "Isaac Levitan",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4458429.jpg",
+   "th": "oeuvres/wd-Q4458429-t.jpg",
+   "r": 1.249,
+   "bg": "#39362c",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "Dante et Béatrice",
+   "a": "Henry Holiday",
+   "d": "1884",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5221207.jpg",
+   "th": "oeuvres/wd-Q5221207-t.jpg",
+   "r": 1.443,
+   "bg": "#453518",
+   "cats": [
+    "realisme"
+   ]
+  },
+  {
+   "t": "Impression, Soleil levant",
+   "a": "Claude Monet",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q328523.jpg",
+   "th": "oeuvres/wd-Q328523-t.jpg",
+   "r": 1.289,
+   "bg": "#31322c",
+   "cats": [
+    "impressionnisme",
+    "mer"
    ]
   },
   {
@@ -1894,7 +1778,8 @@
    "r": 1.503,
    "bg": "#35362f",
    "cats": [
-    "impressionnisme"
+    "impressionnisme",
+    "animaux"
    ]
   },
   {
@@ -1960,33 +1845,10 @@
    "r": 1.334,
    "bg": "#2b2d2e",
    "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "La Femme à l'ombrelle — Madame Monet et son fils",
-   "a": "Claude Monet",
-   "d": "1875",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2395218.jpg",
-   "th": "oeuvres/wd-Q2395218-t.jpg",
-   "r": 0.805,
-   "bg": "#353937",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "Femmes au jardin",
-   "a": "Claude Monet",
-   "d": "1866",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2734892.jpg",
-   "th": "oeuvres/wd-Q2734892-t.jpg",
-   "r": 0.813,
-   "bg": "#34302a",
-   "cats": [
-    "impressionnisme"
+    "impressionnisme",
+    "fleurs",
+    "mer",
+    "jardins"
    ]
   },
   {
@@ -1999,7 +1861,8 @@
    "r": 1.287,
    "bg": "#363736",
    "cats": [
-    "impressionnisme"
+    "impressionnisme",
+    "villes"
    ]
   },
   {
@@ -2016,6 +1879,20 @@
    ]
   },
   {
+   "t": "La Pie",
+   "a": "Claude Monet",
+   "d": "1868",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4429116.jpg",
+   "th": "oeuvres/wd-Q4429116-t.jpg",
+   "r": 1.475,
+   "bg": "#464949",
+   "cats": [
+    "impressionnisme",
+    "hiver"
+   ]
+  },
+  {
    "t": "Le Cirque",
    "a": "Georges Seurat",
    "d": "1891",
@@ -2024,73 +1901,6 @@
    "th": "oeuvres/wd-Q2275610-t.jpg",
    "r": 0.807,
    "bg": "#4c463d",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "En été",
-   "a": "Auguste Renoir",
-   "d": "1868",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1659469.jpg",
-   "th": "oeuvres/wd-Q1659469-t.jpg",
-   "r": 0.682,
-   "bg": "#292f27",
-   "cats": [
-    "impressionnisme",
-    "ete"
-   ]
-  },
-  {
-   "t": "Berthe Morisot au bouquet de violettes",
-   "a": "Édouard Manet",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2899286.jpg",
-   "th": "oeuvres/wd-Q2899286-t.jpg",
-   "r": 0.737,
-   "bg": "#25241f",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "Lise à l'ombrelle",
-   "a": "Auguste Renoir",
-   "d": "1867",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2783729.jpg",
-   "th": "oeuvres/wd-Q2783729-t.jpg",
-   "r": 0.624,
-   "bg": "#2a2821",
-   "cats": [
-    "impressionnisme",
-    "ete"
-   ]
-  },
-  {
-   "t": "Le Bain",
-   "a": "Mary Cassatt",
-   "d": "1893",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3172226.jpg",
-   "th": "oeuvres/wd-Q3172226-t.jpg",
-   "r": 0.655,
-   "bg": "#2f2e2e",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "Les Poseuses",
-   "a": "Georges Seurat",
-   "d": "1886",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3234845.jpg",
-   "th": "oeuvres/wd-Q3234845-t.jpg",
-   "r": 1.242,
-   "bg": "#403a3a",
    "cats": [
     "impressionnisme"
    ]
@@ -2109,40 +1919,28 @@
    ]
   },
   {
-   "t": "La Robe rose",
-   "a": "Frédéric Bazille",
-   "d": "1864",
+   "t": "La Grenouillère",
+   "a": "Claude Monet",
+   "d": "1869",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3212360.jpg",
-   "th": "oeuvres/wd-Q3212360-t.jpg",
-   "r": 0.731,
-   "bg": "#3e3228",
+   "img": "oeuvres/wd-Q941549.jpg",
+   "th": "oeuvres/wd-Q941549-t.jpg",
+   "r": 1.337,
+   "bg": "#2e3427",
    "cats": [
-    "impressionnisme"
+    "impressionnisme",
+    "calme"
    ]
   },
   {
-   "t": "Le Garçon au gilet rouge",
-   "a": "Paul Cézanne",
+   "t": "Le Chahut",
+   "a": "Georges Seurat",
    "d": "1889",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2270805.jpg",
-   "th": "oeuvres/wd-Q2270805-t.jpg",
-   "r": 0.811,
-   "bg": "#2b2c2e",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "Ia Orana Maria",
-   "a": "Paul Gauguin",
-   "d": "1891",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1118465.jpg",
-   "th": "oeuvres/wd-Q1118465-t.jpg",
-   "r": 0.776,
-   "bg": "#333329",
+   "img": "oeuvres/wd-Q3835761.jpg",
+   "th": "oeuvres/wd-Q3835761-t.jpg",
+   "r": 0.824,
+   "bg": "#3d3733",
    "cats": [
     "impressionnisme"
    ]
@@ -2174,19 +1972,6 @@
    ]
   },
   {
-   "t": "Femme cousant",
-   "a": "Paul Gauguin",
-   "d": "1880",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4528214.jpg",
-   "th": "oeuvres/wd-Q4528214-t.jpg",
-   "r": 0.693,
-   "bg": "#3e3f3b",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
    "t": "Allée près d'Arles",
    "a": "Vincent van Gogh",
    "d": "1888",
@@ -2195,19 +1980,6 @@
    "th": "oeuvres/wd-Q4657634-t.jpg",
    "r": 0.761,
    "bg": "#252e2f",
-   "cats": [
-    "impressionnisme"
-   ]
-  },
-  {
-   "t": "Mademoiselle La La au cirque Fernando",
-   "a": "Edgar Degas",
-   "d": "1879",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3842349.jpg",
-   "th": "oeuvres/wd-Q3842349-t.jpg",
-   "r": 0.657,
-   "bg": "#362b1c",
    "cats": [
     "impressionnisme"
    ]
@@ -2226,16 +1998,139 @@
    ]
   },
   {
-   "t": "Jeune Fille au piano",
-   "a": "Paul Cézanne",
-   "d": "1869",
+   "t": "Jour d'été",
+   "a": "Berthe Morisot",
+   "d": "1879",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3929306.jpg",
-   "th": "oeuvres/wd-Q3929306-t.jpg",
-   "r": 1.624,
-   "bg": "#272124",
+   "img": "oeuvres/wd-Q14942039.jpg",
+   "th": "oeuvres/wd-Q14942039-t.jpg",
+   "r": 1.636,
+   "bg": "#3a3e3a",
+   "cats": [
+    "impressionnisme",
+    "ete",
+    "calme"
+   ]
+  },
+  {
+   "t": "Le Pont Boieldieu à Rouen, temps mouillé",
+   "a": "Camille Pissarro",
+   "d": "1896",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q278722.jpg",
+   "th": "oeuvres/wd-Q278722-t.jpg",
+   "r": 1.254,
+   "bg": "#393835",
+   "cats": [
+    "impressionnisme",
+    "villes"
+   ]
+  },
+  {
+   "t": "La Maison du pendu",
+   "a": "Paul Cézanne",
+   "d": "1874",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3821663.jpg",
+   "th": "oeuvres/wd-Q3821663-t.jpg",
+   "r": 1.216,
+   "bg": "#36352a",
    "cats": [
     "impressionnisme"
+   ]
+  },
+  {
+   "t": "L'Homme mort",
+   "a": "Édouard Manet",
+   "d": "1864",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3203711.jpg",
+   "th": "oeuvres/wd-Q3203711-t.jpg",
+   "r": 2.044,
+   "bg": "#1c1a13",
+   "cats": [
+    "impressionnisme"
+   ]
+  },
+  {
+   "t": "Le Pont-Neuf",
+   "a": "Auguste Renoir",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3828409.jpg",
+   "th": "oeuvres/wd-Q3828409-t.jpg",
+   "r": 1.256,
+   "bg": "#3d4345",
+   "cats": [
+    "impressionnisme",
+    "villes"
+   ]
+  },
+  {
+   "t": "Argenteuil",
+   "a": "Édouard Manet",
+   "d": "1874",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2860945.jpg",
+   "th": "oeuvres/wd-Q2860945-t.jpg",
+   "r": 0.766,
+   "bg": "#3c3c3c",
+   "cats": [
+    "impressionnisme"
+   ]
+  },
+  {
+   "t": "La Seine à Port-Marly, tas de sable",
+   "a": "Alfred Sisley",
+   "d": "1875",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3212767.jpg",
+   "th": "oeuvres/wd-Q3212767-t.jpg",
+   "r": 1.377,
+   "bg": "#4b514e",
+   "cats": [
+    "impressionnisme"
+   ]
+  },
+  {
+   "t": "Les Régates à Molesey",
+   "a": "Alfred Sisley",
+   "d": "1874",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3235227.jpg",
+   "th": "oeuvres/wd-Q3235227-t.jpg",
+   "r": 1.418,
+   "bg": "#404536",
+   "cats": [
+    "impressionnisme"
+   ]
+  },
+  {
+   "t": "Les Grands Boulevards",
+   "a": "Auguste Renoir",
+   "d": "1875",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18683364.jpg",
+   "th": "oeuvres/wd-Q18683364-t.jpg",
+   "r": 1.228,
+   "bg": "#312e28",
+   "cats": [
+    "impressionnisme",
+    "villes"
+   ]
+  },
+  {
+   "t": "Le Pont de Villeneuve-la-Garenne",
+   "a": "Alfred Sisley",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6382435.jpg",
+   "th": "oeuvres/wd-Q6382435-t.jpg",
+   "r": 1.317,
+   "bg": "#444749",
+   "cats": [
+    "impressionnisme",
+    "calme"
    ]
   },
   {
@@ -2252,19 +2147,6 @@
    ]
   },
   {
-   "t": "Portrait d'Adele Bloch-Bauer I",
-   "a": "Gustav Klimt",
-   "d": "1907",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q354396.jpg",
-   "th": "oeuvres/wd-Q354396-t.jpg",
-   "r": 1.001,
-   "bg": "#3f3424",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
    "t": "L'Ange blessé",
    "a": "Hugo Simberg",
    "d": "1903",
@@ -2274,7 +2156,8 @@
    "r": 1.242,
    "bg": "#31291f",
    "cats": [
-    "moderne"
+    "moderne",
+    "calme"
    ]
   },
   {
@@ -2287,59 +2170,8 @@
    "r": 1.564,
    "bg": "#252e2f",
    "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Danaé",
-   "a": "Gustav Klimt",
-   "d": "1907",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1445107.jpg",
-   "th": "oeuvres/wd-Q1445107-t.jpg",
-   "r": 1.033,
-   "bg": "#31241c",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Surpris !",
-   "a": "Henri Rousseau",
-   "d": "1891",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q960447.jpg",
-   "th": "oeuvres/wd-Q960447-t.jpg",
-   "r": 1.252,
-   "bg": "#302815",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Après le Déluge",
-   "a": "George Frederic Watts",
-   "d": "1888",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q27157216.jpg",
-   "th": "oeuvres/wd-Q27157216-t.jpg",
-   "r": 1.732,
-   "bg": "#51350c",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Portrait de Walburga Neuzil",
-   "a": "Egon Schiele",
-   "d": "1912",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1555137.jpg",
-   "th": "oeuvres/wd-Q1555137-t.jpg",
-   "r": 1.231,
-   "bg": "#3e3931",
-   "cats": [
-    "moderne"
+    "moderne",
+    "excentrique"
    ]
   },
   {
@@ -2356,29 +2188,33 @@
    ]
   },
   {
-   "t": "Femme au chapeau",
-   "a": "Henri Matisse",
-   "d": "1905",
+   "t": "Surpris !",
+   "a": "Henri Rousseau",
+   "d": "1891",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1437492.jpg",
-   "th": "oeuvres/wd-Q1437492-t.jpg",
-   "r": 0.734,
-   "bg": "#383c3c",
+   "img": "oeuvres/wd-Q960447.jpg",
+   "th": "oeuvres/wd-Q960447-t.jpg",
+   "r": 1.252,
+   "bg": "#302815",
    "cats": [
-    "moderne"
+    "moderne",
+    "excentrique",
+    "fleurs",
+    "animaux"
    ]
   },
   {
-   "t": "La Vie et la Mort",
-   "a": "Gustav Klimt",
-   "d": "1910",
+   "t": "Après le Déluge",
+   "a": "George Frederic Watts",
+   "d": "1888",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17001535.jpg",
-   "th": "oeuvres/wd-Q17001535-t.jpg",
-   "r": 1.149,
-   "bg": "#2b2927",
+   "img": "oeuvres/wd-Q27157216.jpg",
+   "th": "oeuvres/wd-Q27157216-t.jpg",
+   "r": 1.732,
+   "bg": "#51350c",
    "cats": [
-    "moderne"
+    "moderne",
+    "mer"
    ]
   },
   {
@@ -2391,33 +2227,9 @@
    "r": 1.213,
    "bg": "#36181e",
    "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "La Joie de vivre",
-   "a": "Henri Matisse",
-   "d": "1906",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2538580.jpg",
-   "th": "oeuvres/wd-Q2538580-t.jpg",
-   "r": 1.377,
-   "bg": "#4e4739",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Autoportrait avec la Mort jouant du violon",
-   "a": "Arnold Böcklin",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1523789.jpg",
-   "th": "oeuvres/wd-Q1523789-t.jpg",
-   "r": 0.807,
-   "bg": "#161410",
-   "cats": [
-    "moderne"
+    "moderne",
+    "cocooning",
+    "fleurs"
    ]
   },
   {
@@ -2429,58 +2241,6 @@
    "th": "oeuvres/wd-Q8874171-t.jpg",
    "r": 0.792,
    "bg": "#282620",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Le Rêve",
-   "a": "Henri Rousseau",
-   "d": "1910",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q548141.jpg",
-   "th": "oeuvres/wd-Q548141-t.jpg",
-   "r": 1.477,
-   "bg": "#1f241d",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Le Baiser",
-   "a": "Edvard Munch",
-   "d": "1897",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18891111.jpg",
-   "th": "oeuvres/wd-Q18891111-t.jpg",
-   "r": 0.817,
-   "bg": "#181517",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "Fenêtre ouverte, Collioure",
-   "a": "Henri Matisse",
-   "d": "1905",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3745698.jpg",
-   "th": "oeuvres/wd-Q3745698-t.jpg",
-   "r": 0.834,
-   "bg": "#484141",
-   "cats": [
-    "moderne"
-   ]
-  },
-  {
-   "t": "La Danse de la vie",
-   "a": "Edvard Munch",
-   "d": "2000",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3208135.jpg",
-   "th": "oeuvres/wd-Q3208135-t.jpg",
-   "r": 1.534,
-   "bg": "#2d2a25",
    "cats": [
     "moderne"
    ]
@@ -2499,14 +2259,27 @@
    ]
   },
   {
-   "t": "La Charmeuse de serpents",
-   "a": "Henri Rousseau",
-   "d": "1907",
+   "t": "La Danse de la vie",
+   "a": "Edvard Munch",
+   "d": "2000",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3207251.jpg",
-   "th": "oeuvres/wd-Q3207251-t.jpg",
-   "r": 1.13,
-   "bg": "#27291f",
+   "img": "oeuvres/wd-Q3208135.jpg",
+   "th": "oeuvres/wd-Q3208135-t.jpg",
+   "r": 1.534,
+   "bg": "#2d2a25",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "Fenêtre ouverte, Collioure",
+   "a": "Henri Matisse",
+   "d": "1905",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3745698.jpg",
+   "th": "oeuvres/wd-Q3745698-t.jpg",
+   "r": 0.834,
+   "bg": "#484141",
    "cats": [
     "moderne"
    ]
@@ -2521,7 +2294,8 @@
    "r": 0.775,
    "bg": "#28211d",
    "cats": [
-    "moderne"
+    "moderne",
+    "calme"
    ]
   },
   {
@@ -2561,18 +2335,33 @@
    "r": 1.065,
    "bg": "#333316",
    "cats": [
-    "moderne"
+    "moderne",
+    "abstrait"
    ]
   },
   {
-   "t": "J'ai vu le chiffre 5 en or",
-   "a": "Q380494",
-   "d": "1928",
+   "t": "Le lion, ayant faim, se jette sur l’antilope",
+   "a": "Henri Rousseau",
+   "d": "1905",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q6622215.jpg",
-   "th": "oeuvres/wd-Q6622215-t.jpg",
-   "r": 0.823,
-   "bg": "#3d2717",
+   "img": "oeuvres/wd-Q7741023.jpg",
+   "th": "oeuvres/wd-Q7741023-t.jpg",
+   "r": 1.502,
+   "bg": "#20201c",
+   "cats": [
+    "moderne",
+    "excentrique"
+   ]
+  },
+  {
+   "t": "L'Atelier rouge",
+   "a": "Henri Matisse",
+   "d": "1911",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6455615.jpg",
+   "th": "oeuvres/wd-Q6455615-t.jpg",
+   "r": 1.211,
+   "bg": "#42251d",
    "cats": [
     "moderne"
    ]
@@ -2591,16 +2380,85 @@
    ]
   },
   {
-   "t": "Hamlet polonais. Portrait d'Aleksander Wielopolski",
-   "a": "Jacek Malczewski",
-   "d": "1903",
+   "t": "Cendres",
+   "a": "Edvard Munch",
+   "d": "1895",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q9285794.jpg",
-   "th": "oeuvres/wd-Q9285794-t.jpg",
-   "r": 1.488,
-   "bg": "#30281c",
+   "img": "oeuvres/wd-Q18889374.jpg",
+   "th": "oeuvres/wd-Q18889374-t.jpg",
+   "r": 1.167,
+   "bg": "#29241e",
    "cats": [
     "moderne"
+   ]
+  },
+  {
+   "t": "La Muse inspirant le poète",
+   "a": "Henri Rousseau",
+   "d": "1909",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q59511250.jpg",
+   "th": "oeuvres/wd-Q59511250-t.jpg",
+   "r": 0.655,
+   "bg": "#1f1d18",
+   "cats": [
+    "moderne",
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Les Mauvaises Mères",
+   "a": "Giovanni Segantini",
+   "d": "1894",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q749201.jpg",
+   "th": "oeuvres/wd-Q749201-t.jpg",
+   "r": 1.928,
+   "bg": "#4a4d49",
+   "cats": [
+    "moderne",
+    "hiver",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Poirier",
+   "a": "Gustav Klimt",
+   "d": "1903",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16917809.jpg",
+   "th": "oeuvres/wd-Q16917809-t.jpg",
+   "r": 0.999,
+   "bg": "#323830",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "Les Toits de Collioure",
+   "a": "Henri Matisse",
+   "d": "1905",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16937070.jpg",
+   "th": "oeuvres/wd-Q16937070-t.jpg",
+   "r": 1.23,
+   "bg": "#4f403e",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "Le Cyclope",
+   "a": "Odilon Redon",
+   "d": "1914",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3793426.jpg",
+   "th": "oeuvres/wd-Q3793426-t.jpg",
+   "r": 0.795,
+   "bg": "#332a28",
+   "cats": [
+    "moderne",
+    "excentrique"
    ]
   },
   {
@@ -2612,6 +2470,73 @@
    "th": "oeuvres/wd-Q22043968-t.jpg",
    "r": 0.487,
    "bg": "#211f1d",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "La Fuensanta",
+   "a": "Julio Romero de Torres",
+   "d": "1929",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5963443.jpg",
+   "th": "oeuvres/wd-Q5963443-t.jpg",
+   "r": 0.736,
+   "bg": "#23190f",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "Ville morte III",
+   "a": "Egon Schiele",
+   "d": "1911",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2445555.jpg",
+   "th": "oeuvres/wd-Q2445555-t.jpg",
+   "r": 0.801,
+   "bg": "#1a1813",
+   "cats": [
+    "moderne",
+    "villes"
+   ]
+  },
+  {
+   "t": "Rythmes",
+   "a": "Robert Delaunay",
+   "d": "1934",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19861769.jpg",
+   "th": "oeuvres/wd-Q19861769-t.jpg",
+   "r": 0.78,
+   "bg": "#4c443a",
+   "cats": [
+    "moderne",
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Cinq femmes dans la rue",
+   "a": "Ernst Ludwig Kirchner",
+   "d": "1913",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2972870.jpg",
+   "th": "oeuvres/wd-Q2972870-t.jpg",
+   "r": 0.75,
+   "bg": "#242a1f",
+   "cats": [
+    "moderne"
+   ]
+  },
+  {
+   "t": "Quelques Cercles",
+   "a": "Vassily Kandinsky",
+   "d": "1926",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3609042.jpg",
+   "th": "oeuvres/wd-Q3609042-t.jpg",
+   "r": 0.982,
+   "bg": "#1a1e22",
    "cats": [
     "moderne"
    ]
@@ -2643,6 +2568,19 @@
    ]
   },
   {
+   "t": "Victory Boogie Woogie",
+   "a": "Piet Mondrian",
+   "d": "1942",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1248830.jpg",
+   "th": "oeuvres/wd-Q1248830-t.jpg",
+   "r": 1.0,
+   "bg": "#64615f",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
    "t": "Carré blanc sur fond blanc",
    "a": "Kasimir Malevitch",
    "d": "1918",
@@ -2664,6 +2602,19 @@
    "th": "oeuvres/wd-Q17086791-t.jpg",
    "r": 0.961,
    "bg": "#653c30",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Arbre rouge",
+   "a": "Piet Mondrian",
+   "d": "1909",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3818263.jpg",
+   "th": "oeuvres/wd-Q3818263-t.jpg",
+   "r": 1.417,
+   "bg": "#23263b",
    "cats": [
     "abstrait"
    ]
@@ -2695,6 +2646,32 @@
    ]
   },
   {
+   "t": "Sur blanc II",
+   "a": "Vassily Kandinsky",
+   "d": "1923",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18705520.jpg",
+   "th": "oeuvres/wd-Q18705520-t.jpg",
+   "r": 0.932,
+   "bg": "#56534d",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Jaune-rouge-bleu",
+   "a": "Vassily Kandinsky",
+   "d": "1925",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18705525.jpg",
+   "th": "oeuvres/wd-Q18705525-t.jpg",
+   "r": 1.554,
+   "bg": "#494640",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
    "t": "Lumière et Couleur",
    "a": "William Turner",
    "d": "1843",
@@ -2703,71 +2680,6 @@
    "th": "oeuvres/wd-Q219271-t.jpg",
    "r": 0.981,
    "bg": "#483a29",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Composition VI",
-   "a": "Vassily Kandinsky",
-   "d": "1913",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q16543389.jpg",
-   "th": "oeuvres/wd-Q16543389-t.jpg",
-   "r": 1.519,
-   "bg": "#3a342c",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Rythmes",
-   "a": "Robert Delaunay",
-   "d": "1934",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19861769.jpg",
-   "th": "oeuvres/wd-Q19861769-t.jpg",
-   "r": 0.78,
-   "bg": "#4c443a",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Quelques Cercles",
-   "a": "Vassily Kandinsky",
-   "d": "1926",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3609042.jpg",
-   "th": "oeuvres/wd-Q3609042-t.jpg",
-   "r": 0.982,
-   "bg": "#1a1e22",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Dans le gris",
-   "a": "Vassily Kandinsky",
-   "d": "1919",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3874360.jpg",
-   "th": "oeuvres/wd-Q3874360-t.jpg",
-   "r": 1.377,
-   "bg": "#373230",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Composition avec jaune, bleu et rouge",
-   "a": "Piet Mondrian",
-   "d": "1937",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q15965694.jpg",
-   "th": "oeuvres/wd-Q15965694-t.jpg",
-   "r": 0.948,
-   "bg": "#4b4b48",
    "cats": [
     "abstrait"
    ]
@@ -2786,14 +2698,27 @@
    ]
   },
   {
-   "t": "Composition avec grand plan rouge, jaune, noir, gris et bleu",
-   "a": "Piet Mondrian",
-   "d": "1921",
+   "t": "Nature morte au perroquet",
+   "a": "Robert Delaunay",
+   "d": "1907",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18710661.jpg",
-   "th": "oeuvres/wd-Q18710661-t.jpg",
-   "r": 1.003,
-   "bg": "#4a3d36",
+   "img": "oeuvres/wd-Q28065502.jpg",
+   "th": "oeuvres/wd-Q28065502-t.jpg",
+   "r": 0.793,
+   "bg": "#484436",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Champs-de-Mars, La Tour rouge",
+   "a": "Robert Delaunay",
+   "d": "1911",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19018655.jpg",
+   "th": "oeuvres/wd-Q19018655-t.jpg",
+   "r": 0.796,
+   "bg": "#3a302d",
    "cats": [
     "abstrait"
    ]
@@ -2825,14 +2750,14 @@
    ]
   },
   {
-   "t": "La Raie verte",
-   "a": "Olga Rozanova",
-   "d": "1917",
+   "t": "Portuguese Woman",
+   "a": "Robert Delaunay",
+   "d": "1916",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q12015640.jpg",
-   "th": "oeuvres/wd-Q12015640-t.jpg",
-   "r": 0.694,
-   "bg": "#4e4f4a",
+   "img": "oeuvres/wd-Q21711949.jpg",
+   "th": "oeuvres/wd-Q21711949-t.jpg",
+   "r": 1.122,
+   "bg": "#4f4636",
    "cats": [
     "abstrait"
    ]
@@ -2851,144 +2776,105 @@
    ]
   },
   {
-   "t": "Composition XII en noir et blanc",
-   "a": "Theo van Doesburg",
-   "d": "1918",
+   "t": "La Raie verte",
+   "a": "Olga Rozanova",
+   "d": "1917",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2259098.jpg",
-   "th": "oeuvres/wd-Q2259098-t.jpg",
-   "r": 0.736,
-   "bg": "#434145",
+   "img": "oeuvres/wd-Q12015640.jpg",
+   "th": "oeuvres/wd-Q12015640-t.jpg",
+   "r": 0.694,
+   "bg": "#4e4f4a",
    "cats": [
     "abstrait"
    ]
   },
   {
-   "t": "Composition XXI",
+   "t": "Counter-Composition of Dissonances XVI",
    "a": "Theo van Doesburg",
+   "d": "1925",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1924920.jpg",
+   "th": "oeuvres/wd-Q1924920-t.jpg",
+   "r": 1.821,
+   "bg": "#3b3635",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Les joueurs de cartes",
+   "a": "Theo van Doesburg",
+   "d": "1916",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2329816.jpg",
+   "th": "oeuvres/wd-Q2329816-t.jpg",
+   "r": 1.243,
+   "bg": "#272426",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Composition",
+   "a": "Theo van Doesburg",
+   "d": "1917",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2394114.jpg",
+   "th": "oeuvres/wd-Q2394114-t.jpg",
+   "r": 0.921,
+   "bg": "#2b3026",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Udnie",
+   "a": "Q157321",
+   "d": "1913",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q60144024.jpg",
+   "th": "oeuvres/wd-Q60144024-t.jpg",
+   "r": 0.999,
+   "bg": "#30302f",
+   "cats": [
+    "abstrait"
+   ]
+  },
+  {
+   "t": "Proun G.B.A.",
+   "a": "Lazar Lissitzky",
    "d": "1923",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q2456894.jpg",
-   "th": "oeuvres/wd-Q2456894-t.jpg",
-   "r": 0.779,
-   "bg": "#2d2728",
+   "img": "oeuvres/wd-Q24046495.jpg",
+   "th": "oeuvres/wd-Q24046495-t.jpg",
+   "r": 1.075,
+   "bg": "#383328",
    "cats": [
     "abstrait"
    ]
   },
   {
-   "t": "Composition VI (on black fond)",
+   "t": "Contre-composition VI",
    "a": "Theo van Doesburg",
-   "d": "1917",
+   "d": "1925",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q13474877.jpg",
-   "th": "oeuvres/wd-Q13474877-t.jpg",
-   "r": 0.632,
-   "bg": "#191919",
+   "img": "oeuvres/wd-Q1889401.jpg",
+   "th": "oeuvres/wd-Q1889401-t.jpg",
+   "r": 1.003,
+   "bg": "#4f4f50",
    "cats": [
     "abstrait"
    ]
   },
   {
-   "t": "Composition XIII",
-   "a": "Theo van Doesburg",
-   "d": "1918",
+   "t": "Composition Aubette",
+   "a": "Sophie Taeuber-Arp",
+   "d": "",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q13474878.jpg",
-   "th": "oeuvres/wd-Q13474878-t.jpg",
-   "r": 1.015,
-   "bg": "#323227",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Enigmatic Combat",
-   "a": "Arshile Gorky",
-   "d": "1936",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q50318886.jpg",
-   "th": "oeuvres/wd-Q50318886-t.jpg",
-   "r": 1.331,
-   "bg": "#474137",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Le Batelier",
-   "a": "Fernand Léger",
-   "d": "1918",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19883794.jpg",
-   "th": "oeuvres/wd-Q19883794-t.jpg",
-   "r": 1.109,
-   "bg": "#43403a",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Goat",
-   "a": "Arthur Dove",
-   "d": "1935",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19918793.jpg",
-   "th": "oeuvres/wd-Q19918793-t.jpg",
-   "r": 1.342,
-   "bg": "#2d271f",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Le Village",
-   "a": "Fernand Léger",
-   "d": "1914",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q20190179.jpg",
-   "th": "oeuvres/wd-Q20190179-t.jpg",
-   "r": 1.245,
-   "bg": "#383029",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Mechanical Elements",
-   "a": "Fernand Léger",
-   "d": "1920",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q20198212.jpg",
-   "th": "oeuvres/wd-Q20198212-t.jpg",
-   "r": 0.652,
-   "bg": "#3e3a32",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Painterly Architectonic",
-   "a": "Lioubov Popova",
-   "d": "1917",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19883785.jpg",
-   "th": "oeuvres/wd-Q19883785-t.jpg",
-   "r": 1.236,
-   "bg": "#422924",
-   "cats": [
-    "abstrait"
-   ]
-  },
-  {
-   "t": "Construction",
-   "a": "László Moholy-Nagy",
-   "d": "1924",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q64800011.jpg",
-   "th": "oeuvres/wd-Q64800011-t.jpg",
-   "r": 0.811,
-   "bg": "#1a1918",
+   "img": "oeuvres/wd-Q106713725.jpg",
+   "th": "oeuvres/wd-Q106713725-t.jpg",
+   "r": 0.396,
+   "bg": "#5c5958",
    "cats": [
     "abstrait"
    ]
@@ -3007,19 +2893,6 @@
    ]
   },
   {
-   "t": "La Pie",
-   "a": "Claude Monet",
-   "d": "1868",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4429116.jpg",
-   "th": "oeuvres/wd-Q4429116-t.jpg",
-   "r": 1.475,
-   "bg": "#464949",
-   "cats": [
-    "hiver"
-   ]
-  },
-  {
    "t": "Le Cœur des Andes",
    "a": "Frederic Edwin Church",
    "d": "1859",
@@ -3029,7 +2902,9 @@
    "r": 1.826,
    "bg": "#332e22",
    "cats": [
-    "hiver"
+    "hiver",
+    "calme",
+    "montagne"
    ]
   },
   {
@@ -3055,7 +2930,8 @@
    "r": 1.508,
    "bg": "#4a3f2a",
    "cats": [
-    "hiver"
+    "hiver",
+    "animaux"
    ]
   },
   {
@@ -3068,7 +2944,8 @@
    "r": 1.404,
    "bg": "#413e3c",
    "cats": [
-    "hiver"
+    "hiver",
+    "animaux"
    ]
   },
   {
@@ -3098,19 +2975,6 @@
    ]
   },
   {
-   "t": "Bonaparte franchissant les Alpes",
-   "a": "Paul Delaroche",
-   "d": "1848",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1224572.jpg",
-   "th": "oeuvres/wd-Q1224572-t.jpg",
-   "r": 0.762,
-   "bg": "#2d2b2c",
-   "cats": [
-    "hiver"
-   ]
-  },
-  {
    "t": "Les freux sont de retour",
    "a": "Alexeï Savrassov",
    "d": "1871",
@@ -3133,7 +2997,8 @@
    "r": 1.262,
    "bg": "#373838",
    "cats": [
-    "hiver"
+    "hiver",
+    "villes"
    ]
   },
   {
@@ -3145,6 +3010,20 @@
    "th": "oeuvres/wd-Q3503317-t.jpg",
    "r": 1.463,
    "bg": "#3c3629",
+   "cats": [
+    "hiver",
+    "calme"
+   ]
+  },
+  {
+   "t": "Napoléon sur le champ de bataille d'Eylau",
+   "a": "Antoine-Jean Gros",
+   "d": "1807",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3335976.jpg",
+   "th": "oeuvres/wd-Q3335976-t.jpg",
+   "r": 1.508,
+   "bg": "#1f1d1b",
    "cats": [
     "hiver"
    ]
@@ -3163,27 +3042,14 @@
    ]
   },
   {
-   "t": "Napoléon sur le champ de bataille d'Eylau",
-   "a": "Antoine-Jean Gros",
+   "t": "Dolmen sous la neige",
+   "a": "Caspar David Friedrich",
    "d": "1807",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3335976.jpg",
-   "th": "oeuvres/wd-Q3335976-t.jpg",
-   "r": 1.508,
-   "bg": "#1f1d1b",
-   "cats": [
-    "hiver"
-   ]
-  },
-  {
-   "t": "La Charrette. Route sous la neige à Honfleur",
-   "a": "Claude Monet",
-   "d": "1865",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17491886.jpg",
-   "th": "oeuvres/wd-Q17491886-t.jpg",
-   "r": 1.452,
-   "bg": "#5d5a55",
+   "img": "oeuvres/wd-Q1652361.jpg",
+   "th": "oeuvres/wd-Q1652361-t.jpg",
+   "r": 1.319,
+   "bg": "#3d3e30",
    "cats": [
     "hiver"
    ]
@@ -3202,14 +3068,14 @@
    ]
   },
   {
-   "t": "Dolmen sous la neige",
-   "a": "Caspar David Friedrich",
-   "d": "1807",
+   "t": "La Charrette. Route sous la neige à Honfleur",
+   "a": "Claude Monet",
+   "d": "1865",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q1652361.jpg",
-   "th": "oeuvres/wd-Q1652361-t.jpg",
-   "r": 1.319,
-   "bg": "#3d3e30",
+   "img": "oeuvres/wd-Q17491886.jpg",
+   "th": "oeuvres/wd-Q17491886-t.jpg",
+   "r": 1.452,
+   "bg": "#5d5a55",
    "cats": [
     "hiver"
    ]
@@ -3228,19 +3094,6 @@
    ]
   },
   {
-   "t": "Les Mauvaises Mères",
-   "a": "Giovanni Segantini",
-   "d": "1894",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q749201.jpg",
-   "th": "oeuvres/wd-Q749201-t.jpg",
-   "r": 1.928,
-   "bg": "#4a4d49",
-   "cats": [
-    "hiver"
-   ]
-  },
-  {
    "t": "Aurora Borealis",
    "a": "Frederic Edwin Church",
    "d": "1865",
@@ -3250,7 +3103,8 @@
    "r": 1.486,
    "bg": "#1c1b17",
    "cats": [
-    "hiver"
+    "hiver",
+    "montagne"
    ]
   },
   {
@@ -3263,7 +3117,8 @@
    "r": 1.221,
    "bg": "#4c4941",
    "cats": [
-    "hiver"
+    "hiver",
+    "montagne"
    ]
   },
   {
@@ -3293,6 +3148,19 @@
    ]
   },
   {
+   "t": "Effet de neige à Petit-Montrouge",
+   "a": "Édouard Manet",
+   "d": "1870",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q978841.jpg",
+   "th": "oeuvres/wd-Q978841-t.jpg",
+   "r": 0.831,
+   "bg": "#2e2b24",
+   "cats": [
+    "hiver"
+   ]
+  },
+  {
    "t": "Le Renard dans la neige",
    "a": "Gustave Courbet",
    "d": "1860",
@@ -3306,14 +3174,14 @@
    ]
   },
   {
-   "t": "Effet de neige à Petit-Montrouge",
-   "a": "Édouard Manet",
-   "d": "1870",
+   "t": "The Patrician's Dream",
+   "a": "Bartolomé Esteban Murillo",
+   "d": "1664",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q978841.jpg",
-   "th": "oeuvres/wd-Q978841-t.jpg",
-   "r": 0.831,
-   "bg": "#2e2b24",
+   "img": "oeuvres/wd-Q5826757.jpg",
+   "th": "oeuvres/wd-Q5826757-t.jpg",
+   "r": 2.31,
+   "bg": "#28211b",
    "cats": [
     "hiver"
    ]
@@ -3341,7 +3209,8 @@
    "r": 1.258,
    "bg": "#4d493e",
    "cats": [
-    "hiver"
+    "hiver",
+    "jardins"
    ]
   },
   {
@@ -3367,33 +3236,8 @@
    "r": 2.377,
    "bg": "#1f1d14",
    "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "La Source",
-   "a": "Gustave Courbet",
-   "d": "1862",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4891521.jpg",
-   "th": "oeuvres/wd-Q4891521-t.jpg",
-   "r": 0.616,
-   "bg": "#1c1a12",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Le Printemps",
-   "a": "William Bouguereau",
-   "d": "1886",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q431571.jpg",
-   "th": "oeuvres/wd-Q431571-t.jpg",
-   "r": 0.567,
-   "bg": "#413c32",
-   "cats": [
-    "printemps"
+    "printemps",
+    "jardins"
    ]
   },
   {
@@ -3418,32 +3262,6 @@
    "th": "oeuvres/wd-Q3225258-t.jpg",
    "r": 1.211,
    "bg": "#383428",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Rêve de printemps",
-   "a": "William Bouguereau",
-   "d": "1901",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q11088732.jpg",
-   "th": "oeuvres/wd-Q11088732-t.jpg",
-   "r": 0.69,
-   "bg": "#2f2821",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "La Source",
-   "a": "Gustave Courbet",
-   "d": "1868",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17353205.jpg",
-   "th": "oeuvres/wd-Q17353205-t.jpg",
-   "r": 0.809,
-   "bg": "#1f1915",
    "cats": [
     "printemps"
    ]
@@ -3475,27 +3293,14 @@
    ]
   },
   {
-   "t": "La Japonaise au bain",
-   "a": "James Tissot",
-   "d": "1864",
+   "t": "Japonais implorant une divinité",
+   "a": "Jean-Léon Gérôme",
+   "d": "1885",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19886741.jpg",
-   "th": "oeuvres/wd-Q19886741-t.jpg",
-   "r": 0.591,
-   "bg": "#36261e",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Le Repos",
-   "a": "Camille Corot",
-   "d": "1860",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18177365.jpg",
-   "th": "oeuvres/wd-Q18177365-t.jpg",
-   "r": 1.754,
-   "bg": "#29231f",
+   "img": "oeuvres/wd-Q47782778.jpg",
+   "th": "oeuvres/wd-Q47782778-t.jpg",
+   "r": 0.824,
+   "bg": "#423f3d",
    "cats": [
     "printemps"
    ]
@@ -3510,7 +3315,8 @@
    "r": 0.811,
    "bg": "#292f31",
    "cats": [
-    "printemps"
+    "printemps",
+    "excentrique"
    ]
   },
   {
@@ -3522,19 +3328,6 @@
    "th": "oeuvres/wd-Q20199477-t.jpg",
    "r": 1.564,
    "bg": "#2b2b23",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Japonais implorant une divinité",
-   "a": "Jean-Léon Gérôme",
-   "d": "1885",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q47782778.jpg",
-   "th": "oeuvres/wd-Q47782778-t.jpg",
-   "r": 0.824,
-   "bg": "#423f3d",
    "cats": [
     "printemps"
    ]
@@ -3567,45 +3360,6 @@
    ]
   },
   {
-   "t": "Lisière de bois au printemps",
-   "a": "Georges Seurat",
-   "d": "1882",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3832504.jpg",
-   "th": "oeuvres/wd-Q3832504-t.jpg",
-   "r": 1.623,
-   "bg": "#39402d",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Printemps. Pruniers en fleurs",
-   "a": "Camille Pissarro",
-   "d": "1877",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17495423.jpg",
-   "th": "oeuvres/wd-Q17495423-t.jpg",
-   "r": 1.226,
-   "bg": "#38342b",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Spring. Ebba and Sigrid Kähler",
-   "a": "Laurits Andersen Ring",
-   "d": "1895",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q21014963.jpg",
-   "th": "oeuvres/wd-Q21014963-t.jpg",
-   "r": 0.831,
-   "bg": "#302d21",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
    "t": "Le Printemps",
    "a": "Nicolas Poussin",
    "d": "1662",
@@ -3614,19 +3368,6 @@
    "th": "oeuvres/wd-Q26251915-t.jpg",
    "r": 1.347,
    "bg": "#1d1b1a",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Merrymaking Under the Cherry Blossoms",
-   "a": "Kanō Naganobu",
-   "d": "1650",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q15892590.jpg",
-   "th": "oeuvres/wd-Q15892590-t.jpg",
-   "r": 2.273,
-   "bg": "#392f25",
    "cats": [
     "printemps"
    ]
@@ -3645,53 +3386,40 @@
    ]
   },
   {
-   "t": "Nymphéas blancs",
-   "a": "Claude Monet",
-   "d": "1899",
+   "t": "Lisière de bois au printemps",
+   "a": "Georges Seurat",
+   "d": "1882",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q3877091.jpg",
-   "th": "oeuvres/wd-Q3877091-t.jpg",
-   "r": 1.036,
-   "bg": "#3e413e",
+   "img": "oeuvres/wd-Q3832504.jpg",
+   "th": "oeuvres/wd-Q3832504-t.jpg",
+   "r": 1.623,
+   "bg": "#39402d",
    "cats": [
     "printemps"
    ]
   },
   {
-   "t": "Le Printemps",
-   "a": "Théodore Rousseau",
-   "d": "1852",
+   "t": "Merrymaking Under the Cherry Blossoms",
+   "a": "Kanō Naganobu",
+   "d": "1650",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q15711219.jpg",
-   "th": "oeuvres/wd-Q15711219-t.jpg",
-   "r": 1.5,
-   "bg": "#3c3731",
+   "img": "oeuvres/wd-Q15892590.jpg",
+   "th": "oeuvres/wd-Q15892590-t.jpg",
+   "r": 2.273,
+   "bg": "#392f25",
    "cats": [
     "printemps"
    ]
   },
   {
-   "t": "Le Printemps (1857)",
-   "a": "Charles-François Daubigny",
-   "d": "1857",
+   "t": "Printemps. Pruniers en fleurs",
+   "a": "Camille Pissarro",
+   "d": "1877",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17493261.jpg",
-   "th": "oeuvres/wd-Q17493261-t.jpg",
-   "r": 1.993,
-   "bg": "#22221c",
-   "cats": [
-    "printemps"
-   ]
-  },
-  {
-   "t": "Spring Blossoms, Montclair, New Jersey",
-   "a": "George Inness",
-   "d": "1889",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q19924773.jpg",
-   "th": "oeuvres/wd-Q19924773-t.jpg",
-   "r": 1.495,
-   "bg": "#2e312a",
+   "img": "oeuvres/wd-Q17495423.jpg",
+   "th": "oeuvres/wd-Q17495423-t.jpg",
+   "r": 1.226,
+   "bg": "#38342b",
    "cats": [
     "printemps"
    ]
@@ -3723,16 +3451,159 @@
    ]
   },
   {
-   "t": "Femmes de Tahiti",
-   "a": "Paul Gauguin",
-   "d": "1890",
+   "t": "La Vierge et l'Enfant avec un dominicain offrant son cœur",
+   "a": "Joos van Cleve",
+   "d": "1510",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q930535.jpg",
-   "th": "oeuvres/wd-Q930535-t.jpg",
-   "r": 1.341,
-   "bg": "#3a2c28",
+   "img": "oeuvres/wd-Q29643933.jpg",
+   "th": "oeuvres/wd-Q29643933-t.jpg",
+   "r": 0.959,
+   "bg": "#24241e",
    "cats": [
-    "ete"
+    "printemps"
+   ]
+  },
+  {
+   "t": "Printemps",
+   "a": "Ivan Grohar",
+   "d": "1903",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q38526517.jpg",
+   "th": "oeuvres/wd-Q38526517-t.jpg",
+   "r": 1.158,
+   "bg": "#514c3d",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "La Source",
+   "a": "Q123740",
+   "d": "1914",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q47528856.jpg",
+   "th": "oeuvres/wd-Q47528856-t.jpg",
+   "r": 1.357,
+   "bg": "#242e2f",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Waxwings, Cherry Blossoms, and Bamboo",
+   "a": "Kiyohara Yukinobu",
+   "d": "1674",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q78664918.jpg",
+   "th": "oeuvres/wd-Q78664918-t.jpg",
+   "r": 0.75,
+   "bg": "#2b231a",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Les sources de l'Alphée",
+   "a": "Édouard Bertin",
+   "d": "1900",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q107331069.jpg",
+   "th": "oeuvres/wd-Q107331069-t.jpg",
+   "r": 0.814,
+   "bg": "#302822",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Cat and Plum Blossoms",
+   "a": "Hishida Shunsō",
+   "d": "1906",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q110263240.jpg",
+   "th": "oeuvres/wd-Q110263240-t.jpg",
+   "r": 0.419,
+   "bg": "#5d5346",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Nymphéas blancs",
+   "a": "Claude Monet",
+   "d": "1899",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3877091.jpg",
+   "th": "oeuvres/wd-Q3877091-t.jpg",
+   "r": 1.036,
+   "bg": "#3e413e",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Golestan palace springhouse",
+   "a": "Kamal-ol-molk",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5937103.jpg",
+   "th": "oeuvres/wd-Q5937103-t.jpg",
+   "r": 0.745,
+   "bg": "#302e21",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Le Printemps",
+   "a": "Théodore Rousseau",
+   "d": "1852",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q15711219.jpg",
+   "th": "oeuvres/wd-Q15711219-t.jpg",
+   "r": 1.5,
+   "bg": "#3c3731",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Le Printemps (1857)",
+   "a": "Charles-François Daubigny",
+   "d": "1857",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17493261.jpg",
+   "th": "oeuvres/wd-Q17493261-t.jpg",
+   "r": 1.993,
+   "bg": "#22221c",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Sainte Famille",
+   "a": "Jacopo Zucchi",
+   "d": "1575",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17582555.jpg",
+   "th": "oeuvres/wd-Q17582555-t.jpg",
+   "r": 0.811,
+   "bg": "#2b2823",
+   "cats": [
+    "printemps"
+   ]
+  },
+  {
+   "t": "Hercule et l'Hydre de Lerne",
+   "a": "Gustave Moreau",
+   "d": "1876",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19369374.jpg",
+   "th": "oeuvres/wd-Q19369374-t.jpg",
+   "r": 0.85,
+   "bg": "#3b2e20",
+   "cats": [
+    "printemps"
    ]
   },
   {
@@ -3745,7 +3616,8 @@
    "r": 1.556,
    "bg": "#333840",
    "cats": [
-    "ete"
+    "ete",
+    "mer"
    ]
   },
   {
@@ -3758,20 +3630,8 @@
    "r": 1.358,
    "bg": "#3d413e",
    "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "La Perle et la Vague",
-   "a": "Paul Baudry",
-   "d": "1862",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4179284.jpg",
-   "th": "oeuvres/wd-Q4179284-t.jpg",
-   "r": 2.119,
-   "bg": "#2c2a28",
-   "cats": [
-    "ete"
+    "ete",
+    "mer"
    ]
   },
   {
@@ -3788,58 +3648,6 @@
    ]
   },
   {
-   "t": "Inger sur la plage",
-   "a": "Edvard Munch",
-   "d": "1889",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18748731.jpg",
-   "th": "oeuvres/wd-Q18748731-t.jpg",
-   "r": 1.28,
-   "bg": "#363736",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Soirée d'été sur la plage de Skagen",
-   "a": "Peder Severin Krøyer",
-   "d": "1893",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18085208.jpg",
-   "th": "oeuvres/wd-Q18085208-t.jpg",
-   "r": 1.536,
-   "bg": "#4d5052",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Soir d'été sur la plage de Skagen – l'artiste et sa femme",
-   "a": "Peder Severin Krøyer",
-   "d": "1899",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18386245.jpg",
-   "th": "oeuvres/wd-Q18386245-t.jpg",
-   "r": 1.402,
-   "bg": "#282e30",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Jour d'été",
-   "a": "Berthe Morisot",
-   "d": "1879",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q14942039.jpg",
-   "th": "oeuvres/wd-Q14942039-t.jpg",
-   "r": 1.636,
-   "bg": "#3a3e3a",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
    "t": "Le Bord de mer à Palavas",
    "a": "Gustave Courbet",
    "d": "1854",
@@ -3849,20 +3657,8 @@
    "r": 1.224,
    "bg": "#444a43",
    "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Enfants à la plage",
-   "a": "Joaquín Sorolla",
-   "d": "1909",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q6043567.jpg",
-   "th": "oeuvres/wd-Q6043567-t.jpg",
-   "r": 1.643,
-   "bg": "#403632",
-   "cats": [
-    "ete"
+    "ete",
+    "mer"
    ]
   },
   {
@@ -3905,19 +3701,6 @@
    ]
   },
   {
-   "t": "La Vague",
-   "a": "William Bouguereau",
-   "d": "1896",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q12838427.jpg",
-   "th": "oeuvres/wd-Q12838427-t.jpg",
-   "r": 1.325,
-   "bg": "#454346",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
    "t": "Panorama Mesdag",
    "a": "George Hendrik Breitner",
    "d": "1881",
@@ -3926,19 +3709,6 @@
    "th": "oeuvres/wd-Q110996824-t.jpg",
    "r": 1.333,
    "bg": "#262523",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Chevauchée matinale sur la plage",
-   "a": "Anton Mauve",
-   "d": "1876",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q13099109.jpg",
-   "th": "oeuvres/wd-Q13099109-t.jpg",
-   "r": 1.562,
-   "bg": "#48453e",
    "cats": [
     "ete"
    ]
@@ -3970,27 +3740,14 @@
    ]
   },
   {
-   "t": "La Falaise d'Étretat après l'orage",
-   "a": "Gustave Courbet",
-   "d": "1870",
+   "t": "Chevauchée matinale sur la plage",
+   "a": "Anton Mauve",
+   "d": "1876",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17491954.jpg",
-   "th": "oeuvres/wd-Q17491954-t.jpg",
-   "r": 1.253,
-   "bg": "#3a3931",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Moema",
-   "a": "Victor Meirelles",
-   "d": "1866",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17148594.jpg",
-   "th": "oeuvres/wd-Q17148594-t.jpg",
-   "r": 1.524,
-   "bg": "#2d2216",
+   "img": "oeuvres/wd-Q13099109.jpg",
+   "th": "oeuvres/wd-Q13099109-t.jpg",
+   "r": 1.562,
+   "bg": "#48453e",
    "cats": [
     "ete"
    ]
@@ -4022,6 +3779,19 @@
    ]
   },
   {
+   "t": "La Falaise d'Étretat après l'orage",
+   "a": "Gustave Courbet",
+   "d": "1870",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17491954.jpg",
+   "th": "oeuvres/wd-Q17491954-t.jpg",
+   "r": 1.253,
+   "bg": "#3a3931",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
    "t": "La Vague",
    "a": "Paul Gauguin",
    "d": "1888",
@@ -4030,19 +3800,6 @@
    "th": "oeuvres/wd-Q52252830-t.jpg",
    "r": 1.213,
    "bg": "#493c2d",
-   "cats": [
-    "ete"
-   ]
-  },
-  {
-   "t": "Va-t-il Arrondir le Point ?",
-   "a": "Michael Peter Ancher",
-   "d": "1885",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q18379774.jpg",
-   "th": "oeuvres/wd-Q18379774-t.jpg",
-   "r": 1.308,
-   "bg": "#423f38",
    "cats": [
     "ete"
    ]
@@ -4074,6 +3831,149 @@
    ]
   },
   {
+   "t": "Champ de blé au soleil couchant",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q9385636.jpg",
+   "th": "oeuvres/wd-Q9385636-t.jpg",
+   "r": 1.254,
+   "bg": "#514423",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "Va-t-il Arrondir le Point ?",
+   "a": "Michael Peter Ancher",
+   "d": "1885",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18379774.jpg",
+   "th": "oeuvres/wd-Q18379774-t.jpg",
+   "r": 1.308,
+   "bg": "#423f38",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "L'Eté",
+   "a": "Giuseppe Arcimboldo",
+   "d": "1573",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18572318.jpg",
+   "th": "oeuvres/wd-Q18572318-t.jpg",
+   "r": 0.817,
+   "bg": "#2b2925",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "A Danish Coast. View from Kitnæs on Roskilde Fjord. Zealand",
+   "a": "Johann Thomas Lundbye",
+   "d": "1843",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20268175.jpg",
+   "th": "oeuvres/wd-Q20268175-t.jpg",
+   "r": 1.363,
+   "bg": "#373532",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "Miranda",
+   "a": "John William Waterhouse",
+   "d": "1875",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21192338.jpg",
+   "th": "oeuvres/wd-Q21192338-t.jpg",
+   "r": 1.347,
+   "bg": "#3c3a36",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "maisons au bord de la mer",
+   "a": "Edgar Degas",
+   "d": "1869",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3661658.jpg",
+   "th": "oeuvres/wd-Q3661658-t.jpg",
+   "r": 1.473,
+   "bg": "#51524e",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "Le Pêcheur",
+   "a": "Joaquín Sorolla",
+   "d": "1904",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5822817.jpg",
+   "th": "oeuvres/wd-Q5822817-t.jpg",
+   "r": 1.416,
+   "bg": "#323537",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "La princesse Pauline de Metternich sur la plage",
+   "a": "Eugène Boudin",
+   "d": "1865",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19913425.jpg",
+   "th": "oeuvres/wd-Q19913425-t.jpg",
+   "r": 0.791,
+   "bg": "#3e3f40",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "Summer day at the beach of Skagen",
+   "a": "Laurits Tuxen",
+   "d": "1907",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20054602.jpg",
+   "th": "oeuvres/wd-Q20054602-t.jpg",
+   "r": 1.455,
+   "bg": "#4e4a44",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "En route pour la pêche",
+   "a": "Q155626",
+   "d": "1878",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20188839.jpg",
+   "th": "oeuvres/wd-Q20188839-t.jpg",
+   "r": 1.582,
+   "bg": "#45453f",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
+   "t": "Breakfast in the Garden",
+   "a": "Giuseppe De Nittis",
+   "d": "1884",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q109937746.jpg",
+   "th": "oeuvres/wd-Q109937746-t.jpg",
+   "r": 1.443,
+   "bg": "#342e20",
+   "cats": [
+    "ete"
+   ]
+  },
+  {
    "t": "La Fenaison",
    "a": "Pieter Brueghel l'Ancien",
    "d": "1565",
@@ -4083,18 +3983,22 @@
    "r": 1.406,
    "bg": "#3b3025",
    "cats": [
-    "automne"
+    "automne",
+    "calme",
+    "fleurs",
+    "animaux",
+    "montagne"
    ]
   },
   {
-   "t": "Feuilles d'automne",
-   "a": "John Everett Millais",
-   "d": "1856",
+   "t": "La Moisson",
+   "a": "Vincent van Gogh",
+   "d": "1888",
    "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4148585.jpg",
-   "th": "oeuvres/wd-Q4148585-t.jpg",
-   "r": 0.7,
-   "bg": "#292115",
+   "img": "oeuvres/wd-Q4892867.jpg",
+   "th": "oeuvres/wd-Q4892867-t.jpg",
+   "r": 1.267,
+   "bg": "#3e3c25",
    "cats": [
     "automne"
    ]
@@ -4113,19 +4017,6 @@
    ]
   },
   {
-   "t": "La Moisson",
-   "a": "Vincent van Gogh",
-   "d": "1888",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q4892867.jpg",
-   "th": "oeuvres/wd-Q4892867-t.jpg",
-   "r": 1.267,
-   "bg": "#3e3c25",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
    "t": "Mariana",
    "a": "John Everett Millais",
    "d": "1851",
@@ -4135,7 +4026,8 @@
    "r": 0.816,
    "bg": "#241c14",
    "cats": [
-    "automne"
+    "automne",
+    "fleurs"
    ]
   },
   {
@@ -4187,7 +4079,8 @@
    "r": 1.555,
    "bg": "#463f32",
    "cats": [
-    "automne"
+    "automne",
+    "calme"
    ]
   },
   {
@@ -4230,19 +4123,6 @@
    ]
   },
   {
-   "t": "La Cigale",
-   "a": "Jules Lefebvre",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17566770.jpg",
-   "th": "oeuvres/wd-Q17566770-t.jpg",
-   "r": 0.507,
-   "bg": "#443c34",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
    "t": "Autumn - On the Hudson River",
    "a": "Jasper Francis Cropsey",
    "d": "1860",
@@ -4251,19 +4131,6 @@
    "th": "oeuvres/wd-Q20188414-t.jpg",
    "r": 1.818,
    "bg": "#312922",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
-   "t": "Marais dans la forêt. Automne",
-   "a": "Fiodor Vassiliev",
-   "d": "1872",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q100536723.jpg",
-   "th": "oeuvres/wd-Q100536723-t.jpg",
-   "r": 1.379,
-   "bg": "#332f27",
    "cats": [
     "automne"
    ]
@@ -4282,6 +4149,19 @@
    ]
   },
   {
+   "t": "Marais dans la forêt. Automne",
+   "a": "Fiodor Vassiliev",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q100536723.jpg",
+   "th": "oeuvres/wd-Q100536723-t.jpg",
+   "r": 1.379,
+   "bg": "#332f27",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
    "t": "Summer landscape with harvesters",
    "a": "Jan Brueghel l'Ancien",
    "d": "1610",
@@ -4290,6 +4170,19 @@
    "th": "oeuvres/wd-Q100409942-t.jpg",
    "r": 1.508,
    "bg": "#3b3935",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
+   "t": "Harvest - Harvesters",
+   "a": "António Carvalho da Silva Porto",
+   "d": "1893",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q9814906.jpg",
+   "th": "oeuvres/wd-Q9814906-t.jpg",
+   "r": 1.3,
+   "bg": "#423933",
    "cats": [
     "automne"
    ]
@@ -4334,45 +4227,6 @@
    ]
   },
   {
-   "t": "Automne",
-   "a": "Frederic Edwin Church",
-   "d": "1875",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q20199398.jpg",
-   "th": "oeuvres/wd-Q20199398-t.jpg",
-   "r": 1.615,
-   "bg": "#31261b",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
-   "t": "Automne en Amérique du Nord",
-   "a": "Frederic Edwin Church",
-   "d": "1856",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q20199403.jpg",
-   "th": "oeuvres/wd-Q20199403-t.jpg",
-   "r": 1.525,
-   "bg": "#3f2617",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
-   "t": "Harvest - Harvesters",
-   "a": "António Carvalho da Silva Porto",
-   "d": "1893",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q9814906.jpg",
-   "th": "oeuvres/wd-Q9814906-t.jpg",
-   "r": 1.3,
-   "bg": "#423933",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
    "t": "La récolte des pommes à Éragny",
    "a": "Camille Pissarro",
    "d": "1888",
@@ -4394,6 +4248,32 @@
    "th": "oeuvres/wd-Q19924707-t.jpg",
    "r": 1.628,
    "bg": "#3b3122",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
+   "t": "Automne",
+   "a": "Frederic Edwin Church",
+   "d": "1875",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20199398.jpg",
+   "th": "oeuvres/wd-Q20199398-t.jpg",
+   "r": 1.615,
+   "bg": "#31261b",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
+   "t": "Automne en Amérique du Nord",
+   "a": "Frederic Edwin Church",
+   "d": "1856",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20199403.jpg",
+   "th": "oeuvres/wd-Q20199403-t.jpg",
+   "r": 1.525,
+   "bg": "#3f2617",
    "cats": [
     "automne"
    ]
@@ -4425,19 +4305,6 @@
    ]
   },
   {
-   "t": "La Dernière dryade",
-   "a": "Gabriel Guay",
-   "d": "1876",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q17583503.jpg",
-   "th": "oeuvres/wd-Q17583503-t.jpg",
-   "r": 0.515,
-   "bg": "#2e2720",
-   "cats": [
-    "automne"
-   ]
-  },
-  {
    "t": "Autumn Oaks",
    "a": "George Inness",
    "d": "1876",
@@ -4448,6 +4315,2982 @@
    "bg": "#312b1e",
    "cats": [
     "automne"
+   ]
+  },
+  {
+   "t": "Automne sur l'Hudson",
+   "a": "Frederic Edwin Church",
+   "d": "1853",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20199406.jpg",
+   "th": "oeuvres/wd-Q20199406-t.jpg",
+   "r": 1.517,
+   "bg": "#3f2e23",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
+   "t": "Bouleaux en automne",
+   "a": "Frederic Edwin Church",
+   "d": "1865",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20199439.jpg",
+   "th": "oeuvres/wd-Q20199439-t.jpg",
+   "r": 0.652,
+   "bg": "#3e3a29",
+   "cats": [
+    "automne"
+   ]
+  },
+  {
+   "t": "L'Adoration des bergers",
+   "a": "Le Corrège",
+   "d": "1529",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1527541.jpg",
+   "th": "oeuvres/wd-Q1527541-t.jpg",
+   "r": 0.733,
+   "bg": "#1b1304",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Nativité",
+   "a": "Le Greco",
+   "d": "1597",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6461660.jpg",
+   "th": "oeuvres/wd-Q6461660-t.jpg",
+   "r": 1.0,
+   "bg": "#312a28",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Noël au bordel",
+   "a": "Edvard Munch",
+   "d": "1904",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16826765.jpg",
+   "th": "oeuvres/wd-Q16826765-t.jpg",
+   "r": 1.455,
+   "bg": "#413129",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "retable Bladelin",
+   "a": "Rogier van der Weyden",
+   "d": "1440",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q881025.jpg",
+   "th": "oeuvres/wd-Q881025-t.jpg",
+   "r": 0.906,
+   "bg": "#3c2e1f",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Adoration dans la forêt",
+   "a": "Fra Filippo Lippi",
+   "d": "1459",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q291189.jpg",
+   "th": "oeuvres/wd-Q291189-t.jpg",
+   "r": 0.906,
+   "bg": "#1b1711",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Marienaltar",
+   "a": "Conrad von Soest",
+   "d": "1400",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q323155.jpg",
+   "th": "oeuvres/wd-Q323155-t.jpg",
+   "r": 0.75,
+   "bg": "#373330",
+   "cats": [
+    "noel",
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Nativité",
+   "a": "Lorenzo Lotto",
+   "d": "1523",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3605564.jpg",
+   "th": "oeuvres/wd-Q3605564-t.jpg",
+   "r": 0.763,
+   "bg": "#2a231a",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Adoration of the Shepherds",
+   "a": "Le Greco",
+   "d": "1596",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5965648.jpg",
+   "th": "oeuvres/wd-Q5965648-t.jpg",
+   "r": 0.396,
+   "bg": "#24211f",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Triptych with Scenes from the Life of the Virgin",
+   "a": "Dirk Bouts",
+   "d": "1445",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17036232.jpg",
+   "th": "oeuvres/wd-Q17036232-t.jpg",
+   "r": 2.341,
+   "bg": "#2a261b",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Adoration de l'Enfant",
+   "a": "Gerrit van Honthorst",
+   "d": "1620",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18685777.jpg",
+   "th": "oeuvres/wd-Q18685777-t.jpg",
+   "r": 1.351,
+   "bg": "#130e0e",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Nativité",
+   "a": "Lucas Cranach l'Ancien",
+   "d": "1510",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q46473788.jpg",
+   "th": "oeuvres/wd-Q46473788-t.jpg",
+   "r": 0.762,
+   "bg": "#17140f",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Adoration Camaldoli",
+   "a": "Fra Filippo Lippi",
+   "d": "1463",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3605568.jpg",
+   "th": "oeuvres/wd-Q3605568-t.jpg",
+   "r": 0.909,
+   "bg": "#2b1e16",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Nativité",
+   "a": "Philippe de Champaigne",
+   "d": "1643",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q72296975.jpg",
+   "th": "oeuvres/wd-Q72296975-t.jpg",
+   "r": 0.605,
+   "bg": "#1b1313",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Le Repos pendant la fuite en Égypte",
+   "a": "Parmigianino",
+   "d": "1523",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3873235.jpg",
+   "th": "oeuvres/wd-Q3873235-t.jpg",
+   "r": 1.134,
+   "bg": "#3c3222",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Vierge aux rochers",
+   "a": "Léonard de Vinci",
+   "d": "1494",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4009972.jpg",
+   "th": "oeuvres/wd-Q4009972-t.jpg",
+   "r": 0.649,
+   "bg": "#201d1a",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Siècle d'Auguste : Naissance de N.S. Jésus Christ",
+   "a": "Jean-Léon Gérôme",
+   "d": "1855",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17495621.jpg",
+   "th": "oeuvres/wd-Q17495621-t.jpg",
+   "r": 1.617,
+   "bg": "#24241e",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Lumière du monde",
+   "a": "François Boucher",
+   "d": "1750",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19947558.jpg",
+   "th": "oeuvres/wd-Q19947558-t.jpg",
+   "r": 0.768,
+   "bg": "#2a2115",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Adoration des rois",
+   "a": "Michail Damaskinos",
+   "d": "1589",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q109379465.jpg",
+   "th": "oeuvres/wd-Q109379465-t.jpg",
+   "r": 0.793,
+   "bg": "#362f29",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Nativity",
+   "a": "Victor le Crétois",
+   "d": "1668",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q113251684.jpg",
+   "th": "oeuvres/wd-Q113251684-t.jpg",
+   "r": 0.717,
+   "bg": "#382312",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Nativité",
+   "a": "Domenico Ghirlandaio",
+   "d": "1492",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q31192784.jpg",
+   "th": "oeuvres/wd-Q31192784-t.jpg",
+   "r": 0.719,
+   "bg": "#2a251c",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "L'Archiduc Léopold-Guillaume dans sa galerie à Bruxelles (IV)",
+   "a": "David Teniers le Jeune",
+   "d": "",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19960947.jpg",
+   "th": "oeuvres/wd-Q19960947-t.jpg",
+   "r": 1.296,
+   "bg": "#231c12",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "L'adoration de l'enfant Jésus",
+   "a": "Gandolfino da Roreto",
+   "d": "1550",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21730944.jpg",
+   "th": "oeuvres/wd-Q21730944-t.jpg",
+   "r": 0.472,
+   "bg": "#211710",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Nativité avec Dieu le Père et le Saint-Esprit",
+   "a": "Giovanni Battista Pittoni",
+   "d": "1740",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q26691865.jpg",
+   "th": "oeuvres/wd-Q26691865-t.jpg",
+   "r": 0.707,
+   "bg": "#262015",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "The Nativity of Christ (Poulakis)",
+   "a": "Théodore Poulakis",
+   "d": "1671",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q113026436.jpg",
+   "th": "oeuvres/wd-Q113026436-t.jpg",
+   "r": 1.426,
+   "bg": "#352a28",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Retábulo Quinhentista da Misericórdia de Abrantes",
+   "a": "Cristóvão Lopes",
+   "d": "1550",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q101097364.jpg",
+   "th": "oeuvres/wd-Q101097364-t.jpg",
+   "r": 1.333,
+   "bg": "#423d38",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "La Nativité",
+   "a": "Aartgens",
+   "d": "1550",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q29649272.jpg",
+   "th": "oeuvres/wd-Q29649272-t.jpg",
+   "r": 1.307,
+   "bg": "#1f160f",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "triptyque de la Nativité",
+   "a": "Maître des demi-figures",
+   "d": "1530",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q47127315.jpg",
+   "th": "oeuvres/wd-Q47127315-t.jpg",
+   "r": 1.797,
+   "bg": "#3e332d",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Nativity",
+   "a": "Francesco del Cossa",
+   "d": "1471",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q50321269.jpg",
+   "th": "oeuvres/wd-Q50321269-t.jpg",
+   "r": 4.058,
+   "bg": "#2b2011",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Nativité",
+   "a": "Jacob Cornelisz van Oostsanen",
+   "d": "1512",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q79325595.jpg",
+   "th": "oeuvres/wd-Q79325595-t.jpg",
+   "r": 1.34,
+   "bg": "#2d2517",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "Fragment from the Liesborn High Altarpiece: Angels adoring Christ",
+   "a": "Maître de Liesborn",
+   "d": "1480",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q105193594.jpg",
+   "th": "oeuvres/wd-Q105193594-t.jpg",
+   "r": 1.177,
+   "bg": "#382f1f",
+   "cats": [
+    "noel"
+   ]
+  },
+  {
+   "t": "À la porte de l'éternité",
+   "a": "Vincent van Gogh",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q500554.jpg",
+   "th": "oeuvres/wd-Q500554-t.jpg",
+   "r": 0.79,
+   "bg": "#454035",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Famille Bellelli",
+   "a": "Edgar Degas",
+   "d": "1863",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2622172.jpg",
+   "th": "oeuvres/wd-Q2622172-t.jpg",
+   "r": 1.25,
+   "bg": "#24221f",
+   "cats": [
+    "cocooning",
+    "animaux"
+   ]
+  },
+  {
+   "t": "L'Allégorie de la Foi catholique",
+   "a": "Johannes Vermeer",
+   "d": "1670",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q467359.jpg",
+   "th": "oeuvres/wd-Q467359-t.jpg",
+   "r": 0.779,
+   "bg": "#191813",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Leçon de musique interrompue",
+   "a": "Johannes Vermeer",
+   "d": "1660",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1219698.jpg",
+   "th": "oeuvres/wd-Q1219698-t.jpg",
+   "r": 1.128,
+   "bg": "#171411",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Marie Madeleine lisant",
+   "a": "Rogier van der Weyden",
+   "d": "1435",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3039856.jpg",
+   "th": "oeuvres/wd-Q3039856-t.jpg",
+   "r": 0.855,
+   "bg": "#2b2516",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Les licteurs rapportant à Brutus les corps de ses fils",
+   "a": "Jacques-Louis David",
+   "d": "1789",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2533791.jpg",
+   "th": "oeuvres/wd-Q2533791-t.jpg",
+   "r": 1.308,
+   "bg": "#241e17",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Intérieur",
+   "a": "Edgar Degas",
+   "d": "1868",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6046671.jpg",
+   "th": "oeuvres/wd-Q6046671-t.jpg",
+   "r": 1.446,
+   "bg": "#23180e",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Le Verrou",
+   "a": "Jean-Honoré Fragonard",
+   "d": "1777",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3228069.jpg",
+   "th": "oeuvres/wd-Q3228069-t.jpg",
+   "r": 1.28,
+   "bg": "#1f1b15",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Les Joueurs d'échecs",
+   "a": "Thomas Eakins",
+   "d": "1876",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1196533.jpg",
+   "th": "oeuvres/wd-Q1196533-t.jpg",
+   "r": 1.362,
+   "bg": "#1a100b",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Le Prêteur et sa femme",
+   "a": "Quentin Metsys",
+   "d": "1514",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2892964.jpg",
+   "th": "oeuvres/wd-Q2892964-t.jpg",
+   "r": 0.95,
+   "bg": "#312618",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Un orfèvre dans son atelier, peut-être saint Éloi",
+   "a": "Petrus Christus",
+   "d": "1449",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2408910.jpg",
+   "th": "oeuvres/wd-Q2408910-t.jpg",
+   "r": 0.87,
+   "bg": "#321f11",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Doña Juana la Loca",
+   "a": "Francisco Pradilla y Ortiz",
+   "d": "1877",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3038406.jpg",
+   "th": "oeuvres/wd-Q3038406-t.jpg",
+   "r": 1.461,
+   "bg": "#282724",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Vue depuis la fenêtre du peintre",
+   "a": "Martinus Rørbye",
+   "d": "1825",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18359104.jpg",
+   "th": "oeuvres/wd-Q18359104-t.jpg",
+   "r": 0.789,
+   "bg": "#302c2a",
+   "cats": [
+    "cocooning",
+    "villes",
+    "mer"
+   ]
+  },
+  {
+   "t": "Triptyque de Werl",
+   "a": "Robert Campin",
+   "d": "1438",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3136106.jpg",
+   "th": "oeuvres/wd-Q3136106-t.jpg",
+   "r": 0.915,
+   "bg": "#2c251b",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Les Œufs cassés",
+   "a": "Jean-Baptiste Greuze",
+   "d": "1756",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19904884.jpg",
+   "th": "oeuvres/wd-Q19904884-t.jpg",
+   "r": 1.289,
+   "bg": "#32251b",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Prière à la mosquée",
+   "a": "Jean-Léon Gérôme",
+   "d": "1871",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19905195.jpg",
+   "th": "oeuvres/wd-Q19905195-t.jpg",
+   "r": 0.846,
+   "bg": "#2b1d0f",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Rayon de soleil dans la pièce bleue",
+   "a": "Anna Ancher",
+   "d": "1891",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18386367.jpg",
+   "th": "oeuvres/wd-Q18386367-t.jpg",
+   "r": 0.891,
+   "bg": "#2a2e2f",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Madeleine aux deux flammes",
+   "a": "Georges de La Tour",
+   "d": "1625",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3210251.jpg",
+   "th": "oeuvres/wd-Q3210251-t.jpg",
+   "r": 0.692,
+   "bg": "#0d0c08",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Le Bureau de coton à La Nouvelle-Orléans",
+   "a": "Edgar Degas",
+   "d": "1873",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3794660.jpg",
+   "th": "oeuvres/wd-Q3794660-t.jpg",
+   "r": 1.267,
+   "bg": "#2e251e",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Jeune Garçon soufflant sur un tison",
+   "a": "Le Greco",
+   "d": "1570",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3929380.jpg",
+   "th": "oeuvres/wd-Q3929380-t.jpg",
+   "r": 0.831,
+   "bg": "#2e251c",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "La Tasse de thé",
+   "a": "Mary Cassatt",
+   "d": "1880",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q12859910.jpg",
+   "th": "oeuvres/wd-Q12859910-t.jpg",
+   "r": 0.709,
+   "bg": "#3c3836",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Tu Marcellus Eris",
+   "a": "Jean-Auguste-Dominique Ingres",
+   "d": "1811",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17582581.jpg",
+   "th": "oeuvres/wd-Q17582581-t.jpg",
+   "r": 1.06,
+   "bg": "#191815",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Le Fauteuil de Paul Gauguin",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3824118.jpg",
+   "th": "oeuvres/wd-Q3824118-t.jpg",
+   "r": 0.8,
+   "bg": "#2a2818",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Femme lisant",
+   "a": "Camille Corot",
+   "d": "1869",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5442918.jpg",
+   "th": "oeuvres/wd-Q5442918-t.jpg",
+   "r": 0.697,
+   "bg": "#2e2f2d",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "L'Atelier de la rue de Furstenberg",
+   "a": "Frédéric Bazille",
+   "d": "1860",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2868852.jpg",
+   "th": "oeuvres/wd-Q2868852-t.jpg",
+   "r": 0.801,
+   "bg": "#2a2114",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Les Sciences et les Arts",
+   "a": "Adriaen van Stalbemt",
+   "d": "1650",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19960944.jpg",
+   "th": "oeuvres/wd-Q19960944-t.jpg",
+   "r": 1.292,
+   "bg": "#2a2620",
+   "cats": [
+    "cocooning"
+   ]
+  },
+  {
+   "t": "Le Jardin des délices",
+   "a": "Jérôme Bosch",
+   "d": "1490",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q321303.jpg",
+   "th": "oeuvres/wd-Q321303-t.jpg",
+   "r": 1.773,
+   "bg": "#302e1f",
+   "cats": [
+    "calme",
+    "excentrique",
+    "mer",
+    "animaux",
+    "jardins"
+   ]
+  },
+  {
+   "t": "La Vigne rouge",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1926628.jpg",
+   "th": "oeuvres/wd-Q1926628-t.jpg",
+   "r": 1.254,
+   "bg": "#392e19",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "coucher de soleil à Montmajour",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q14866847.jpg",
+   "th": "oeuvres/wd-Q14866847-t.jpg",
+   "r": 1.267,
+   "bg": "#363723",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "La Pie sur le Gibet",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1568",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1122842.jpg",
+   "th": "oeuvres/wd-Q1122842-t.jpg",
+   "r": 1.124,
+   "bg": "#2b2623",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Le Songe du chevalier",
+   "a": "Raphaël",
+   "d": "1504",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q552040.jpg",
+   "th": "oeuvres/wd-Q552040-t.jpg",
+   "r": 1.009,
+   "bg": "#2b2b29",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Clair de lune sur le Dniepr",
+   "a": "Arkhip Kouïndji",
+   "d": "1880",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3205872.jpg",
+   "th": "oeuvres/wd-Q3205872-t.jpg",
+   "r": 1.378,
+   "bg": "#070705",
+   "cats": [
+    "calme",
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Rentrée des troupeaux",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1565",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q698254.jpg",
+   "th": "oeuvres/wd-Q698254-t.jpg",
+   "r": 1.369,
+   "bg": "#2d2e24",
+   "cats": [
+    "calme",
+    "animaux",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Deux Hommes contemplant la lune",
+   "a": "Caspar David Friedrich",
+   "d": "1819",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q232087.jpg",
+   "th": "oeuvres/wd-Q232087-t.jpg",
+   "r": 1.249,
+   "bg": "#140b05",
+   "cats": [
+    "calme",
+    "nuit"
+   ]
+  },
+  {
+   "t": "Cent chevaux",
+   "a": "Giuseppe Castiglione",
+   "d": "1728",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q28092353.jpg",
+   "th": "oeuvres/wd-Q28092353-t.jpg",
+   "r": 8.187,
+   "bg": "#443d2e",
+   "cats": [
+    "calme",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Le Méandre",
+   "a": "Thomas Cole",
+   "d": "1836",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3172259.jpg",
+   "th": "oeuvres/wd-Q3172259-t.jpg",
+   "r": 1.472,
+   "bg": "#3d392f",
+   "cats": [
+    "calme",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Saint Jean-Baptiste au désert",
+   "a": "Titien",
+   "d": "1540",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7401482.jpg",
+   "th": "oeuvres/wd-Q7401482-t.jpg",
+   "r": 0.674,
+   "bg": "#2f2f2c",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Pins",
+   "a": "Hasegawa Tōhaku",
+   "d": "1580",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q11531476.jpg",
+   "th": "oeuvres/wd-Q11531476-t.jpg",
+   "r": 2.141,
+   "bg": "#564b3d",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "La Vierge au lapin",
+   "a": "Titien",
+   "d": "1530",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q24249.jpg",
+   "th": "oeuvres/wd-Q24249-t.jpg",
+   "r": 1.231,
+   "bg": "#231e19",
+   "cats": [
+    "calme",
+    "montagne"
+   ]
+  },
+  {
+   "t": "Clair de lune sur le port de Boulogne",
+   "a": "Édouard Manet",
+   "d": "1869",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2974978.jpg",
+   "th": "oeuvres/wd-Q2974978-t.jpg",
+   "r": 1.251,
+   "bg": "#252620",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Le lac. La Rus'",
+   "a": "Isaac Levitan",
+   "d": "1899",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4332076.jpg",
+   "th": "oeuvres/wd-Q4332076-t.jpg",
+   "r": 1.426,
+   "bg": "#393f40",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Looking Down Yosemite Valley, California",
+   "a": "Albert Bierstadt",
+   "d": "1865",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6675297.jpg",
+   "th": "oeuvres/wd-Q6675297-t.jpg",
+   "r": 1.505,
+   "bg": "#2f271d",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Gaspar de Guzmán, comte-duc d'Olivares, à cheval",
+   "a": "Diego Vélasquez",
+   "d": "1636",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1113824.jpg",
+   "th": "oeuvres/wd-Q1113824-t.jpg",
+   "r": 0.757,
+   "bg": "#2b2a23",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Maisons sur l'Achterzaan",
+   "a": "Claude Monet",
+   "d": "1871",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20180920.jpg",
+   "th": "oeuvres/wd-Q20180920-t.jpg",
+   "r": 1.52,
+   "bg": "#4d452f",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "Bateaux à vapeur dans le port de Rouen",
+   "a": "Camille Pissarro",
+   "d": "1896",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19905366.jpg",
+   "th": "oeuvres/wd-Q19905366-t.jpg",
+   "r": 1.194,
+   "bg": "#534e4a",
+   "cats": [
+    "calme"
+   ]
+  },
+  {
+   "t": "La Nef des fous",
+   "a": "Jérôme Bosch",
+   "d": "1500",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q405814.jpg",
+   "th": "oeuvres/wd-Q405814-t.jpg",
+   "r": 0.536,
+   "bg": "#302c21",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Le Vagabond",
+   "a": "Jérôme Bosch",
+   "d": "1500",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2400652.jpg",
+   "th": "oeuvres/wd-Q2400652-t.jpg",
+   "r": 0.986,
+   "bg": "#38342f",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Le Sabbat des sorcières",
+   "a": "Francisco de Goya",
+   "d": "1798",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2736334.jpg",
+   "th": "oeuvres/wd-Q2736334-t.jpg",
+   "r": 0.711,
+   "bg": "#2c2b25",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "L'Entrée du Christ à Bruxelles",
+   "a": "James Ensor",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3203172.jpg",
+   "th": "oeuvres/wd-Q3203172-t.jpg",
+   "r": 1.754,
+   "bg": "#342c25",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "L'Intrigue",
+   "a": "James Ensor",
+   "d": "1880",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21619968.jpg",
+   "th": "oeuvres/wd-Q21619968-t.jpg",
+   "r": 1.673,
+   "bg": "#373531",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "L'Ortolano",
+   "a": "Giuseppe Arcimboldo",
+   "d": "1587",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18578019.jpg",
+   "th": "oeuvres/wd-Q18578019-t.jpg",
+   "r": 0.763,
+   "bg": "#221e13",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "La Peste",
+   "a": "Arnold Böcklin",
+   "d": "1898",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7200559.jpg",
+   "th": "oeuvres/wd-Q7200559-t.jpg",
+   "r": 0.697,
+   "bg": "#3a372e",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "La Guerre",
+   "a": "Arnold Böcklin",
+   "d": "1896",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1194961.jpg",
+   "th": "oeuvres/wd-Q1194961-t.jpg",
+   "r": 0.692,
+   "bg": "#282214",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Diane et ses nymphes s'apprêtant à partir pour la chasse",
+   "a": "Pierre Paul Rubens",
+   "d": "1623",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q13572334.jpg",
+   "th": "oeuvres/wd-Q13572334-t.jpg",
+   "r": 1.705,
+   "bg": "#322117",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Tête réversible avec panier de fruits",
+   "a": "Giuseppe Arcimboldo",
+   "d": "1550",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19947609.jpg",
+   "th": "oeuvres/wd-Q19947609-t.jpg",
+   "r": 0.714,
+   "bg": "#241d14",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Marché et laveries en Flandres",
+   "a": "Jan Brueghel l'Ancien",
+   "d": "1620",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q27699461.jpg",
+   "th": "oeuvres/wd-Q27699461-t.jpg",
+   "r": 1.169,
+   "bg": "#323029",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Le moisson",
+   "a": "Jan Brueghel l'Ancien",
+   "d": "1620",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q27699897.jpg",
+   "th": "oeuvres/wd-Q27699897-t.jpg",
+   "r": 1.0,
+   "bg": "#2f2a20",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "La mangeuse d'huîtres",
+   "a": "James Ensor",
+   "d": "1882",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21620097.jpg",
+   "th": "oeuvres/wd-Q21620097-t.jpg",
+   "r": 0.722,
+   "bg": "#2e281f",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Excursion à la campagne de l'infante Isabelle-Claire-Eugénie",
+   "a": "Jan Brueghel l'Ancien",
+   "d": "1601",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q60022105.jpg",
+   "th": "oeuvres/wd-Q60022105-t.jpg",
+   "r": 1.374,
+   "bg": "#36392f",
+   "cats": [
+    "excentrique",
+    "jardins"
+   ]
+  },
+  {
+   "t": "L'Infante Isabelle-Claire-Eugénie au parc de Mariement",
+   "a": "Jan Brueghel l'Ancien",
+   "d": "1601",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q60022107.jpg",
+   "th": "oeuvres/wd-Q60022107-t.jpg",
+   "r": 1.345,
+   "bg": "#3a3a34",
+   "cats": [
+    "excentrique",
+    "jardins"
+   ]
+  },
+  {
+   "t": "La Vue",
+   "a": "Pierre Paul Rubens",
+   "d": "",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18642429.jpg",
+   "th": "oeuvres/wd-Q18642429-t.jpg",
+   "r": 1.748,
+   "bg": "#28241c",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "L'Hiver",
+   "a": "Giuseppe Arcimboldo",
+   "d": "1573",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18572291.jpg",
+   "th": "oeuvres/wd-Q18572291-t.jpg",
+   "r": 0.817,
+   "bg": "#212222",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "The Sanctuary of Hercules",
+   "a": "Arnold Böcklin",
+   "d": "1884",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20189707.jpg",
+   "th": "oeuvres/wd-Q20189707-t.jpg",
+   "r": 1.596,
+   "bg": "#352f21",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Squelettes se disputant un pendu",
+   "a": "James Ensor",
+   "d": "1891",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21619970.jpg",
+   "th": "oeuvres/wd-Q21619970-t.jpg",
+   "r": 1.257,
+   "bg": "#3b3633",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Une ferme",
+   "a": "Joos de Momper",
+   "d": "1620",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q60022103.jpg",
+   "th": "oeuvres/wd-Q60022103-t.jpg",
+   "r": 1.468,
+   "bg": "#2b271c",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Paisaje con patinadores",
+   "a": "Joos de Momper",
+   "d": "1615",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q60023115.jpg",
+   "th": "oeuvres/wd-Q60023115-t.jpg",
+   "r": 1.451,
+   "bg": "#312f28",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Roger freeing Angelica",
+   "a": "Arnold Böcklin",
+   "d": "1873",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q22330066.jpg",
+   "th": "oeuvres/wd-Q22330066-t.jpg",
+   "r": 0.714,
+   "bg": "#3b3835",
+   "cats": [
+    "excentrique"
+   ]
+  },
+  {
+   "t": "Terrasse du café le soir",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1025704.jpg",
+   "th": "oeuvres/wd-Q1025704-t.jpg",
+   "r": 0.802,
+   "bg": "#242620",
+   "cats": [
+    "villes",
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Maison jaune",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2200610.jpg",
+   "th": "oeuvres/wd-Q2200610-t.jpg",
+   "r": 1.289,
+   "bg": "#36382f",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "La Ruelle",
+   "a": "Johannes Vermeer",
+   "d": "1658",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q586035.jpg",
+   "th": "oeuvres/wd-Q586035-t.jpg",
+   "r": 0.807,
+   "bg": "#3e342c",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Le Rêve de l'architecte",
+   "a": "Thomas Cole",
+   "d": "1840",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17512050.jpg",
+   "th": "oeuvres/wd-Q17512050-t.jpg",
+   "r": 1.628,
+   "bg": "#413b30",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Les Mendiants",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1568",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3772184.jpg",
+   "th": "oeuvres/wd-Q3772184-t.jpg",
+   "r": 1.179,
+   "bg": "#2f2b1d",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Vue des toits de Paris",
+   "a": "Vincent van Gogh",
+   "d": "1887",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4110565.jpg",
+   "th": "oeuvres/wd-Q4110565-t.jpg",
+   "r": 0.824,
+   "bg": "#3a3b35",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "San Giorgio Maggiore au crépuscule",
+   "a": "Claude Monet",
+   "d": "1908",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3947218.jpg",
+   "th": "oeuvres/wd-Q3947218-t.jpg",
+   "r": 1.411,
+   "bg": "#473b2b",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Le Pont de l'Europe",
+   "a": "Gustave Caillebotte",
+   "d": "1876",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2335560.jpg",
+   "th": "oeuvres/wd-Q2335560-t.jpg",
+   "r": 1.499,
+   "bg": "#39332a",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Boulevard des Capucines",
+   "a": "Claude Monet",
+   "d": "1873",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4949676.jpg",
+   "th": "oeuvres/wd-Q4949676-t.jpg",
+   "r": 0.741,
+   "bg": "#464d4e",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Vue et plan de Tolède",
+   "a": "Le Greco",
+   "d": "1610",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6163991.jpg",
+   "th": "oeuvres/wd-Q6163991-t.jpg",
+   "r": 1.731,
+   "bg": "#3b352c",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "La Tour Eiffel",
+   "a": "Georges Seurat",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3821251.jpg",
+   "th": "oeuvres/wd-Q3821251-t.jpg",
+   "r": 0.632,
+   "bg": "#474542",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "La rue entre dans la maison",
+   "a": "Umberto Boccioni",
+   "d": "1911",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q934482.jpg",
+   "th": "oeuvres/wd-Q934482-t.jpg",
+   "r": 1.008,
+   "bg": "#342e30",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Regulus",
+   "a": "William Turner",
+   "d": "1828",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q28538656.jpg",
+   "th": "oeuvres/wd-Q28538656-t.jpg",
+   "r": 1.369,
+   "bg": "#453e32",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Une vue de Delft",
+   "a": "Carel Fabritius",
+   "d": "1652",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18162507.jpg",
+   "th": "oeuvres/wd-Q18162507-t.jpg",
+   "r": 1.989,
+   "bg": "#27221a",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Restaurant de la Sirène à Asnières",
+   "a": "Vincent van Gogh",
+   "d": "1887",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3933507.jpg",
+   "th": "oeuvres/wd-Q3933507-t.jpg",
+   "r": 1.202,
+   "bg": "#474435",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Rue à Venise",
+   "a": "Q155626",
+   "d": "1882",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7623018.jpg",
+   "th": "oeuvres/wd-Q7623018-t.jpg",
+   "r": 1.194,
+   "bg": "#332e26",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Visitation de Carmignano",
+   "a": "Pontormo",
+   "d": "1528",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1109475.jpg",
+   "th": "oeuvres/wd-Q1109475-t.jpg",
+   "r": 0.754,
+   "bg": "#272320",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "La Rue Montorgueil",
+   "a": "Claude Monet",
+   "d": "1878",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3212522.jpg",
+   "th": "oeuvres/wd-Q3212522-t.jpg",
+   "r": 0.601,
+   "bg": "#34322b",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Rome vue du Vatican",
+   "a": "William Turner",
+   "d": "1820",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q28538485.jpg",
+   "th": "oeuvres/wd-Q28538485-t.jpg",
+   "r": 1.928,
+   "bg": "#483a32",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Boulevard Montmartre, Mardi Gras",
+   "a": "Camille Pissarro",
+   "d": "1897",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4949655.jpg",
+   "th": "oeuvres/wd-Q4949655-t.jpg",
+   "r": 1.266,
+   "bg": "#372e27",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Le Pont de l'Europe, gare Saint-Lazare",
+   "a": "Claude Monet",
+   "d": "1877",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6082483.jpg",
+   "th": "oeuvres/wd-Q6082483-t.jpg",
+   "r": 1.313,
+   "bg": "#3a3937",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "Vue du canal Saint-Martin",
+   "a": "Alfred Sisley",
+   "d": "1870",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3563746.jpg",
+   "th": "oeuvres/wd-Q3563746-t.jpg",
+   "r": 1.318,
+   "bg": "#373b37",
+   "cats": [
+    "villes"
+   ]
+  },
+  {
+   "t": "L'Église d'Auvers-sur-Oise",
+   "a": "Vincent van Gogh",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1213917.jpg",
+   "th": "oeuvres/wd-Q1213917-t.jpg",
+   "r": 0.774,
+   "bg": "#282932",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Le Balcon",
+   "a": "Édouard Manet",
+   "d": "1868",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q775407.jpg",
+   "th": "oeuvres/wd-Q775407-t.jpg",
+   "r": 0.719,
+   "bg": "#232624",
+   "cats": [
+    "fleurs",
+    "animaux"
+   ]
+  },
+  {
+   "t": "Œillet, Lys, Lys, Rose",
+   "a": "Q155626",
+   "d": "1885",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1560719.jpg",
+   "th": "oeuvres/wd-Q1560719-t.jpg",
+   "r": 0.885,
+   "bg": "#24272a",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Amandier en fleurs",
+   "a": "Vincent van Gogh",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1432536.jpg",
+   "th": "oeuvres/wd-Q1432536-t.jpg",
+   "r": 1.266,
+   "bg": "#384846",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Fleurs de pavot",
+   "a": "Vincent van Gogh",
+   "d": "1887",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4118041.jpg",
+   "th": "oeuvres/wd-Q4118041-t.jpg",
+   "r": 0.841,
+   "bg": "#2d2310",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Lithotomie",
+   "a": "Jérôme Bosch",
+   "d": "1503",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2270768.jpg",
+   "th": "oeuvres/wd-Q2270768-t.jpg",
+   "r": 0.699,
+   "bg": "#1f1e19",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Souvenir du jardin à Etten",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4126322.jpg",
+   "th": "oeuvres/wd-Q4126322-t.jpg",
+   "r": 1.274,
+   "bg": "#2d2b25",
+   "cats": [
+    "fleurs",
+    "jardins"
+   ]
+  },
+  {
+   "t": "L'Annonciation",
+   "a": "Hans Memling",
+   "d": "1480",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q9392232.jpg",
+   "th": "oeuvres/wd-Q9392232-t.jpg",
+   "r": 0.721,
+   "bg": "#38251c",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Le Jardin de l'artiste à Giverny",
+   "a": "Claude Monet",
+   "d": "1900",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3794124.jpg",
+   "th": "oeuvres/wd-Q3794124-t.jpg",
+   "r": 1.122,
+   "bg": "#342f28",
+   "cats": [
+    "fleurs",
+    "jardins"
+   ]
+  },
+  {
+   "t": "Cléopâtre essayant des poisons sur des condamnés à mort",
+   "a": "Alexandre Cabanel",
+   "d": "1887",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2980775.jpg",
+   "th": "oeuvres/wd-Q2980775-t.jpg",
+   "r": 1.754,
+   "bg": "#2a241d",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Isabelle et le pot de basilic",
+   "a": "William Holman Hunt",
+   "d": "1867",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4198276.jpg",
+   "th": "oeuvres/wd-Q4198276-t.jpg",
+   "r": 0.614,
+   "bg": "#2d211a",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Psyché et l'Amour",
+   "a": "François Gérard",
+   "d": "1795",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q8777422.jpg",
+   "th": "oeuvres/wd-Q8777422-t.jpg",
+   "r": 0.71,
+   "bg": "#34302c",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Les Sœurs Wyndham",
+   "a": "Q155626",
+   "d": "1899",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20170430.jpg",
+   "th": "oeuvres/wd-Q20170430-t.jpg",
+   "r": 0.728,
+   "bg": "#25221b",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Vierge au buisson de roses",
+   "a": "Stefan Lochner",
+   "d": "1440",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q320328.jpg",
+   "th": "oeuvres/wd-Q320328-t.jpg",
+   "r": 0.809,
+   "bg": "#2e2d1f",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Cruche cassée",
+   "a": "Jean-Baptiste Greuze",
+   "d": "1771",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4388208.jpg",
+   "th": "oeuvres/wd-Q4388208-t.jpg",
+   "r": 0.799,
+   "bg": "#393631",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Nature morte avec citrons, oranges et rose",
+   "a": "Francisco de Zurbarán",
+   "d": "1633",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7617092.jpg",
+   "th": "oeuvres/wd-Q7617092-t.jpg",
+   "r": 1.804,
+   "bg": "#130f0d",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "The Fairy Feller's Master-Stroke",
+   "a": "Richard Dadd",
+   "d": "1855",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q931407.jpg",
+   "th": "oeuvres/wd-Q931407-t.jpg",
+   "r": 0.72,
+   "bg": "#362c26",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "Le Déjeuner",
+   "a": "Claude Monet",
+   "d": "1873",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18922918.jpg",
+   "th": "oeuvres/wd-Q18922918-t.jpg",
+   "r": 1.266,
+   "bg": "#2f2e25",
+   "cats": [
+    "fleurs",
+    "jardins"
+   ]
+  },
+  {
+   "t": "Camille sur son lit de mort",
+   "a": "Claude Monet",
+   "d": "1879",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2381272.jpg",
+   "th": "oeuvres/wd-Q2381272-t.jpg",
+   "r": 0.73,
+   "bg": "#40353d",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Sieste",
+   "a": "Paul Gauguin",
+   "d": "1893",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3212828.jpg",
+   "th": "oeuvres/wd-Q3212828-t.jpg",
+   "r": 1.316,
+   "bg": "#403626",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Vierge enfant en extase",
+   "a": "Francisco de Zurbarán",
+   "d": "1633",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6163639.jpg",
+   "th": "oeuvres/wd-Q6163639-t.jpg",
+   "r": 0.802,
+   "bg": "#211813",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "A Sea-Spell",
+   "a": "Dante Gabriel Rossetti",
+   "d": "1877",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q24204140.jpg",
+   "th": "oeuvres/wd-Q24204140-t.jpg",
+   "r": 0.798,
+   "bg": "#3e2c12",
+   "cats": [
+    "fleurs"
+   ]
+  },
+  {
+   "t": "La Neuvième Vague",
+   "a": "Ivan Aïvazovski",
+   "d": "1850",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1070896.jpg",
+   "th": "oeuvres/wd-Q1070896-t.jpg",
+   "r": 1.488,
+   "bg": "#3e3126",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Nuit en noir et or, la fusée qui retombe",
+   "a": "James Abbott McNeill Whistler",
+   "d": "1875",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q646337.jpg",
+   "th": "oeuvres/wd-Q646337-t.jpg",
+   "r": 0.753,
+   "bg": "#151b14",
+   "cats": [
+    "mer",
+    "nuit"
+   ]
+  },
+  {
+   "t": "Vue de la mer de Scheveningen",
+   "a": "Vincent van Gogh",
+   "d": "1882",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4110564.jpg",
+   "th": "oeuvres/wd-Q4110564-t.jpg",
+   "r": 1.439,
+   "bg": "#39362e",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Régates à Argenteuil",
+   "a": "Claude Monet",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3454959.jpg",
+   "th": "oeuvres/wd-Q3454959-t.jpg",
+   "r": 1.552,
+   "bg": "#43433b",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Le Moulin près de Wijk bij Duurstede",
+   "a": "Jacob van Ruisdael",
+   "d": "1670",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2881603.jpg",
+   "th": "oeuvres/wd-Q2881603-t.jpg",
+   "r": 1.212,
+   "bg": "#282824",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Bataille navale dans le golfe de Naples",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1554",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4009224.jpg",
+   "th": "oeuvres/wd-Q4009224-t.jpg",
+   "r": 1.752,
+   "bg": "#333129",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Nuit étoilée",
+   "a": "Edvard Munch",
+   "d": "1893",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18209775.jpg",
+   "th": "oeuvres/wd-Q18209775-t.jpg",
+   "r": 1.031,
+   "bg": "#16212a",
+   "cats": [
+    "mer",
+    "nuit"
+   ]
+  },
+  {
+   "t": "Le Combat du Kearsarge et de l'Alabama",
+   "a": "Édouard Manet",
+   "d": "1865",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q154653.jpg",
+   "th": "oeuvres/wd-Q154653-t.jpg",
+   "r": 0.926,
+   "bg": "#202c31",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "La Défense de Cadix contre les Anglais",
+   "a": "Francisco de Zurbarán",
+   "d": "1634",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5801323.jpg",
+   "th": "oeuvres/wd-Q5801323-t.jpg",
+   "r": 1.083,
+   "bg": "#3b3324",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Pêcheurs en mer",
+   "a": "William Turner",
+   "d": "1796",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3412132.jpg",
+   "th": "oeuvres/wd-Q3412132-t.jpg",
+   "r": 1.345,
+   "bg": "#0d0e0b",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Les Icebergs",
+   "a": "Frederic Edwin Church",
+   "d": "1861",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q575573.jpg",
+   "th": "oeuvres/wd-Q575573-t.jpg",
+   "r": 1.748,
+   "bg": "#39302b",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Persée délivrant Andromède",
+   "a": "Pierre Paul Rubens",
+   "d": "1621",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2529962.jpg",
+   "th": "oeuvres/wd-Q2529962-t.jpg",
+   "r": 1.41,
+   "bg": "#322719",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Persée et Andromède",
+   "a": "Titien",
+   "d": "1554",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q34191856.jpg",
+   "th": "oeuvres/wd-Q34191856-t.jpg",
+   "r": 1.093,
+   "bg": "#1f1d17",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "Port avec l'embarquement de sainte Ursule",
+   "a": "Claude Gellée",
+   "d": "1641",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3909309.jpg",
+   "th": "oeuvres/wd-Q3909309-t.jpg",
+   "r": 1.322,
+   "bg": "#2c2c26",
+   "cats": [
+    "mer"
+   ]
+  },
+  {
+   "t": "La Nuit étoilée",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1464531.jpg",
+   "th": "oeuvres/wd-Q1464531-t.jpg",
+   "r": 1.295,
+   "bg": "#121615",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Danse",
+   "a": "William Bouguereau",
+   "d": "1856",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2568551.jpg",
+   "th": "oeuvres/wd-Q2568551-t.jpg",
+   "r": 0.548,
+   "bg": "#3e4145",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Les Cyprès",
+   "a": "Vincent van Gogh",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q867510.jpg",
+   "th": "oeuvres/wd-Q867510-t.jpg",
+   "r": 0.793,
+   "bg": "#2e3528",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Philosophe à la lumière d'une lampe",
+   "a": "Joseph Wright of Derby",
+   "d": "1769",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2090737.jpg",
+   "th": "oeuvres/wd-Q2090737-t.jpg",
+   "r": 0.799,
+   "bg": "#221912",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Judith et Holopherne",
+   "a": "Francisco de Goya",
+   "d": "1819",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q644887.jpg",
+   "th": "oeuvres/wd-Q644887-t.jpg",
+   "r": 0.554,
+   "bg": "#1e1b14",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Nuit d'été près du fjord Vejle",
+   "a": "Harald Slott-Møller",
+   "d": "1904",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21747106.jpg",
+   "th": "oeuvres/wd-Q21747106-t.jpg",
+   "r": 0.798,
+   "bg": "#1c1817",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Lever de lune sur la mer",
+   "a": "Caspar David Friedrich",
+   "d": "1822",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1423223.jpg",
+   "th": "oeuvres/wd-Q1423223-t.jpg",
+   "r": 1.295,
+   "bg": "#241d17",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Chevauchée nocturne de Paul Revere",
+   "a": "Grant Wood",
+   "d": "1931",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19920734.jpg",
+   "th": "oeuvres/wd-Q19920734-t.jpg",
+   "r": 1.358,
+   "bg": "#252826",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Glorification de la Vierge",
+   "a": "Gérard de Saint-Jean",
+   "d": "1490",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1857813.jpg",
+   "th": "oeuvres/wd-Q1857813-t.jpg",
+   "r": 0.72,
+   "bg": "#2b1a12",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "L'Évasion de Rochefort",
+   "a": "Édouard Manet",
+   "d": "1880",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3205630.jpg",
+   "th": "oeuvres/wd-Q3205630-t.jpg",
+   "r": 0.79,
+   "bg": "#1f2931",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Saint Sébastien soigné par Irène",
+   "a": "Georges de La Tour",
+   "d": "1649",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q14940739.jpg",
+   "th": "oeuvres/wd-Q14940739-t.jpg",
+   "r": 0.784,
+   "bg": "#0f0909",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Jeune Martyre",
+   "a": "Paul Delaroche",
+   "d": "1855",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16915832.jpg",
+   "th": "oeuvres/wd-Q16915832-t.jpg",
+   "r": 0.874,
+   "bg": "#17120f",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Victoire de Josué sur les Amorites",
+   "a": "Nicolas Poussin",
+   "d": "1625",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q56256003.jpg",
+   "th": "oeuvres/wd-Q56256003-t.jpg",
+   "r": 1.371,
+   "bg": "#1f1309",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Croix au coucher du soleil",
+   "a": "Thomas Cole",
+   "d": "1848",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q19900707.jpg",
+   "th": "oeuvres/wd-Q19900707-t.jpg",
+   "r": 1.504,
+   "bg": "#3c2f29",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Le Festin de Balthazar",
+   "a": "John Martin",
+   "d": "1820",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4884677.jpg",
+   "th": "oeuvres/wd-Q4884677-t.jpg",
+   "r": 1.494,
+   "bg": "#2a1d14",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Hélène de Troie",
+   "a": "Evelyn De Morgan",
+   "d": "1898",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5703468.jpg",
+   "th": "oeuvres/wd-Q5703468-t.jpg",
+   "r": 0.488,
+   "bg": "#453223",
+   "cats": [
+    "nuit",
+    "jardins"
+   ]
+  },
+  {
+   "t": "Clair de lune sur le Bosphore",
+   "a": "Ivan Aïvazovski",
+   "d": "1894",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7234368.jpg",
+   "th": "oeuvres/wd-Q7234368-t.jpg",
+   "r": 1.511,
+   "bg": "#1b1917",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Le Cavalier sans tête poursuivant Ichabod Crane",
+   "a": "John Quidor",
+   "d": "1858",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17141380.jpg",
+   "th": "oeuvres/wd-Q17141380-t.jpg",
+   "r": 1.267,
+   "bg": "#1e180c",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Nuit au port",
+   "a": "Caspar David Friedrich",
+   "d": "1818",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18602479.jpg",
+   "th": "oeuvres/wd-Q18602479-t.jpg",
+   "r": 0.69,
+   "bg": "#221811",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Entrée du port de Palerme au clair de lune",
+   "a": "Joseph Vernet",
+   "d": "1769",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q20020043.jpg",
+   "th": "oeuvres/wd-Q20020043-t.jpg",
+   "r": 1.389,
+   "bg": "#1a1714",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Homme et Femme contemplant la Lune",
+   "a": "Caspar David Friedrich",
+   "d": "1824",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3139782.jpg",
+   "th": "oeuvres/wd-Q3139782-t.jpg",
+   "r": 1.28,
+   "bg": "#191611",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Boulevard Montmartre de nuit",
+   "a": "Camille Pissarro",
+   "d": "1897",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3643151.jpg",
+   "th": "oeuvres/wd-Q3643151-t.jpg",
+   "r": 1.216,
+   "bg": "#191a1a",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "La Nuit",
+   "a": "Arkhip Kouïndji",
+   "d": "1908",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4327763.jpg",
+   "th": "oeuvres/wd-Q4327763-t.jpg",
+   "r": 1.598,
+   "bg": "#303230",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Nuit au clair de lune",
+   "a": "Ivan Kramskoï",
+   "d": "1880",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16672456.jpg",
+   "th": "oeuvres/wd-Q16672456-t.jpg",
+   "r": 0.74,
+   "bg": "#131110",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Nuit étoilée",
+   "a": "Jean-François Millet",
+   "d": "1857",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q47430923.jpg",
+   "th": "oeuvres/wd-Q47430923-t.jpg",
+   "r": 1.244,
+   "bg": "#111411",
+   "cats": [
+    "nuit"
+   ]
+  },
+  {
+   "t": "Les Fileuses",
+   "a": "Diego Vélasquez",
+   "d": "1655",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q984058.jpg",
+   "th": "oeuvres/wd-Q984058-t.jpg",
+   "r": 1.451,
+   "bg": "#25211b",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Dos de Mayo",
+   "a": "Francisco de Goya",
+   "d": "1814",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2983399.jpg",
+   "th": "oeuvres/wd-Q2983399-t.jpg",
+   "r": 1.293,
+   "bg": "#2e271e",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Washington Crossing the Delaware",
+   "a": "Emanuel Leutze",
+   "d": "1851",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q509806.jpg",
+   "th": "oeuvres/wd-Q509806-t.jpg",
+   "r": 1.707,
+   "bg": "#322d24",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Le Chien",
+   "a": "Francisco de Goya",
+   "d": "1820",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q500936.jpg",
+   "th": "oeuvres/wd-Q500936-t.jpg",
+   "r": 0.589,
+   "bg": "#3f3624",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Saint Jérôme dans sa cellule",
+   "a": "Q5580",
+   "d": "1514",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1198912.jpg",
+   "th": "oeuvres/wd-Q1198912-t.jpg",
+   "r": 0.77,
+   "bg": "#3a3836",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Diane et ses compagnes",
+   "a": "Johannes Vermeer",
+   "d": "1650",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q32234.jpg",
+   "th": "oeuvres/wd-Q32234-t.jpg",
+   "r": 1.077,
+   "bg": "#231910",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Blanc qui illumine la nuit",
+   "a": "Han Gan",
+   "d": "800",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q28092249.jpg",
+   "th": "oeuvres/wd-Q28092249-t.jpg",
+   "r": 1.991,
+   "bg": "#4d4031",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Dans une osteria romaine",
+   "a": "Carl Heinrich Bloch",
+   "d": "1866",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16965482.jpg",
+   "th": "oeuvres/wd-Q16965482-t.jpg",
+   "r": 1.243,
+   "bg": "#2c2621",
+   "cats": [
+    "animaux"
+   ]
+  },
+  {
+   "t": "Le Voyageur contemplant une mer de nuages",
+   "a": "Caspar David Friedrich",
+   "d": "1817",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q311243.jpg",
+   "th": "oeuvres/wd-Q311243-t.jpg",
+   "r": 0.785,
+   "bg": "#383839",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Saint Sébastien",
+   "a": "Raphaël",
+   "d": "1501",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2343939.jpg",
+   "th": "oeuvres/wd-Q2343939-t.jpg",
+   "r": 0.792,
+   "bg": "#422e26",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Séjour dans les Monts Fuchun",
+   "a": "Huang Gongwang",
+   "d": "1348",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q706846.jpg",
+   "th": "oeuvres/wd-Q706846-t.jpg",
+   "r": 29.167,
+   "bg": "#5d5950",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Œdipe et le Sphinx",
+   "a": "Gustave Moreau",
+   "d": "1864",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q293990.jpg",
+   "th": "oeuvres/wd-Q293990-t.jpg",
+   "r": 0.518,
+   "bg": "#1a1811",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "L'Adoration du Veau d'or",
+   "a": "Nicolas Poussin",
+   "d": "1634",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q377810.jpg",
+   "th": "oeuvres/wd-Q377810-t.jpg",
+   "r": 1.397,
+   "bg": "#26231f",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "La Fuite en Égypte",
+   "a": "Nicolas Poussin",
+   "d": "1658",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q970808.jpg",
+   "th": "oeuvres/wd-Q970808-t.jpg",
+   "r": 1.371,
+   "bg": "#2f2b26",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Paysage champêtre, le matin",
+   "a": "Caspar David Friedrich",
+   "d": "1822",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1198515.jpg",
+   "th": "oeuvres/wd-Q1198515-t.jpg",
+   "r": 1.308,
+   "bg": "#3c3c39",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "La Vierge au parapet",
+   "a": "Titien",
+   "d": "1510",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3842778.jpg",
+   "th": "oeuvres/wd-Q3842778-t.jpg",
+   "r": 1.289,
+   "bg": "#3d3324",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Le Pont de Narni",
+   "a": "Camille Corot",
+   "d": "1826",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q24283.jpg",
+   "th": "oeuvres/wd-Q24283-t.jpg",
+   "r": 1.472,
+   "bg": "#403e3a",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Le Sacrifice d'Isaac",
+   "a": "Le Caravage",
+   "d": "1600",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2284829.jpg",
+   "th": "oeuvres/wd-Q2284829-t.jpg",
+   "r": 1.299,
+   "bg": "#1a120b",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Champs de blé dans un paysage montagneux",
+   "a": "Vincent van Gogh",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4658180.jpg",
+   "th": "oeuvres/wd-Q4658180-t.jpg",
+   "r": 1.275,
+   "bg": "#3b3523",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Le Gobelet de Titan",
+   "a": "Thomas Cole",
+   "d": "1833",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7769468.jpg",
+   "th": "oeuvres/wd-Q7769468-t.jpg",
+   "r": 0.845,
+   "bg": "#3b3934",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "La Conversion de saint Paul",
+   "a": "Parmigianino",
+   "d": "1527",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3689725.jpg",
+   "th": "oeuvres/wd-Q3689725-t.jpg",
+   "r": 0.731,
+   "bg": "#29231b",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "American Progress",
+   "a": "John Gast",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q6782867.jpg",
+   "th": "oeuvres/wd-Q6782867-t.jpg",
+   "r": 1.344,
+   "bg": "#2f2f2c",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Les Bergers d'Arcadie",
+   "a": "Nicolas Poussin",
+   "d": "1638",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1140358.jpg",
+   "th": "oeuvres/wd-Q1140358-t.jpg",
+   "r": 1.436,
+   "bg": "#241f1b",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Westward the Course of Empire Takes Its Way",
+   "a": "Emanuel Leutze",
+   "d": "1862",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q7989813.jpg",
+   "th": "oeuvres/wd-Q7989813-t.jpg",
+   "r": 1.489,
+   "bg": "#35322e",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Old Pine Trees",
+   "a": "Lars Hertervig",
+   "d": "1865",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21204853.jpg",
+   "th": "oeuvres/wd-Q21204853-t.jpg",
+   "r": 1.123,
+   "bg": "#222323",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Crépuscule dans la nature sauvage",
+   "a": "Frederic Edwin Church",
+   "d": "1860",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q56879420.jpg",
+   "th": "oeuvres/wd-Q56879420-t.jpg",
+   "r": 1.606,
+   "bg": "#1e1813",
+   "cats": [
+    "montagne"
+   ]
+  },
+  {
+   "t": "Hip, Hip, Hurrah!",
+   "a": "Peder Severin Krøyer",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3135789.jpg",
+   "th": "oeuvres/wd-Q3135789-t.jpg",
+   "r": 1.227,
+   "bg": "#252422",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Le Jardin de la mort",
+   "a": "Hugo Simberg",
+   "d": "1896",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1659383.jpg",
+   "th": "oeuvres/wd-Q1659383-t.jpg",
+   "r": 1.108,
+   "bg": "#352615",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Un Huguenot",
+   "a": "John Everett Millais",
+   "d": "1852",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q287169.jpg",
+   "th": "oeuvres/wd-Q287169-t.jpg",
+   "r": 0.65,
+   "bg": "#282310",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "L'Annonciation de la chiesa fiorentina di San Barnaba",
+   "a": "Sandro Botticelli",
+   "d": "1487",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1114806.jpg",
+   "th": "oeuvres/wd-Q1114806-t.jpg",
+   "r": 1.216,
+   "bg": "#211f1d",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Femme dans un jardin",
+   "a": "Vincent van Gogh",
+   "d": "1887",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q4660742.jpg",
+   "th": "oeuvres/wd-Q4660742-t.jpg",
+   "r": 1.267,
+   "bg": "#273416",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Les Fêtes vénitiennes",
+   "a": "Antoine Watteau",
+   "d": "1718",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q5861788.jpg",
+   "th": "oeuvres/wd-Q5861788-t.jpg",
+   "r": 0.821,
+   "bg": "#201d15",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Jeanne d'Arc",
+   "a": "Jules Bastien-Lepage",
+   "d": "1879",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q16651190.jpg",
+   "th": "oeuvres/wd-Q16651190-t.jpg",
+   "r": 1.111,
+   "bg": "#25251e",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Les Toits rouges, coin de village, effet d'hiver",
+   "a": "Camille Pissarro",
+   "d": "1877",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2843906.jpg",
+   "th": "oeuvres/wd-Q2843906-t.jpg",
+   "r": 1.204,
+   "bg": "#3d2e1c",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Hôpital Saint-Paul à Saint-Rémy-de-Provence",
+   "a": "Vincent van Gogh",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3703013.jpg",
+   "th": "oeuvres/wd-Q3703013-t.jpg",
+   "r": 0.754,
+   "bg": "#352c22",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Un conte du Décaméron",
+   "a": "John William Waterhouse",
+   "d": "1916",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q12899862.jpg",
+   "th": "oeuvres/wd-Q12899862-t.jpg",
+   "r": 1.578,
+   "bg": "#362b20",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Femme dans un jardin",
+   "a": "Pieter de Hooch",
+   "d": "1651",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1451497.jpg",
+   "th": "oeuvres/wd-Q1451497-t.jpg",
+   "r": 0.82,
+   "bg": "#393325",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Coin de jardin à Montgeron",
+   "a": "Claude Monet",
+   "d": "1877",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3794121.jpg",
+   "th": "oeuvres/wd-Q3794121-t.jpg",
+   "r": 1.121,
+   "bg": "#3a372c",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Conversation dans un parc",
+   "a": "Thomas Gainsborough",
+   "d": "1746",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q18937395.jpg",
+   "th": "oeuvres/wd-Q18937395-t.jpg",
+   "r": 0.872,
+   "bg": "#2f2819",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Noli me tangere",
+   "a": "Andrea del Sarto",
+   "d": "1510",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3877890.jpg",
+   "th": "oeuvres/wd-Q3877890-t.jpg",
+   "r": 0.867,
+   "bg": "#2c2321",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Apparition du Christ à Marie-Madeleine après la Résurrection",
+   "a": "Alexandre Ivanov",
+   "d": "1835",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q11690350.jpg",
+   "th": "oeuvres/wd-Q11690350-t.jpg",
+   "r": 1.328,
+   "bg": "#16150b",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Les Deux Sœurs",
+   "a": "James Tissot",
+   "d": "1863",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q17493677.jpg",
+   "th": "oeuvres/wd-Q17493677-t.jpg",
+   "r": 0.647,
+   "bg": "#2e2925",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "La Reine Marguerite d'Autriche à cheval",
+   "a": "Diego Vélasquez",
+   "d": "1634",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q3212195.jpg",
+   "th": "oeuvres/wd-Q3212195-t.jpg",
+   "r": 0.697,
+   "bg": "#1b1a17",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "Jardin à Kissingen.",
+   "a": "Adolph von Menzel",
+   "d": "1885",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q25388435.jpg",
+   "th": "oeuvres/wd-Q25388435-t.jpg",
+   "r": 0.662,
+   "bg": "#323129",
+   "cats": [
+    "jardins"
+   ]
+  },
+  {
+   "t": "La Noce",
+   "a": "Henri Rousseau",
+   "d": "1905",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q21849357.jpg",
+   "th": "oeuvres/wd-Q21849357-t.jpg",
+   "r": 0.698,
+   "bg": "#2d302b",
+   "cats": [
+    "jardins"
    ]
   }
  ]
