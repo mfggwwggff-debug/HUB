@@ -48,16 +48,17 @@ CATS = [
     ("montagne", "Montagne", "ambiance", [(G, ["mountain", "Alps", "mountain landscape", "mountain range"])]),
     ("jardins", "Jardins", "ambiance", [(G, ["garden", "park", "water garden", "orchard"])]),
 ]
-# pas de portraits ni de nus (demande du 8 déc.)
+# pas de portraits ni de nus (demande du 8 déc.) : portrait, autoportrait, nu, nudité
+SANS_Q = ["Q134307", "Q192110", "Q40446", "Q10791"]
 SANS = ["portrait", "self-portrait", "group portrait", "half-length portrait", "bust portrait", "full-length portrait", "portrait painting", "nude", "female nude", "male nude", "nudity", "nude art", "Venus", "bathing"]
 TITRES_EXCLUS = re.compile(r"portrait|autoportrait|\bnue?s?\b|vénus|venus|baigneu|olympia|maja|odalisque|toilette|\bbain|léda|leda|danaé|danae|suzanne|bethsabée|madame|mademoiselle|monsieur|\bdame\b|jeune fille|jeune femme|jeune homme|femme (au|à|a|en)\b|homme (au|à|a)\b|\bmme\b|\bm\. ", re.I)
 
 
-def get(url, binary=False, tries=3):
+def get(url, binary=False, tries=2):
     err = None
     for k in range(tries):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
+            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=70).read()
             return r if binary else json.loads(r)
         except Exception as ex:
             err = ex
@@ -66,13 +67,13 @@ def get(url, binary=False, tries=3):
 
 
 def sparql(where, limit):
-    sans = ", ".join(f'"{x}"@en' for x in SANS)
+    sans = " ".join("wd:" + q for q in SANS_Q)
     q = f"""SELECT ?item ?itemLabel ?creator ?creatorLabel ?image (YEAR(?date) AS ?y) ?links WHERE {{
   {where}
   ?item wdt:P31 ?ty. ?ty rdfs:label ?tyl. FILTER(?tyl IN ("painting"@en, "print"@en, "woodblock print"@en, "ukiyo-e print"@en, "nishiki-e"@en))
   ?item wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?links.
   ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1956)
-  FILTER NOT EXISTS {{ ?item wdt:P136|wdt:P180 ?ex. ?ex rdfs:label ?exl. FILTER(?exl IN ({sans})) }}
+  FILTER NOT EXISTS {{ VALUES ?ex {{ {sans} }} ?item wdt:P136|wdt:P180 ?ex. }}
   OPTIONAL {{ ?item wdt:P571 ?date }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
 }} ORDER BY DESC(?links) LIMIT {limit}"""
@@ -101,7 +102,10 @@ except Exception:
     pass
 
 items, done = {}, 0
+T0 = time.time()
 for key, name, kind, where in CATS:
+    if time.time() - T0 > 40 * 60:
+        print("temps dépassé, on s'arrête à", key); break
     try:
         if where is None:
             rows = sparql("FILTER(?links > 35)", 200)
