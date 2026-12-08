@@ -90,6 +90,24 @@ html[data-theme=studio] .h1{font-weight:500}
 .scenes>*:nth-child(n+6),.tiles>*:nth-child(n+6),.grid3>*:nth-child(n+6),.grid2>*:nth-child(n+6){animation-delay:.2s}
 .press{transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .25s,background .25s;cursor:pointer;will-change:transform}
 .press.down{transform:scale(.955);transition-duration:.12s}
+/* transitions entre écrans (View Transitions, iPadOS 18) */
+::view-transition-old(root){animation:vt-out .22s ease both}
+::view-transition-new(root){animation:vt-in .34s cubic-bezier(.2,.9,.25,1) both}
+@keyframes vt-out{to{opacity:0}}
+@keyframes vt-in{from{opacity:0}}
+#rail{view-transition-name:rail}
+::view-transition-group(rail){animation:none}
+::view-transition-old(rail){display:none}::view-transition-new(rail){animation:none}
+::view-transition-group(morph){animation-duration:.52s;animation-timing-function:cubic-bezier(.3,1.12,.4,1)}
+::view-transition-group(morph){border-radius:var(--rad);overflow:clip}
+::view-transition-image-pair(morph){overflow:clip;border-radius:var(--rad)}
+::view-transition-old(morph),::view-transition-new(morph){height:auto;width:auto;object-fit:none;object-position:0 0;inset:0 auto auto 0}
+::view-transition-old(morph){animation:vt-out .25s ease both}
+::view-transition-new(morph){animation:vt-in .4s ease both}
+html.vt .view.on>*,html.vt .view.on .scenes>*,html.vt .view.on .tiles>*{animation:none}
+.mo .seg>.segpill{transition:opacity .2s}
+.mo .rail .glide{transition:opacity .2s,height .3s}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
 .roll{display:inline-block;animation:roll .55s cubic-bezier(.2,.9,.25,1.2)}
 #veille,#nuit,#off,#modal{animation:fadein .6s ease both}
 #modal .box{animation:popin .45s cubic-bezier(.2,.9,.25,1.2) both}
@@ -425,6 +443,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 <video id="cam" playsinline muted style="display:none"></video>
 <canvas id="cv" width="48" height="36" style="display:none"></canvas>
 
+<script src="assets/motion.js"></script>
 <script>
 {
 "use strict";
@@ -435,7 +454,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V1.2 · 8 déc. 2026";
+const VERSION = "V1.3 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -506,6 +525,17 @@ async function setBgPhoto(f) {
 }
 const setLogo = (img) => { img.src = document.documentElement.dataset.mode === "dark" || document.documentElement.dataset.theme === "studio" && document.documentElement.dataset.mode === "dark" ? "assets/grm-sombre.svg" : "assets/grm-clair.svg"; };
 
+/* ================= animations : Motion (ressorts) ================= */
+const MO = window.Motion && !matchMedia("(prefers-reduced-motion: reduce)").matches ? window.Motion : null;
+if (MO) document.documentElement.classList.add("mo");
+const SPRING = { type: "spring", stiffness: 420, damping: 34, mass: 1 };
+const SOFT = { type: "spring", stiffness: 200, damping: 23, mass: 1 };
+function moTo(el, kf, opt = SPRING) {
+  if (el._mo) { try { el._mo.stop(); } catch (e) {} el._mo = null; }
+  if (!MO) { Object.assign(el.style, Object.fromEntries(Object.entries(kf).map(([k, v]) => [k, Array.isArray(v) ? v[v.length - 1] : v]))); return null; }
+  return (el._mo = MO.animate(el, kf, opt));
+}
+
 /* ================= modules et navigation ================= */
 const MODS = {
   accueil: { n: "Accueil", i: "home", d: "Heure, bus, météo, scènes" },
@@ -538,15 +568,23 @@ function placeGlide(target) {
   if (!on || !on.offsetHeight) { g.style.opacity = on ? g.style.opacity : 0; return; }
   const vert = getComputedStyle(rail).flexDirection === "column";
   g.style.opacity = 1;
-  if (vert) { g.style.left = "6px"; g.style.right = "6px"; g.style.width = ""; g.style.height = on.offsetHeight + "px"; g.style.transform = `translateY(${on.offsetTop}px)`; }
-  else { g.style.left = "0"; g.style.right = "auto"; g.style.width = on.offsetWidth + "px"; g.style.height = on.offsetHeight + "px"; g.style.top = on.offsetTop + "px"; g.style.transform = `translateX(${on.offsetLeft}px)`; }
+  const tr = vert ? `translateY(${on.offsetTop}px)` : `translateX(${on.offsetLeft}px)`;
+  if (vert) { g.style.left = "6px"; g.style.right = "6px"; g.style.width = ""; g.style.top = "0"; } else { g.style.left = "0"; g.style.right = "auto"; g.style.width = on.offsetWidth + "px"; g.style.top = on.offsetTop + "px"; }
+  g.style.height = on.offsetHeight + "px";
+  if (MO && g.style.transition !== "none" && g.style.transform) moTo(g, { transform: tr }, SPRING); else { if (g._mo) g._mo.stop(); g.style.transform = tr; }
 }
 function go(v, from) {
   if (!MODS[v]) v = "accueil";
-  if (EDIT) endEdit();
-  VIEW = v;
-  document.querySelectorAll(".view").forEach((s) => s.classList.toggle("on", s.dataset.v === v));
-  renderRail(); ROLL = {}; render(v);
+  const swap = () => { if (EDIT) endEdit(); VIEW = v; document.querySelectorAll(".view").forEach((s) => s.classList.toggle("on", s.dataset.v === v)); renderRail(); ROLL = {}; render(v); };
+  if (!document.startViewTransition || !MO || v === VIEW || !$("#start").hidden) { swap(); return; }
+  const MORPH = { transports: "#tr-hero", meteo: "#mt-now", actu: "#ac-top", trafic: "#tf-mine", art: "#art-style" };
+  const dst = from ? document.querySelector(MORPH[v] || `#v-${v} .card`) : null;
+  if (from && dst) from.style.viewTransitionName = "morph";
+  document.documentElement.classList.toggle("vt", !!(from && dst));
+  let t;
+  try { t = document.startViewTransition(() => { if (from) from.style.viewTransitionName = ""; swap(); if (dst) dst.style.viewTransitionName = "morph"; }); }
+  catch (e) { if (from) from.style.viewTransitionName = ""; swap(); return; }
+  t.finished.finally(() => { if (dst) dst.style.viewTransitionName = ""; document.documentElement.classList.remove("vt"); });
 }
 // barre : glisser le doigt d'un écran à l'autre, comme la barre d'onglets d'iOS
 { const rail = $("#rail"); let drag = null;
@@ -555,7 +593,7 @@ function go(v, from) {
   rail.addEventListener("pointermove", (e) => {
     if (!drag) return; if (Math.abs(e.clientY - drag.y0) + Math.abs(e.clientX - drag.x0) > 6) drag.moved = true;
     if (!drag.moved) return; rail.classList.add("drag");
-    const g = rail.querySelector(".glide"), vert = getComputedStyle(rail).flexDirection === "column", r = rail.getBoundingClientRect();
+    const g = rail.querySelector(".glide"); if (g._mo) { g._mo.stop(); g._mo = null; } const _v = 0, vert = getComputedStyle(rail).flexDirection === "column", r = rail.getBoundingClientRect();
     if (vert) g.style.transform = `translateY(${Math.max(0, Math.min(r.height - g.offsetHeight, e.clientY - r.top - g.offsetHeight / 2))}px) scale(1.06)`;
     else g.style.transform = `translateX(${Math.max(0, Math.min(r.width - g.offsetWidth, e.clientX - r.left - g.offsetWidth / 2))}px) scale(1.06)`;
     const b = itemAt(e.clientX, e.clientY); if (b && b !== drag.b) { drag.b.classList.remove("hov"); drag.b = b; b.classList.add("hov"); }
@@ -573,7 +611,7 @@ function chime(kind = "info") {
 let tT = 0;
 function toast(msg, icon = "bell") { const t = $("#toast"); t.innerHTML = ic(icon) + `<span>${esc(msg)}</span>`; t.classList.add("on"); clearTimeout(tT); tT = setTimeout(() => t.classList.remove("on"), 5500); }
 let modalT = 0;
-function modal(html, ms = 60000) { $("#modal-box").innerHTML = html; $("#modal").hidden = false; clearTimeout(modalT); if (ms) modalT = setTimeout(closeModal, ms); }
+function modal(html, ms = 60000) { $("#modal-box").innerHTML = html; const was = $("#modal").hidden; $("#modal").hidden = false; if (MO && was) { $("#modal-box").style.animation = "none"; moTo($("#modal-box"), { opacity: [0, 1], transform: ["translateY(28px) scale(.92)", "translateY(0px) scale(1)"] }, { type: "spring", stiffness: 380, damping: 26 }); } clearTimeout(modalT); if (ms) modalT = setTimeout(closeModal, ms); }
 function closeModal() { $("#modal").hidden = true; clearTimeout(modalT); }
 $("#modal").addEventListener("click", (e) => { if (e.target.id === "modal" || e.target.closest("[data-close]")) closeModal(); });
 function alertBig(title, sub, icon = "bell", buttons = "") {
@@ -725,15 +763,16 @@ function flip(mutate) {
     const b = before.get(el.dataset.fk); if (!b) return; const a = el.getBoundingClientRect(); if (!a.width) return;
     const dx = b.left - a.left, dy = b.top - a.top, sx = b.width / a.width, sy = b.height / a.height;
     if (Math.abs(dx) + Math.abs(dy) < 1 && Math.abs(sx - 1) < .01 && Math.abs(sy - 1) < .01) return;
-    el.classList.add("flipping"); el.style.transition = "none"; el.style.transformOrigin = "0 0"; el.style.transform = `translate(${dx}px,${dy}px) scale(${sx},${sy})`;
-    el.offsetWidth; el.style.transition = "transform .6s cubic-bezier(.3,1.25,.45,1)"; el.style.transform = "";
-    clearTimeout(el._ft); el._ft = setTimeout(() => { el.classList.remove("flipping"); el.style.transition = ""; el.style.transformOrigin = ""; }, 650);
+    el.classList.add("flipping"); el.style.transformOrigin = "0 0";
+    const from = `translate(${dx}px,${dy}px) scale(${sx},${sy})`, done = () => { el.classList.remove("flipping"); el.style.transformOrigin = ""; el.style.transform = ""; };
+    if (MO) { const a = moTo(el, { transform: [from, "translate(0px,0px) scale(1,1)"] }, SOFT); a.then(done, done); }
+    else { el.style.transition = "none"; el.style.transform = from; el.offsetWidth; el.style.transition = "transform .6s cubic-bezier(.3,1.25,.45,1)"; el.style.transform = ""; clearTimeout(el._ft); el._ft = setTimeout(() => { el.style.transition = ""; done(); }, 650); }
   });
 }
 document.addEventListener("click", (e) => {
   if (EDIT || Date.now() - LP.at < 700) return;
   const g = e.target.closest("[data-go-v]"); if (g) { e.stopPropagation(); go(g.dataset.goV); return; }
-  const o = e.target.closest("[data-open]"); if (o && !e.target.closest("button")) go(o.dataset.open);
+  const o = e.target.closest("[data-open]"); if (o && !e.target.closest("button")) go(o.dataset.open, o);
 });
 // curseurs et boutons d'option : la pastille glisse au lieu de se téléporter
 const SEGPOS = {}, ONST = {};
@@ -747,7 +786,9 @@ function animSegs() {
     if (!on) { if (p) p.style.opacity = 0; return; }
     const pos = { x: on.offsetLeft, w: on.offsetWidth };
     if (!p) { p = document.createElement("i"); p.className = "segpill"; sg.prepend(p); sg.classList.add("pilled"); const pr = SEGPOS[k] || pos; p.style.transition = "none"; p.style.transform = `translateX(${pr.x}px)`; p.style.width = pr.w + "px"; p.offsetWidth; p.style.transition = ""; }
-    p.style.opacity = 1; if (p.style.transform !== `translateX(${pos.x}px)`) p.style.transform = `translateX(${pos.x}px)`; if (p.style.width !== pos.w + "px") p.style.width = pos.w + "px"; SEGPOS[k] = pos;
+    p.style.opacity = 1;
+    if (p._x !== pos.x || p._w !== pos.w) { p._x = pos.x; p._w = pos.w; moTo(p, { transform: `translateX(${pos.x}px)`, width: pos.w + "px" }, SPRING); }
+    SEGPOS[k] = pos;
   });
 }
 function animStates() {
