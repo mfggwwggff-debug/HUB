@@ -77,7 +77,7 @@
    "k": "noel",
    "n": "Noël",
    "type": "ambiance",
-   "nb": 30
+   "nb": 29
   },
   {
    "k": "cocooning",
@@ -4365,19 +4365,6 @@
    "th": "oeuvres/wd-Q6461660-t.jpg",
    "r": 1.0,
    "bg": "#312a28",
-   "cats": [
-    "noel"
-   ]
-  },
-  {
-   "t": "Noël au bordel",
-   "a": "Edvard Munch",
-   "d": "1904",
-   "src": "Wikimedia Commons",
-   "img": "oeuvres/wd-Q16826765.jpg",
-   "th": "oeuvres/wd-Q16826765-t.jpg",
-   "r": 1.455,
-   "bg": "#413129",
    "cats": [
     "noel"
    ]

@@ -51,7 +51,7 @@ CATS = [
 # pas de portraits ni de nus (demande du 8 déc.) : portrait, autoportrait, nu, nudité
 SANS_Q = ["Q134307", "Q192110", "Q40446", "Q10791"]
 SANS = ["portrait", "self-portrait", "group portrait", "half-length portrait", "bust portrait", "full-length portrait", "portrait painting", "nude", "female nude", "male nude", "nudity", "nude art", "Venus", "bathing"]
-TITRES_EXCLUS = re.compile(r"portrait|autoportrait|\bnue?s?\b|vénus|venus|baigneu|olympia|maja|odalisque|toilette|\bbain|léda|leda|danaé|danae|suzanne|bethsabée|madame|mademoiselle|monsieur|\bdame\b|jeune fille|jeune femme|jeune homme|femme (au|à|a|en)\b|homme (au|à|a)\b|\bmme\b|\bm\. ", re.I)
+TITRES_EXCLUS = re.compile(r"portrait|autoportrait|\bnue?s?\b|vénus|venus|baigneu|olympia|maja|odalisque|toilette|\bbain|léda|leda|danaé|danae|suzanne|bethsabée|madame|mademoiselle|monsieur|\bdame\b|jeune fille|jeune femme|jeune homme|femme (au|à|a|en)\b|homme (au|à|a)\b|bordel|\bmme\b|\bm\. ", re.I)
 
 
 def get(url, binary=False, tries=2):
