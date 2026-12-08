@@ -12,6 +12,8 @@ OUT = "oeuvres"
 MAX = int(os.environ.get("OEUVRES_MAX", "60"))
 UA = {"User-Agent": "HubMaison/1.0 (https://github.com/mfggwwggff-debug/HUB; hub mural perso) python-urllib", "Accept": "*/*"}
 os.makedirs(OUT, exist_ok=True)
+# œuvres écartées pour un écran familial (nudité explicite, violence)
+EXCLURE = {'Q334138', 'Q1150997'}
 
 
 def get(url, binary=False, tries=3):
@@ -58,7 +60,7 @@ try:
         if len(items) >= MAX:
             break
         qid = b["item"]["value"].rsplit("/", 1)[-1]
-        if qid in seen:
+        if qid in seen or qid in EXCLURE:
             continue
         seen.add(qid)
         key = f"wd-{qid}"
