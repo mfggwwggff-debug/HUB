@@ -758,7 +758,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.7 · 8 déc. 2026";
+const VERSION = "V2.7.1 · 8 déc. 2026";
 const NOTES = ["Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
@@ -2318,6 +2318,7 @@ applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
 { const was = store.get("ver", ""); if (was && was !== VERSION) setTimeout(() => modal(`<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:10px 6px"><div style="width:72px;height:72px;border-radius:24px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:38px">${ic("check")}</div><div class="h1" style="font-size:30px">Mise à jour ${esc(VERSION.split(" · ")[0])} effectuée</div>${NOTES.length ? `<ul style="text-align:left;margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:16px">${NOTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<button class="btn pri" data-close style="margin-top:6px">Super</button></div>`, 12000), 1500); store.set("ver", VERSION); }
 loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000);
+if (!store.get("introExpress", false)) { store.set("introExpress", true); C.introV = 3; C.intro = true; save(); }
 if (!store.get("restoAdded", false)) { store.set("restoAdded", true); if (!C.pinned.includes("resto")) { const i = C.pinned.indexOf("actu"); C.pinned.splice(i < 0 ? C.pinned.length : i + 1, 0, "resto"); save(); renderRail(); } }
 setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
 window.__hub = { C, go, playIntro, playIntro2, playIntro3, showVeille, showNuit, startRotation, startEdit, nextBuses, net: () => net, RT: () => RT, art: () => ARTLIB };
