@@ -5,7 +5,7 @@ Wikimedia Commons (images). Peintres morts avant 1956 : domaine public en France
 Chaque œuvre est rangée dans une ou plusieurs catégories : courants artistiques
 et saisons. Les images sont servies par GitHub Pages avec le hub.
 """
-import io, json, os, sys, time, urllib.parse, urllib.request
+import io, json, os, re, sys, time, urllib.parse, urllib.request
 
 from PIL import Image, ImageStat
 
@@ -16,22 +16,41 @@ os.makedirs(OUT, exist_ok=True)
 # œuvres écartées pour un écran familial (nudité explicite, violence)
 EXCLURE = {'Q334138', 'Q1150997'}
 
-# clé, nom affiché, type, libellés anglais Wikidata, propriété (P135 courant, P180 représente)
+# clé, nom affiché, type, liste de (propriété Wikidata, libellés anglais) réunis par UNION
+# P135 courant · P136 genre · P180 ce que le tableau représente · P170 peintre
+G, D = "P136|wdt:P180", "P180"
 CATS = [
-    ("celebres", "Chefs-d'œuvre", "courant", None, None),
-    ("renaissance", "Renaissance", "courant", ["Italian Renaissance", "High Renaissance", "Early Renaissance", "Northern Renaissance", "Renaissance", "Venetian school"], "P135"),
-    ("classique", "Classique et baroque", "courant", ["Baroque", "Baroque painting", "Dutch Golden Age painting", "Neoclassicism", "Rococo", "Caravaggisti", "Flemish Baroque painting", "academic art"], "P135"),
-    ("romantisme", "Romantisme", "courant", ["Romanticism", "Hudson River School", "Düsseldorf school of painting"], "P135"),
-    ("realisme", "Réalisme", "courant", ["realism", "Barbizon school", "Peredvizhniki", "Pre-Raphaelite Brotherhood"], "P135"),
-    ("impressionnisme", "Impressionnisme", "courant", ["Impressionism", "Post-Impressionism", "pointillism", "Neo-impressionism", "Les Nabis", "American Impressionism"], "P135"),
-    ("japonais", "Estampes japonaises", "courant", ["ukiyo-e", "shin-hanga"], "P135"),
-    ("moderne", "Moderne", "courant", ["Expressionism", "Fauvism", "Cubism", "Art Nouveau", "Symbolism", "Vienna Secession", "Die Brücke", "Der Blaue Reiter", "Futurism", "Orphism", "naïve art", "Precisionism"], "P135"),
-    ("abstrait", "Abstrait", "courant", ["abstract art", "Suprematism", "De Stijl", "Constructivism", "Rayonism", "Neoplasticism", "abstract expressionism", "lyrical abstraction"], "P135"),
-    ("hiver", "Hiver", "saison", ["winter", "snow", "snowscape"], "P180"),
-    ("printemps", "Printemps", "saison", ["spring", "blossom", "cherry blossom"], "P180"),
-    ("ete", "Été", "saison", ["summer", "beach", "wheat field", "sunflower"], "P180"),
-    ("automne", "Automne", "saison", ["autumn", "harvest", "grape harvest"], "P180"),
+    ("celebres", "Chefs-d'œuvre", "courant", None),
+    ("renaissance", "Renaissance", "courant", [("P135", ["Italian Renaissance", "High Renaissance", "Early Renaissance", "Northern Renaissance", "Renaissance", "Venetian school"])]),
+    ("classique", "Classique et baroque", "courant", [("P135", ["Baroque", "Baroque painting", "Dutch Golden Age painting", "Neoclassicism", "Rococo", "Caravaggisti", "Flemish Baroque painting", "academic art"])]),
+    ("romantisme", "Romantisme", "courant", [("P135", ["Romanticism", "Hudson River School", "Düsseldorf school of painting"])]),
+    ("realisme", "Réalisme", "courant", [("P135", ["realism", "Barbizon school", "Peredvizhniki", "Pre-Raphaelite Brotherhood"])]),
+    ("impressionnisme", "Impressionnisme", "courant", [("P135", ["Impressionism", "Post-Impressionism", "pointillism", "Neo-impressionism", "Les Nabis", "American Impressionism"])]),
+    ("japonais", "Estampes japonaises", "courant", [("P135", ["ukiyo-e", "shin-hanga"])]),
+    ("moderne", "Moderne", "courant", [("P135", ["Expressionism", "Fauvism", "Cubism", "Art Nouveau", "Symbolism", "Vienna Secession", "Die Brücke", "Der Blaue Reiter", "Futurism", "Orphism", "naïve art", "Precisionism"])]),
+    # Vasarely (mort en 1997) n'est pas dans le domaine public : on prend les géométriques qui l'ont précédé
+    ("abstrait", "Abstrait et géométrique", "courant", [("P135", ["abstract art", "Suprematism", "De Stijl", "Constructivism", "Rayonism", "Neoplasticism", "Orphism"]),
+        ("P170", ["Hilma af Klint", "Robert Delaunay", "Theo van Doesburg", "Sophie Taeuber-Arp", "El Lissitzky", "Lyubov Popova", "Paul Klee", "Piet Mondrian", "Kazimir Malevich", "Wassily Kandinsky", "Augusto Giacometti", "Bart van der Leck"])]),
+    ("hiver", "Hiver", "saison", [(D, ["winter", "snow", "snowscape"])]),
+    ("printemps", "Printemps", "saison", [(D, ["spring", "blossom", "cherry blossom"])]),
+    ("ete", "Été", "saison", [(D, ["summer", "beach", "wheat field", "sunflower"])]),
+    ("automne", "Automne", "saison", [(D, ["autumn", "harvest", "grape harvest"])]),
+    ("noel", "Noël", "ambiance", [(G, ["Christmas", "Christmas tree", "Nativity of Jesus", "Adoration of the Shepherds", "Adoration of the Magi", "Santa Claus", "Christmas market"])]),
+    ("cocooning", "Cocooning", "ambiance", [(G, ["fireplace", "reading", "interior", "interior view", "tea", "candle", "sleeping", "domestic interior"])]),
+    ("calme", "Calme", "ambiance", [(G, ["lake", "pond", "moonlight", "sunset", "river", "water lily", "fog", "calm"])]),
+    ("excentrique", "Excentrique", "ambiance", [(G, ["fantastic art", "grotesque"]), ("P170", ["Hieronymus Bosch", "Giuseppe Arcimboldo", "James Ensor", "Odilon Redon", "Henri Rousseau", "Arnold Böcklin", "Louis Wain", "Jan Brueghel the Elder"])]),
+    ("paysages", "Paysages", "ambiance", [("P136", ["landscape art", "landscape painting", "landscape"])]),
+    ("villes", "Villes", "ambiance", [(G, ["cityscape", "townscape", "veduta", "street", "urban landscape"])]),
+    ("fleurs", "Fleurs", "ambiance", [(G, ["flower painting", "flower", "bouquet", "still life with flowers", "rose", "tulip", "iris"])]),
+    ("mer", "Mer", "ambiance", [(G, ["marine art", "sea", "seascape", "ship", "wave", "sailing ship"])]),
+    ("nuit", "Nuit", "ambiance", [(G, ["night", "night sky", "starry sky", "Moon", "nocturne"])]),
+    ("animaux", "Animaux", "ambiance", [(G, ["animal painting", "animal art", "horse", "cat", "dog", "bird", "cattle"])]),
+    ("montagne", "Montagne", "ambiance", [(G, ["mountain", "Alps", "mountain landscape", "mountain range"])]),
+    ("jardins", "Jardins", "ambiance", [(G, ["garden", "park", "water garden", "orchard"])]),
 ]
+# pas de portraits ni de nus (demande du 8 déc.)
+SANS = ["portrait", "self-portrait", "group portrait", "half-length portrait", "bust portrait", "full-length portrait", "portrait painting", "nude", "female nude", "male nude", "nudity", "nude art", "Venus", "bathing"]
+TITRES_EXCLUS = re.compile(r"portrait|autoportrait|\bnue?s?\b|vénus|venus|baigneu|olympia|maja|odalisque|toilette|\bbain|léda|leda|danaé|danae|suzanne|bethsabée|madame|mademoiselle|monsieur|\bdame\b|jeune fille|jeune femme|jeune homme|femme (au|à|a|en)\b|homme (au|à|a)\b|\bmme\b|\bm\. ", re.I)
 
 
 def get(url, binary=False, tries=3):
@@ -47,11 +66,13 @@ def get(url, binary=False, tries=3):
 
 
 def sparql(where, limit):
+    sans = ", ".join(f'"{x}"@en' for x in SANS)
     q = f"""SELECT ?item ?itemLabel ?creator ?creatorLabel ?image (YEAR(?date) AS ?y) ?links WHERE {{
   {where}
   ?item wdt:P31 ?ty. ?ty rdfs:label ?tyl. FILTER(?tyl IN ("painting"@en, "print"@en, "woodblock print"@en, "ukiyo-e print"@en, "nishiki-e"@en))
   ?item wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?links.
   ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1956)
+  FILTER NOT EXISTS {{ ?item wdt:P136|wdt:P180 ?ex. ?ex rdfs:label ?exl. FILTER(?exl IN ({sans})) }}
   OPTIONAL {{ ?item wdt:P571 ?date }}
   SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
 }} ORDER BY DESC(?links) LIMIT {limit}"""
@@ -62,8 +83,8 @@ def save(key, url):
     big, th = f"{OUT}/{key}.jpg", f"{OUT}/{key}-t.jpg"
     if not os.path.exists(big):
         im = Image.open(io.BytesIO(get(url, True))).convert("RGB")
-        im.thumbnail((1600, 1600))
-        im.save(big, "JPEG", quality=76, optimize=True, progressive=True)
+        im.thumbnail((1400, 1400))
+        im.save(big, "JPEG", quality=72, optimize=True, progressive=True)
         im.thumbnail((320, 320))
         im.save(th, "JPEG", quality=72, optimize=True)
     im = Image.open(th).convert("RGB")
@@ -80,13 +101,16 @@ except Exception:
     pass
 
 items, done = {}, 0
-for key, name, kind, labels, prop in CATS:
+for key, name, kind, where in CATS:
     try:
-        if labels is None:
-            rows = sparql("FILTER(?links > 35)", 150)
+        if where is None:
+            rows = sparql("FILTER(?links > 35)", 200)
         else:
-            vals = " ".join(f'"{l}"@en' for l in labels)
-            rows = sparql(f"VALUES ?lab {{ {vals} }} ?x rdfs:label ?lab. ?item wdt:{prop} ?x.", 300)
+            parts = []
+            for prop, labels in where:
+                vals = " ".join(f'"{l}"@en' for l in labels)
+                parts.append(f"{{ VALUES ?lab {{ {vals} }} ?x rdfs:label ?lab. ?item wdt:{prop} ?x. }}")
+            rows = sparql(" UNION ".join(parts), 400)
     except Exception as ex:
         print("requête impossible :", key, ex)
         continue
@@ -95,7 +119,7 @@ for key, name, kind, labels, prop in CATS:
         if n >= PAR_CAT:
             break
         qid = b["item"]["value"].rsplit("/", 1)[-1]
-        if qid in EXCLURE or not b["itemLabel"]["value"] or b["itemLabel"]["value"] == qid:
+        if qid in EXCLURE or not b["itemLabel"]["value"] or b["itemLabel"]["value"] == qid or TITRES_EXCLUS.search(b["itemLabel"]["value"]):
             continue
         cr = b.get("creator", {}).get("value", "")
         if par_peintre.get(cr, 0) >= 4:  # pas plus de 4 tableaux du même peintre par catégorie
@@ -122,7 +146,7 @@ L = list(items.values())
 if len(L) < 20:
     print("Trop peu d'œuvres récupérées, rien n'est changé.")
     sys.exit(0)
-cats = [{"k": k, "n": n, "type": t, "nb": sum(1 for x in L if k in x["cats"])} for k, n, t, _, _ in CATS]
+cats = [{"k": k, "n": n, "type": t, "nb": sum(1 for x in L if k in x["cats"])} for k, n, t, _ in CATS]
 json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "cats": [c for c in cats if c["nb"]], "items": L},
           open(f"{OUT}/oeuvres.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 keep = {x["img"] for x in L} | {x["th"] for x in L} | {f"{OUT}/oeuvres.json"}
