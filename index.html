@@ -128,6 +128,9 @@ html[data-theme=givre] .rail .glide{background:var(--chip2);box-shadow:inset 0 1
 #rotpill .pb{width:90px;height:6px;border-radius:999px;background:rgba(127,127,127,.35);overflow:hidden}
 #rotpill .pb span{display:block;height:100%;background:var(--acc);transform-origin:left}
 #rotpill button{border:0;border-radius:999px;height:38px;padding:0 14px;background:var(--acc);color:#fff;font-weight:700}
+.acats{display:flex;flex-wrap:wrap;gap:8px}
+.acats .chip{height:36px;font-size:14px}
+.artgrid.scroll{max-height:330px;overflow-y:auto}
 .artgrid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
 .artgrid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:12px;background:var(--chip);display:block}
 .prev{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:#0b0f17;color:#fff}
@@ -252,10 +255,12 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 #v-meteo{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px}
 .mod{display:flex;flex-direction:column;gap:10px;padding:14px}
 #ga-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-content:start;padding:4px}
-.gapp{display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 12px 14px;border-radius:var(--rad);background:var(--panel);border:1px solid var(--pbd);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);cursor:pointer}
+.gapp{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 12px 14px;border-radius:var(--rad);background:var(--panel);border:1px solid var(--pbd);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);cursor:pointer}
 .gapp .gico{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:36px;color:#fff;background:linear-gradient(150deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));box-shadow:0 8px 20px color-mix(in srgb,var(--acc) 35%,transparent);margin-bottom:6px}
 .gapp b{font-size:17px}.gapp .small{min-height:34px;line-height:1.3}
-.gtog{display:flex;gap:6px;margin-top:6px}
+.gpin{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;font-size:17px;background:var(--chip);color:var(--dim);transition:background .3s,color .3s,transform .35s cubic-bezier(.34,1.56,.64,1)}
+.gpin.on{background:var(--acc);color:#fff;transform:rotate(-30deg)}
+.gpin:active{transform:scale(.85)}
 .gt{height:30px;padding:0 10px;border-radius:999px;border:0;background:var(--chip);color:var(--dim);display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;transition:background .3s,color .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
 .gt .i{font-size:14px}.gt.on{background:var(--strong);color:var(--onstrong)}
 .gt:active{transform:scale(.9)}
@@ -269,8 +274,8 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 .ov{position:fixed;inset:0;z-index:20}
 #veille{background:#0b0f17;color:#fff;cursor:pointer}
 #veille .art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#veille .artbg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(30px) brightness(.55)}
-#veille .artfg{position:absolute;inset:6% 6% 14% 6%;width:88%;height:80%;object-fit:contain;filter:drop-shadow(0 20px 40px rgba(0,0,0,.5))}
+#veille .artwrap{position:absolute;inset:0;transition:background .8s}
+#veille .artwrap .art{transition:opacity .8s}
 #veille .comps{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin-top:12px;font-size:22px;font-weight:300}
 #veille .comps span{display:inline-flex;align-items:center;gap:8px}
 #veille svg.art{background:#0b0f17}
@@ -430,7 +435,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-galerie" data-v="galerie">
-      <div class="head"><h1 class="h1">Galerie</h1><span class="small">Épingle un module dans la barre, ou ajoute-le à la rotation</span></div>
+      <div class="head"><h1 class="h1">Galerie</h1><span class="small">Touche un module pour l'ouvrir · l'épingle l'ajoute à la barre</span></div>
       <div class="scroll" id="ga-list"></div>
     </section>
 
@@ -474,7 +479,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V1.4 · 8 déc. 2026";
+const VERSION = "V1.5 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -498,7 +503,7 @@ const DEF = {
   vStyle: { font: "Manrope", size: "L", comps: ["date", "bus", "meteo"] },
   nStyle: { font: "Manrope", size: "XL", comps: ["bus", "meteo"] },
   cam: false, dark: "nuit", idle: 10, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
-  art: ["oeuvres", "coteaux", "reseau"], artMin: 10,
+  art: ["oeuvres", "coteaux", "reseau"], artCats: [], artMin: 10,
   feeds: "",
 };
 let C = Object.assign({}, DEF, store.get("cfg", {}));
@@ -818,7 +823,7 @@ function animSegs() {
   });
 }
 function animStates() {
-  document.querySelectorAll(".sw:not([data-st]),.btn[data-pin]:not([data-st]),.btn[data-rot]:not([data-st]),.fontopt:not([data-st]),.chip[data-cat]:not([data-st]),.bgsw button:not([data-st])").forEach((el) => {
+  document.querySelectorAll(".sw:not([data-st]),.btn[data-pin]:not([data-st]),.btn[data-rot]:not([data-st]),.fontopt:not([data-st]),.chip[data-cat]:not([data-st]),.chip[data-acat]:not([data-st]),.bgsw button:not([data-st])").forEach((el) => {
     const cls = el.matches(".btn") ? "pri" : "on", k = keyOf(el), now = el.classList.contains(cls), was = ONST[k];
     el.dataset.st = 1; ONST[k] = now;
     if (was === undefined || was === now) return;
@@ -922,18 +927,25 @@ function renderMeteo() {
     <div class="row" style="gap:20px;margin-top:12px">${ic(n, `font-size:84px;stroke-width:1.4;color:${col || "var(--acc)"}`)}<span class="big" style="font-size:104px">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:22px;font-weight:700">${esc(WMO[c.weather_code] || "")}</div><div class="dim">min ${Math.round(d.temperature_2m_min[0])}° · max ${Math.round(d.temperature_2m_max[0])}°</div></div></div>
     <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px">${det.map(([i, l, v]) => `<div style="border-radius:18px;background:var(--chip);padding:10px 12px">${ic(i, "font-size:20px;color:var(--acc)")}<div class="small" style="margin-top:4px">${l}</div><b style="font-size:17px">${v}</b></div>`).join("")}</div>`;
   const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), sp = Math.max(1, hi - lo);
-  $("#mt-days").innerHTML = `<div style="font-size:19px;font-weight:700">7 jours</div>` + d.time.map((t, i) => { const [dn, dc] = wxIcon(d.weather_code[i], 1); const a = d.temperature_2m_min[i], b = d.temperature_2m_max[i]; return `<div style="display:grid;grid-template-columns:48px 30px 34px minmax(0,1fr) 34px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)"><b>${i ? JOURS[new Date(t + "T12:00:00Z").getUTCDay()].slice(0, 3) : "Auj."}</b>${ic(dn, `font-size:24px;color:${dc || "inherit"}`)}<span class="dim" style="text-align:right">${Math.round(a)}°</span><span class="bar">${(() => { const L = (a - lo) / sp * 100, W = Math.max(4, (b - a) / sp * 100); return `<span style="left:${L}%;width:${W}%;background:linear-gradient(90deg,#3b82f6,#38bdf8 25%,#34d399 45%,#facc15 65%,#fb923c 82%,#ef4444);background-size:${10000 / W}% 100%;background-position:${W >= 100 ? 0 : L / (100 - W) * 100}% 0"></span>`; })()}</span><b>${Math.round(b)}°</b></div>`; }).join("");
+  $("#mt-days").innerHTML = `<div style="font-size:19px;font-weight:700">7 jours</div>` + d.time.map((t, i) => { const [dn, dc] = wxIcon(d.weather_code[i], 1); const a = d.temperature_2m_min[i], b = d.temperature_2m_max[i]; return `<div style="display:grid;grid-template-columns:48px 30px 34px minmax(0,1fr) 34px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)"><b>${i ? JOURS[new Date(t + "T12:00:00Z").getUTCDay()].slice(0, 3) : "Auj."}</b>${ic(dn, `font-size:24px;color:${dc || "inherit"}`)}<span class="dim" style="text-align:right">${Math.round(a)}°</span><span class="bar"><span style="left:${(a - lo) / sp * 100}%;width:${Math.max(4, (b - a) / sp * 100)}%;background:linear-gradient(90deg,${tcol(a)},${tcol((a + b) / 2)},${tcol(b)})"></span></span><b>${Math.round(b)}°</b></div>`; }).join("");
   const h = WX.hourly, i0 = hourIdx();
   const cols = Array.from({ length: 10 }, (_, k) => i0 + 1 + k).filter((i) => h.time[i]);
   const T = cols.map((i) => h.temperature_2m[i]), tl = Math.min(...T), th = Math.max(...T), ts = Math.max(2, th - tl), nc = cols.length;
   const pts = T.map((t, k) => [(k + .5) / nc * 100, 78 - (t - tl) / ts * 56]);
   const path = pts.map((p, k) => (k ? "L" : "M") + p[0].toFixed(2) + " " + p[1].toFixed(2)).join(" ");
   $("#mt-hours").innerHTML = `<div class="row" style="justify-content:space-between"><b style="font-size:19px">Prochaines heures</b><span class="small">température et risque de pluie</span></div>
-    <div style="flex:1;position:relative;min-height:90px;margin-top:6px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="${path} L${pts[nc - 1][0]} 100 L${pts[0][0]} 100 Z" fill="var(--acc)" opacity=".1"/><path d="${path}" fill="none" stroke="var(--acc)" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>
-    ${pts.map((p, k) => `<span style="position:absolute;left:${p[0]}%;top:${p[1]}%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:var(--acc);box-shadow:0 0 0 3px var(--panel)"></span><b style="position:absolute;left:${p[0]}%;top:${p[1]}%;transform:translate(-50%,-150%);font-size:16px">${Math.round(T[k])}°</b>`).join("")}</div>
+    <div style="flex:1;position:relative;min-height:90px;margin-top:6px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="${path} L${pts[nc - 1][0]} 100 L${pts[0][0]} 100 Z" fill="var(--acc)" opacity=".1"/><defs><linearGradient id="tgr" x1="0" x2="1" y1="0" y2="0">${pts.map((p, k) => `<stop offset="${p[0]}%" stop-color="${tcol(T[k])}"/>`).join("")}</linearGradient></defs><path d="${path}" fill="none" stroke="url(#tgr)" stroke-width="3.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    ${pts.map((p, k) => `<span style="position:absolute;left:${p[0]}%;top:${p[1]}%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:${tcol(T[k])};box-shadow:0 0 0 3px var(--panel)"></span><b style="position:absolute;left:${p[0]}%;top:${p[1]}%;transform:translate(-50%,-150%);font-size:16px">${Math.round(T[k])}°</b>`).join("")}</div>
     <div style="display:grid;grid-template-columns:repeat(${nc},minmax(0,1fr));gap:6px;align-items:end;margin-top:8px">${cols.map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i] || 0; return `<div style="display:flex;flex-direction:column;align-items:center;gap:5px">${ic(hn, `font-size:22px;color:${hc || "inherit"}`)}<span style="width:18px;height:${Math.round(pr / 100 * 40 + 4)}px;border-radius:6px;background:var(--acc);opacity:${pr >= 50 ? 1 : .35}"></span><span style="font-size:13px;color:var(--acc);font-weight:600">${pr}%</span><span class="small">${+h.time[i].slice(11, 13)} h</span></div>`; }).join("")}</div>`;
 }
 
+/* couleur d'une température, échelle fixe de -10 ° (bleu foncé) à 35 ° (rouge vif) */
+const TSC = [[-10, [30, 58, 138]], [-4, [37, 99, 235]], [2, [56, 189, 248]], [8, [45, 212, 191]], [14, [132, 204, 22]], [19, [250, 204, 21]], [24, [251, 146, 60]], [30, [239, 68, 68]], [35, [220, 38, 38]]];
+function tcol(t) {
+  t = Math.max(-10, Math.min(35, t)); let i = 0; while (i < TSC.length - 2 && t > TSC[i + 1][0]) i++;
+  const [a, ca] = TSC[i], [b, cb] = TSC[i + 1], f = (t - a) / (b - a);
+  return `rgb(${ca.map((c, k) => Math.round(c + (cb[k] - c) * f)).join(",")})`;
+}
 /* ================= maison ================= */
 function renderMaison() {
   const S = parseList(C.scenes);
@@ -1019,7 +1031,7 @@ function renderGalerie() {
   if ($("#ga-list").dataset.ok) { document.querySelectorAll("#ga-list [data-pin]").forEach((b) => b.classList.toggle("on", C.pinned.includes(b.dataset.pin))); document.querySelectorAll("#ga-list [data-rot]").forEach((b) => b.classList.toggle("on", C.rot.includes(b.dataset.rot))); return; }
   $("#ga-list").dataset.ok = 1;
   $("#ga-list").innerHTML = list.map((k) => { const m = MODS[k], pin = C.pinned.includes(k), rot = C.rot.includes(k);
-    return `<div class="gapp press" data-gopen="${k}"><span class="gico">${ic(m.i)}</span><b>${esc(m.n)}</b><span class="small">${esc(m.d)}</span><div class="gtog"><button class="gt${pin ? " on" : ""}" data-pin="${k}" aria-label="Épingler ${esc(m.n)} dans la barre">${ic("pin")}<span>Barre</span></button><button class="gt${rot ? " on" : ""}" data-rot="${k}" aria-label="${esc(m.n)} dans la rotation">${ic("rot")}<span>Rotation</span></button></div></div>`; }).join("");
+    return `<div class="gapp press" data-gopen="${k}"><span class="gico">${ic(m.i)}</span><b>${esc(m.n)}</b><span class="small">${esc(m.d)}</span><button class="gpin${pin ? " on" : ""}" data-pin="${k}" aria-label="Épingler ${esc(m.n)} dans la barre">${ic("pin")}</button></div>`; }).join("");
 }
 $("#ga-list").addEventListener("click", (e) => {
   const p = e.target.closest("[data-pin]"), r = e.target.closest("[data-rot]"), a = null;
@@ -1144,7 +1156,7 @@ function renderNuit() { const p = paris(), st = C.nStyle; $("#nu-time").outerHTM
 let ARTLIB = store.get("artlib", { at: 0, items: [] });
 async function loadArtLib(force) {
   try { const d = await (await fetch("oeuvres/oeuvres.json?v=" + Math.floor(Date.now() / 3600000), { cache: "no-cache" })).json();
-    if (d.items && d.items.length >= 6) { ARTLIB = { at: Date.now(), local: true, items: d.items.map((x) => ({ ...x, src: x.src || "domaine public" })) }; store.set("artlib", ARTLIB); if (VIEW === "art") renderArt(); return; } } catch (e) {}
+    if (d.items && d.items.length >= 6) { ARTLIB = { at: Date.now(), local: true, cats: d.cats || [], items: d.items.map((x) => ({ ...x, cats: x.cats || ["celebres"], src: x.src || "domaine public" })) }; store.set("artlib", ARTLIB); if (VIEW === "art") renderArt(); return; } } catch (e) {}
   if (!force && ARTLIB.items.length && !ARTLIB.local && Date.now() - ARTLIB.at < 7 * 864e5) return;
   const fields = "fields=id,title,artist_title,date_display,image_id&limit=100";
   const urls = [
@@ -1160,11 +1172,18 @@ async function loadArtLib(force) {
   }
   if (VIEW === "art") renderArt();
 }
+function saison() { const p = paris(), md = (p.mon + 1) * 100 + p.day; return md >= 320 && md < 621 ? "printemps" : md >= 621 && md < 922 ? "ete" : md >= 922 && md < 1221 ? "automne" : "hiver"; }
+const SAISONS = { hiver: "Hiver", printemps: "Printemps", ete: "Été", automne: "Automne" };
+function artPool() {
+  const want = (C.artCats || []).map((k) => (k === "saison" ? saison() : k));
+  const L = want.length ? ARTLIB.items.filter((x) => (x.cats || ["celebres"]).some((c) => want.includes(c))) : ARTLIB.items;
+  return L.length ? L : ARTLIB.items;
+}
 async function showVeille() {
   VE.photos = C.art.includes("photos") ? await photoAll() : [];
   const kinds = C.art.filter((k) => (k !== "photos" || VE.photos.length) && (k !== "oeuvres" || ARTLIB.items.length));
   VE.kind = kinds[Math.floor(Math.random() * kinds.length)] || "coteaux"; VE.since = Date.now();
-  if (VE.kind === "oeuvres") VE.work = ARTLIB.items[Math.floor(Math.random() * ARTLIB.items.length)];
+  if (VE.kind === "oeuvres") { const L = artPool(); VE.work = L[Math.floor(Math.random() * L.length)]; }
   $("#veille").hidden = false; renderVeille(true);
 }
 function veilleTick() { if ($("#veille").hidden) return; if (Date.now() - VE.since > C.artMin * 60000) { showVeille(); return; } renderVeille(); }
@@ -1174,7 +1193,7 @@ function renderVeille(full) {
   let art = "", cap = "";
   if (VE.kind === "reseau") { art = schemaSVG(); cap = `Plan schématique · ${RT.ok ? vehicles().length + " véhicules en direct" : "temps réel indisponible"}`; }
   else if (VE.kind === "photos" && VE.photos.length) { if (full) VE.pi = (VE.pi + 1) % VE.photos.length; if (full || !VE.url) { if (VE.url) URL.revokeObjectURL(VE.url); VE.url = URL.createObjectURL(VE.photos[VE.pi]); } art = `<img class="art" src="${VE.url}" alt="">`; cap = "Mes photos"; }
-  else if (VE.kind === "oeuvres" && VE.work) { const w = VE.work; art = `<img class="artbg" src="${esc(w.th)}" alt="" referrerpolicy="no-referrer"><img class="artfg art" src="${esc(w.img)}" alt="${esc(w.t)}" style="position:absolute" referrerpolicy="no-referrer">`; cap = `${w.t}${w.a ? " · " + w.a : ""}${w.d ? ", " + w.d : ""}${w.src ? " · " + w.src : ""}`; }
+  else if (VE.kind === "oeuvres" && VE.work) { const w = VE.work; const sr = innerWidth / innerHeight, fit = w.r && Math.abs(Math.log(w.r / sr)) < .3 ? "cover" : "contain"; art = `<div class="artwrap" style="background:${esc(w.bg || "#0d0d0f")}"><img class="art" src="${esc(w.img)}" alt="${esc(w.t)}" style="object-fit:${fit}" referrerpolicy="no-referrer" onload="this.style.objectFit=Math.abs(Math.log(this.naturalWidth/this.naturalHeight/(innerWidth/innerHeight)))<.3?'cover':'contain'"></div>`; cap = `${w.t}${w.a ? " · " + w.a : ""}${w.d ? ", " + w.d : ""}${w.src ? " · " + w.src : ""}`; }
   else { art = `<img class="art" src="assets/art-coteaux.svg" alt="">`; cap = "Coteaux de Champagne au crépuscule · illustration"; }
   if (full || VE.kind === "reseau" || !el.querySelector(".art")) el.innerHTML = art + `<div class="scrim"></div>` + clk + `<div class="cap">${esc(cap)}</div>`;
   else { const c = el.querySelector(".clk"); if (c) c.outerHTML = clk; }
@@ -1185,11 +1204,15 @@ let ARTTAB = "vStyle";
 function renderArt() {
   const T = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C.art.includes(k) ? " on" : ""}" data-artk="${k}" aria-label="${esc(l)}"></button></div>`;
   $("#art-cols").innerHTML = `<label>Ce que montre la veille</label>`
-    + T("oeuvres", "Œuvres célèbres", `${ARTLIB.items.length} tableaux du domaine public${ARTLIB.local ? "" : " · copie locale pas encore prête"}`) + T("coteaux", "Illustration", "Coteaux de Champagne au crépuscule") + T("reseau", "Plan du réseau en direct", "Bus et trams en temps réel") + T("photos", "Mes photos", "Photos ajoutées depuis cet iPad")
+    + T("oeuvres", "Œuvres célèbres", `${artPool().length} tableaux du domaine public${(C.artCats || []).length ? " (catégories choisies)" : ""}`) + T("coteaux", "Illustration", "Coteaux de Champagne au crépuscule") + T("reseau", "Plan du réseau en direct", "Bus et trams en temps réel") + T("photos", "Mes photos", "Photos ajoutées depuis cet iPad")
     + `<div class="row" style="flex-wrap:wrap"><label class="btn">${ic("plus")}Ajouter des photos<input type="file" accept="image/*" multiple id="art-photos" hidden></label></div>`
     + `<label>Nouvelle image toutes les</label><div class="seg">${[1, 10, 30, 60].map((m) => `<button data-artmin="${m}" class="${C.artMin === m ? "on" : ""}">${m < 60 ? m + " min" : "1 h"}</button>`).join("")}</div>`;
-  $("#art-lib").innerHTML = `<div class="row"><label style="flex:1">Œuvres célèbres</label><button class="btn" data-act-art="reload">${ic("rot")}Actualiser</button></div>`
-    + (ARTLIB.items.length ? `<div class="artgrid">${ARTLIB.items.slice(0, 18).map((w, i) => `<img src="${esc(w.th)}" alt="${esc(w.t)}" title="${esc(w.t)}" loading="lazy" data-work="${i}" class="press" referrerpolicy="no-referrer">`).join("")}</div><div class="small">Touche une œuvre pour la voir en veille.</div>` : `<div class="small">Bibliothèque en téléchargement… (il faut une connexion internet)</div>`);
+  const CATS = ARTLIB.cats || [], sel = C.artCats || [], pool = artPool();
+  const chip = (k, l, n) => `<button class="chip${k === "" ? (sel.length ? "" : " on") : sel.includes(k) ? " on" : ""}" data-acat="${k}">${esc(l)}${n ? ` <span style="opacity:.55">${n}</span>` : ""}</button>`;
+  $("#art-lib").innerHTML = `<div class="row"><label style="flex:1">Œuvres dans la veille</label><button class="btn" data-act-art="reload">${ic("rot")}Actualiser</button></div>`
+    + (CATS.length ? `<div class="small">Courants</div><div class="acats">${chip("", "Toutes", ARTLIB.items.length)}${CATS.filter((c) => c.type !== "saison").map((c) => chip(c.k, c.n, c.nb)).join("")}</div>
+      <div class="small">Saisons</div><div class="acats">${chip("saison", "Saison en cours · " + SAISONS[saison()])}${CATS.filter((c) => c.type === "saison").map((c) => chip(c.k, c.n, c.nb)).join("")}</div>` : "")
+    + (ARTLIB.items.length ? `<div class="artgrid scroll">${pool.slice(0, 60).map((w) => `<img src="${esc(w.th)}" alt="${esc(w.t)}" title="${esc(w.t)}" loading="lazy" data-work="${ARTLIB.items.indexOf(w)}" class="press" referrerpolicy="no-referrer">`).join("")}</div><div class="small">${pool.length} œuvres · touche-en une pour la voir en veille.</div>` : `<div class="small">Bibliothèque en téléchargement… (il faut une connexion internet)</div>`);
   const st = C[ARTTAB], p = paris();
   $("#art-style").innerHTML = `<label>Style de l'heure</label><div class="seg">${[["vStyle", "Veille"], ["nStyle", "Nuit"]].map(([k, l]) => `<button data-arttab="${k}" class="${ARTTAB === k ? "on" : ""}">${l}</button>`).join("")}</div>
     <div class="prev" style="${ARTTAB === "nStyle" ? "background:#000;color:#e0533f" : ""}"><div class="stage">${ARTTAB === "vStyle" ? `<img src="assets/art-coteaux.svg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75">` : ""}<div class="clk" ${ARTTAB === "nStyle" ? 'style="left:0;right:0;bottom:auto;top:50%;transform:translateY(-50%);text-align:center;display:flex;flex-direction:column;align-items:center"' : ""}>${clockHTML(st, p).replace(/font-size:\d+px/, "font-size:" + (SIZES[st.size] || 205) + "px")}<div class="comps">${compsHTML(st, p)}</div></div></div></div>
@@ -1205,6 +1228,7 @@ $("#v-art").addEventListener("click", (e) => {
   if (t("#art-go")) { showVeille(); return; }
   if (t("[data-artk]")) { const k = t("[data-artk]").dataset.artk; C.art = C.art.includes(k) ? C.art.filter((x) => x !== k) : [...C.art, k]; if (!C.art.length) C.art = ["coteaux"]; }
   else if (t("[data-artmin]")) C.artMin = +t("[data-artmin]").dataset.artmin;
+  else if (t("[data-acat]")) { const k = t("[data-acat]").dataset.acat, a = C.artCats || []; C.artCats = !k ? [] : a.includes(k) ? a.filter((x) => x !== k) : [...a, k]; }
   else if (t("[data-arttab]")) ARTTAB = t("[data-arttab]").dataset.arttab;
   else if (t("[data-font]")) C[ARTTAB] = { ...C[ARTTAB], font: t("[data-font]").dataset.font };
   else if (t("[data-size]")) C[ARTTAB] = { ...C[ARTTAB], size: t("[data-size]").dataset.size };

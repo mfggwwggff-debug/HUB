@@ -1,41 +1,76 @@
-"""Copie dans le dépôt une sélection d'œuvres célèbres du domaine public.
+"""Bibliothèque d'œuvres du mode Art, copiée dans le dépôt.
 
-Sources : The Met (Open Access, CC0) et l'Art Institute of Chicago.
-Les images sont servies par GitHub Pages avec le hub, donc pas de blocage
-d'images distantes sur l'iPad, et ça marche même si un musée change d'adresse.
+Source : Wikidata (tableaux et leurs courants, ce qu'ils représentent) et
+Wikimedia Commons (images). Peintres morts avant 1956 : domaine public en France.
+Chaque œuvre est rangée dans une ou plusieurs catégories : courants artistiques
+et saisons. Les images sont servies par GitHub Pages avec le hub.
 """
 import io, json, os, sys, time, urllib.parse, urllib.request
 
-from PIL import Image
+from PIL import Image, ImageStat
 
 OUT = "oeuvres"
-MAX = int(os.environ.get("OEUVRES_MAX", "60"))
+PAR_CAT = int(os.environ.get("OEUVRES_PAR_CAT", "30"))
 UA = {"User-Agent": "HubMaison/1.0 (https://github.com/mfggwwggff-debug/HUB; hub mural perso) python-urllib", "Accept": "*/*"}
 os.makedirs(OUT, exist_ok=True)
 # œuvres écartées pour un écran familial (nudité explicite, violence)
 EXCLURE = {'Q334138', 'Q1150997'}
 
+# clé, nom affiché, type, libellés anglais Wikidata, propriété (P135 courant, P180 représente)
+CATS = [
+    ("celebres", "Chefs-d'œuvre", "courant", None, None),
+    ("renaissance", "Renaissance", "courant", ["Italian Renaissance", "High Renaissance", "Early Renaissance", "Northern Renaissance", "Renaissance", "Venetian school"], "P135"),
+    ("classique", "Classique et baroque", "courant", ["Baroque", "Baroque painting", "Dutch Golden Age painting", "Neoclassicism", "Rococo", "Caravaggisti", "Flemish Baroque painting", "academic art"], "P135"),
+    ("romantisme", "Romantisme", "courant", ["Romanticism", "Hudson River School", "Düsseldorf school of painting"], "P135"),
+    ("realisme", "Réalisme", "courant", ["realism", "Barbizon school", "Peredvizhniki", "Pre-Raphaelite Brotherhood"], "P135"),
+    ("impressionnisme", "Impressionnisme", "courant", ["Impressionism", "Post-Impressionism", "pointillism", "Neo-impressionism", "Les Nabis", "American Impressionism"], "P135"),
+    ("japonais", "Estampes japonaises", "courant", ["ukiyo-e", "shin-hanga"], "P135"),
+    ("moderne", "Moderne", "courant", ["Expressionism", "Fauvism", "Cubism", "Art Nouveau", "Symbolism", "Vienna Secession", "Die Brücke", "Der Blaue Reiter", "Futurism", "Orphism", "naïve art", "Precisionism"], "P135"),
+    ("abstrait", "Abstrait", "courant", ["abstract art", "Suprematism", "De Stijl", "Constructivism", "Rayonism", "Neoplasticism", "abstract expressionism", "lyrical abstraction"], "P135"),
+    ("hiver", "Hiver", "saison", ["winter", "snow", "snowscape"], "P180"),
+    ("printemps", "Printemps", "saison", ["spring", "blossom", "cherry blossom"], "P180"),
+    ("ete", "Été", "saison", ["summer", "beach", "wheat field", "sunflower"], "P180"),
+    ("automne", "Automne", "saison", ["autumn", "harvest", "grape harvest"], "P180"),
+]
+
 
 def get(url, binary=False, tries=3):
+    err = None
     for k in range(tries):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=40).read()
+            r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=90).read()
             return r if binary else json.loads(r)
         except Exception as ex:
             err = ex
-            time.sleep(1 + k)
+            time.sleep(2 + 2 * k)
     raise err
 
 
-def save(key, data, meta):
+def sparql(where, limit):
+    q = f"""SELECT ?item ?itemLabel ?creator ?creatorLabel ?image (YEAR(?date) AS ?y) ?links WHERE {{
+  {where}
+  ?item wdt:P31 ?ty. ?ty rdfs:label ?tyl. FILTER(?tyl IN ("painting"@en, "print"@en, "woodblock print"@en, "ukiyo-e print"@en, "nishiki-e"@en))
+  ?item wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?links.
+  ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1956)
+  OPTIONAL {{ ?item wdt:P571 ?date }}
+  SERVICE wikibase:label {{ bd:serviceParam wikibase:language "fr,en". }}
+}} ORDER BY DESC(?links) LIMIT {limit}"""
+    return get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q))["results"]["bindings"]
+
+
+def save(key, url):
     big, th = f"{OUT}/{key}.jpg", f"{OUT}/{key}-t.jpg"
     if not os.path.exists(big):
-        im = Image.open(io.BytesIO(data)).convert("RGB")
-        im.thumbnail((1800, 1800))
-        im.save(big, "JPEG", quality=80, optimize=True, progressive=True)
+        im = Image.open(io.BytesIO(get(url, True))).convert("RGB")
+        im.thumbnail((1600, 1600))
+        im.save(big, "JPEG", quality=76, optimize=True, progressive=True)
         im.thumbnail((320, 320))
-        im.save(th, "JPEG", quality=75, optimize=True)
-    return {**meta, "img": big, "th": th}
+        im.save(th, "JPEG", quality=72, optimize=True)
+    im = Image.open(th).convert("RGB")
+    w, h = Image.open(big).size
+    # couleur de fond : moyenne de l'œuvre, assombrie
+    r, g, b = [int(c * .45) for c in ImageStat.Stat(im.resize((24, 24))).mean[:3]]
+    return {"img": big, "th": th, "r": round(w / h, 3), "bg": f"#{r:02x}{g:02x}{b:02x}"}
 
 
 old = {}
@@ -43,90 +78,55 @@ try:
     old = {x["img"]: x for x in json.load(open(f"{OUT}/oeuvres.json"))["items"]}
 except Exception:
     pass
-items = []
 
-# --- Wikidata / Wikimedia Commons : les tableaux les plus connus (peintre mort avant 1930)
-try:
-    q = """SELECT ?item ?itemLabel ?creatorLabel ?image (YEAR(?date) AS ?y) ?links WHERE {
-  ?item wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?links.
-  FILTER(?links > 35)
-  ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1930)
-  OPTIONAL { ?item wdt:P571 ?date }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
-} ORDER BY DESC(?links) LIMIT 150"""
-    r = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q))
-    seen = set()
-    for b in r["results"]["bindings"]:
-        if len(items) >= MAX:
+items, done = {}, 0
+for key, name, kind, labels, prop in CATS:
+    try:
+        if labels is None:
+            rows = sparql("FILTER(?links > 35)", 150)
+        else:
+            vals = " ".join(f'"{l}"@en' for l in labels)
+            rows = sparql(f"VALUES ?lab {{ {vals} }} ?x rdfs:label ?lab. ?item wdt:{prop} ?x.", 300)
+    except Exception as ex:
+        print("requête impossible :", key, ex)
+        continue
+    n, par_peintre = 0, {}
+    for b in rows:
+        if n >= PAR_CAT:
             break
         qid = b["item"]["value"].rsplit("/", 1)[-1]
-        if qid in seen or qid in EXCLURE:
+        if qid in EXCLURE or not b["itemLabel"]["value"] or b["itemLabel"]["value"] == qid:
             continue
-        seen.add(qid)
-        key = f"wd-{qid}"
-        if f"{OUT}/{key}.jpg" in old:
-            items.append(old[f"{OUT}/{key}.jpg"]); continue
-        try:
-            url = b["image"]["value"].replace("http://", "https://") + "?width=1800"
-            meta = {"t": b.get("itemLabel", {}).get("value", ""), "a": b.get("creatorLabel", {}).get("value", ""), "d": b.get("y", {}).get("value", ""), "src": "Wikimedia Commons"}
-            items.append(save(key, get(url, True), meta))
-            print("ok", key, meta["t"][:50])
-        except Exception as ex:
-            print("wikimedia ignoré", qid, ex)
-        time.sleep(.3)
-except Exception as ex:
-    print("Wikidata indisponible :", ex)
-
-# --- The Met : chefs-d'œuvre (« highlights ») de peinture, domaine public
-try:
-    ids = []
-    for dep in (11, 21, 6):  # peintures européennes, art moderne, art asiatique
-        r = get(f"https://collectionapi.metmuseum.org/public/collection/v1/search?isHighlight=true&hasImages=true&departmentId={dep}&q=painting")
-        ids += (r.get("objectIDs") or [])[:60]
-    for oid in ids:
-        if len(items) >= MAX:
-            break
-        key = f"met-{oid}"
-        if f"{OUT}/{key}.jpg" in old:
-            items.append(old[f"{OUT}/{key}.jpg"]); continue
-        try:
-            o = get(f"https://collectionapi.metmuseum.org/public/collection/v1/objects/{oid}")
-            if not o.get("isPublicDomain") or not o.get("primaryImage") or o.get("classification") not in ("Paintings", "Painting", ""):
-                continue
-            meta = {"t": o.get("title", ""), "a": o.get("artistDisplayName", ""), "d": o.get("objectDate", ""), "src": "The Met"}
-            items.append(save(key, get(o["primaryImage"], True), meta))
-            print("ok", key, meta["t"][:50])
-        except Exception as ex:
-            print("met ignoré", oid, ex)
-        time.sleep(.1)
-except Exception as ex:
-    print("Met indisponible :", ex)
-
-# --- Art Institute of Chicago : œuvres mises en avant, domaine public
-try:
-    r = get("https://api.artic.edu/api/v1/artworks/search?query[bool][must][][term][is_public_domain]=true&query[bool][must][][term][is_boosted]=true&query[bool][must][][term][artwork_type_id]=1&fields=id,title,artist_title,date_display,image_id&limit=60")
-    for x in r.get("data", []):
-        if len(items) >= MAX or not x.get("image_id"):
+        cr = b.get("creator", {}).get("value", "")
+        if par_peintre.get(cr, 0) >= 4:  # pas plus de 4 tableaux du même peintre par catégorie
             continue
-        key = f"aic-{x['id']}"
-        if f"{OUT}/{key}.jpg" in old:
-            items.append(old[f"{OUT}/{key}.jpg"]); continue
+        if qid in items:
+            if key not in items[qid]["cats"]:
+                items[qid]["cats"].append(key); n += 1; par_peintre[cr] = par_peintre.get(cr, 0) + 1
+            continue
+        file = f"{OUT}/wd-{qid}.jpg"
         try:
-            data = get(f"https://www.artic.edu/iiif/2/{x['image_id']}/full/1686,/0/default.jpg", True)
-            items.append(save(key, data, {"t": x.get("title", ""), "a": x.get("artist_title") or "", "d": x.get("date_display") or "", "src": "Art Institute of Chicago"}))
-            print("ok", key, x.get("title", "")[:50])
+            if file in old and "bg" in old[file]:
+                it = {**old[file], "cats": [key]}
+            else:
+                meta = {"t": b["itemLabel"]["value"], "a": b.get("creatorLabel", {}).get("value", ""), "d": b.get("y", {}).get("value", ""), "src": "Wikimedia Commons"}
+                it = {**meta, **save(f"wd-{qid}", b["image"]["value"].replace("http://", "https://") + "?width=1600"), "cats": [key]}
+                done += 1
+                time.sleep(.25)
+            items[qid] = it; n += 1; par_peintre[cr] = par_peintre.get(cr, 0) + 1
         except Exception as ex:
-            print("aic ignoré", x["id"], ex)
-        time.sleep(.2)
-except Exception as ex:
-    print("AIC indisponible :", ex)
+            print("ignoré", key, qid, ex)
+    print(f"{key} : {n} œuvres")
 
-if len(items) < 6:
+L = list(items.values())
+if len(L) < 20:
     print("Trop peu d'œuvres récupérées, rien n'est changé.")
     sys.exit(0)
-json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "items": items}, open(f"{OUT}/oeuvres.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-keep = {x["img"] for x in items} | {x["th"] for x in items} | {f"{OUT}/oeuvres.json"}
+cats = [{"k": k, "n": n, "type": t, "nb": sum(1 for x in L if k in x["cats"])} for k, n, t, _, _ in CATS]
+json.dump({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "cats": [c for c in cats if c["nb"]], "items": L},
+          open(f"{OUT}/oeuvres.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+keep = {x["img"] for x in L} | {x["th"] for x in L} | {f"{OUT}/oeuvres.json"}
 for f in os.listdir(OUT):
     if f"{OUT}/{f}" not in keep:
         os.remove(f"{OUT}/{f}")
-print(len(items), "œuvres")
+print(len(L), "œuvres,", done, "nouvelles")
