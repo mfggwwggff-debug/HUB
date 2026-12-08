@@ -4,13 +4,13 @@ Sources : The Met (Open Access, CC0) et l'Art Institute of Chicago.
 Les images sont servies par GitHub Pages avec le hub, donc pas de blocage
 d'images distantes sur l'iPad, et ça marche même si un musée change d'adresse.
 """
-import io, json, os, sys, time, urllib.request
+import io, json, os, sys, time, urllib.parse, urllib.request
 
 from PIL import Image
 
 OUT = "oeuvres"
 MAX = int(os.environ.get("OEUVRES_MAX", "60"))
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"}
+UA = {"User-Agent": "HubMaison/1.0 (https://github.com/mfggwwggff-debug/HUB; hub mural perso) python-urllib", "Accept": "*/*"}
 os.makedirs(OUT, exist_ok=True)
 
 
@@ -43,6 +43,38 @@ except Exception:
     pass
 items = []
 
+# --- Wikidata / Wikimedia Commons : les tableaux les plus connus (peintre mort avant 1930)
+try:
+    q = """SELECT ?item ?itemLabel ?creatorLabel ?image (YEAR(?date) AS ?y) ?links WHERE {
+  ?item wdt:P31 wd:Q3305213; wdt:P18 ?image; wdt:P170 ?creator; wikibase:sitelinks ?links.
+  FILTER(?links > 35)
+  ?creator wdt:P570 ?death. FILTER(YEAR(?death) < 1930)
+  OPTIONAL { ?item wdt:P571 ?date }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr,en". }
+} ORDER BY DESC(?links) LIMIT 150"""
+    r = get("https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q))
+    seen = set()
+    for b in r["results"]["bindings"]:
+        if len(items) >= MAX:
+            break
+        qid = b["item"]["value"].rsplit("/", 1)[-1]
+        if qid in seen:
+            continue
+        seen.add(qid)
+        key = f"wd-{qid}"
+        if f"{OUT}/{key}.jpg" in old:
+            items.append(old[f"{OUT}/{key}.jpg"]); continue
+        try:
+            url = b["image"]["value"].replace("http://", "https://") + "?width=1800"
+            meta = {"t": b.get("itemLabel", {}).get("value", ""), "a": b.get("creatorLabel", {}).get("value", ""), "d": b.get("y", {}).get("value", ""), "src": "Wikimedia Commons"}
+            items.append(save(key, get(url, True), meta))
+            print("ok", key, meta["t"][:50])
+        except Exception as ex:
+            print("wikimedia ignoré", qid, ex)
+        time.sleep(.3)
+except Exception as ex:
+    print("Wikidata indisponible :", ex)
+
 # --- The Met : chefs-d'œuvre (« highlights ») de peinture, domaine public
 try:
     ids = []
@@ -50,7 +82,7 @@ try:
         r = get(f"https://collectionapi.metmuseum.org/public/collection/v1/search?isHighlight=true&hasImages=true&departmentId={dep}&q=painting")
         ids += (r.get("objectIDs") or [])[:60]
     for oid in ids:
-        if len(items) >= MAX * 2 // 3:
+        if len(items) >= MAX:
             break
         key = f"met-{oid}"
         if f"{OUT}/{key}.jpg" in old:
