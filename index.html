@@ -218,6 +218,14 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .live::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ok)}
 .live.off::before{background:var(--herodim)}
 .wwx{gap:14px}
+.wxmore{margin-top:auto;display:flex;flex-direction:column;gap:12px}
+.wadv{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:18px;background:var(--chip)}
+.wadv b{display:block;font-size:16px}.wadv span{display:block;font-size:13px;color:var(--dim);margin-top:2px}
+.wdays{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.wd{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border-radius:16px;background:var(--chip);font-size:14px}
+.wd small{font-size:12px;color:var(--acc);min-height:14px}
+@container (max-height:420px){.wdays{display:none}}
+@container (max-height:250px){.wxmore{display:none}}
 .hours{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;padding-top:12px;border-top:1px solid var(--line)}
 .hours div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px}
 .hours b{font-size:17px;font-weight:600}
@@ -254,7 +262,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .trside{display:flex;flex-direction:column;gap:16px;min-height:0}
 #tr-board{display:flex;flex-direction:column;gap:2px;padding:14px}
 #tr-board .dalert{margin-top:6px}
-.dhead,.drow{display:grid;grid-template-columns:76px minmax(0,1fr) 250px;align-items:center;gap:12px;padding:10px 12px}
+.dhead,.drow{display:grid;grid-template-columns:76px minmax(0,1fr) 284px;align-items:center;gap:12px;padding:10px 12px}
 .dhead{font-size:12px;font-weight:700;letter-spacing:.06em;color:var(--dim);padding-top:2px;padding-bottom:4px}
 .drow{border-radius:18px;cursor:pointer;transition:background .25s}
 .drow:active{background:var(--chip)}
@@ -263,8 +271,16 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .drow .dn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .drow .dsub{font-size:12px;color:var(--dim);font-weight:600;margin-top:2px}
 .drow .tag{font-size:10px;font-weight:800;letter-spacing:.04em;color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent);padding:3px 8px;border-radius:999px;flex:none}
-.dts{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:6px;align-items:baseline;justify-items:end}
-.dts>span{display:inline-flex;align-items:baseline;gap:4px;white-space:nowrap}
+.dts{display:grid;grid-template-columns:repeat(3,92px);gap:4px;align-items:baseline}
+.dts>span{display:grid;grid-template-columns:minmax(0,1fr) 32px;align-items:baseline;column-gap:4px;white-space:nowrap}
+.dts>span>b{justify-self:end}.dts>span>.dly{justify-self:start}
+.dts.dh{font-size:12px;letter-spacing:.06em}.dts.dh b{font-weight:700}
+.drow>.tlv{justify-self:start}
+.dlast{display:flex;flex-direction:column;gap:2px;padding:16px 18px}
+.dlast .k{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--dim);margin-bottom:6px}
+.dlast .r{display:flex;align-items:center;gap:10px;padding:7px 0;border-top:1px solid var(--line);font-size:14px}
+.dlast .r span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+.dlast .r b{font-size:15px}
 .dts .w0{font-size:24px;font-weight:800}
 .trsep{height:1px;background:rgba(255,255,255,.14);margin:10px 0 6px}
 .trkv{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:#c8d3e0}.trkv b{color:#fff;font-size:15px}
@@ -310,6 +326,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 /* perturbations */
 #pt-list{display:flex;flex-direction:column;gap:6px;padding:16px}
 #pt-list .k,.ptk{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--dim);margin:2px 6px 6px}
+#ac-top{position:sticky;top:0}
 .ptrow{display:flex;align-items:center;gap:14px;padding:12px;border-radius:18px;border:2px solid transparent;cursor:pointer;text-align:left;background:transparent;width:100%;transition:border-color .3s,background .3s}
 .ptrow.on{border-color:var(--acc);background:var(--chip2)}
 .ptrow b{display:block;font-size:15px;line-height:1.25}.ptrow small{display:block;font-size:12px;color:var(--dim);margin-top:2px}
@@ -337,15 +354,16 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .th .dot.done{background:var(--c);border-color:var(--c)}
 .th .dot.next{background:#fff;border:0;box-shadow:0 0 0 4px var(--c);transform:scale(1.15)}
 .th .dot.me{top:84px;width:32px;height:32px;margin-left:-16px;border:5px solid var(--c);background:#fff;box-shadow:0 0 0 10px color-mix(in srgb,var(--c) 14%,transparent)}
-.th .tail{position:absolute;top:96px;height:0;border-top:8px dotted color-mix(in srgb,var(--c) 55%,transparent)}
+.th .tail{position:absolute;top:96px;height:8px;background:radial-gradient(circle,color-mix(in srgb,var(--c) 55%,transparent) 3.5px,transparent 4px) 0 50%/16px 8px repeat-x}
 .th .dot.me.done{background:var(--c)}
 .th .halo{position:absolute;top:92px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--c);animation:thHalo 1.6s cubic-bezier(.2,.8,.3,1) infinite;pointer-events:none}
 @keyframes thHalo{from{transform:scale(1);opacity:.7}to{transform:scale(3);opacity:0}}
-.th .cut{position:absolute;top:96px;width:40px;margin-left:-20px;height:8px;display:flex;justify-content:center;gap:6px;background:var(--panelo,#fff)}
+.th .cut{position:absolute;top:96px;width:40px;margin-left:-20px;height:8px;display:flex;justify-content:center;gap:6px}
 .th .cut i{width:7px;height:7px;border-radius:50%;background:color-mix(in srgb,var(--c) 40%,transparent);margin-top:.5px}
 .th .cut.past i{background:var(--c)}
 .th .lab{position:absolute;top:122px;width:110px;margin-left:-55px;text-align:center;font-size:14px;font-weight:600;line-height:1.25;color:var(--dim)}
 .th .lab b{display:block;color:inherit;font-size:13px;margin-top:4px}
+.th .cor{display:flex;flex-wrap:wrap;justify-content:center;gap:3px;margin-top:6px}.th .cor img,.th .cor .badge{height:18px}.th .cor small{font-size:11px;align-self:center}
 .th .lab.me{color:var(--ink);font-weight:800;font-size:18px;top:126px}
 .th .lab.end{color:var(--ink);font-weight:700}
 .th .lab .mel{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--acc);border-radius:999px;padding:2px 8px;margin-bottom:4px}
@@ -382,7 +400,7 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 #ga-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-content:start;padding:4px}
 .gapp{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px;padding:22px 12px 14px;border-radius:var(--rad);background:var(--panel);border:1px solid var(--pbd);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:var(--shadow);cursor:pointer}
 .gapp .gico{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:36px;color:#fff;background:linear-gradient(150deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));box-shadow:0 8px 20px color-mix(in srgb,var(--acc) 35%,transparent);margin-bottom:6px}
-.gapp b{font-size:17px}.gapp .small{min-height:34px;line-height:1.3}
+.gapp b{font-size:17px}
 .gpin{position:absolute;top:12px;right:12px;width:38px;height:38px;border-radius:50%;border:0;padding:0;display:grid;place-items:center;font-size:17px;background:var(--chip);color:var(--dim);transition:background .3s,color .3s,transform .35s cubic-bezier(.34,1.56,.64,1)}
 .gpin.on{background:var(--acc);color:#fff;transform:rotate(-30deg)}
 .gpin:active{transform:scale(.85)}
@@ -482,7 +500,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
 <symbol id="i-loc" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
-<symbol id="i-walk" viewBox="0 0 24 24"><path d="M13 4a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M10 22l2-7 3 3v6M8 12l2-5 4 1 3 4M10 7l-3 3"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0Z"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0Z"/><path d="M16 17h4M4 13h4"/></symbol>
 <symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 11V5a2 2 0 0 1 4 0v6M13 10V8a2 2 0 0 1 4 0v4M9 11 7.5 9.5a2 2 0 0 0-3 2.6L8 17c1.2 1.8 3 3 5 3h1a5 5 0 0 0 5-5v-3"/></symbol>
 <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1Z"/></symbol>
@@ -525,7 +543,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
       </div>
       <div class="trpane" id="tr-departs">
         <div class="card scroll" id="tr-board"></div>
-        <div class="trside"><div class="hero trdark" id="tr-hero"></div><div class="trhint" id="tr-side"><svg class="i"><use href="#i-hand"/></svg><span>Touche une ligne pour la suivre en direct.</span></div></div>
+        <div class="trside"><div class="hero trdark" id="tr-hero"></div><div class="card dlast" id="tr-side"></div></div>
       </div>
       <div class="trpane" id="tr-ligne" hidden>
         <div class="ltbar" id="lt-bar"></div>
@@ -547,7 +565,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-art" data-v="art">
-      <div class="head" style="grid-column:1/-1"><h1 class="h1">Mode Art</h1><span class="small">Écran de veille quand personne n'est là</span><button class="btn pri" id="art-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer maintenant</button></div>
+      <div class="head" style="grid-column:1/-1"><h1 class="h1">Mode Art</h1><button class="btn pri" id="art-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer maintenant</button></div>
       <div class="scroll pg" style="grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:16px;align-items:start;min-height:0">
         <div style="display:flex;flex-direction:column;gap:16px"><div class="card set" id="art-cols"></div><div class="card set" id="art-lib"></div></div>
         <div style="display:flex;flex-direction:column;gap:16px"><div class="card set" id="art-style"></div></div>
@@ -569,16 +587,16 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-galerie" data-v="galerie">
-      <div class="head"><h1 class="h1">Galerie</h1><span class="small">Touche un module pour l'ouvrir · l'épingle l'ajoute à la barre</span></div>
+      <div class="head"><h1 class="h1">Galerie</h1></div>
       <div class="scroll pg" id="ga-list"></div>
     </section>
 
     <section class="view" id="v-rotation" data-v="rotation">
-      <div class="head"><h1 class="h1">Rotation et capteurs</h1><span class="small" id="ro-status"></span><button class="btn pri" id="ro-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer la rotation</button></div>
+      <div class="head"><h1 class="h1">Rotation et capteurs</h1><button class="btn pri" id="ro-go" style="margin-left:auto"><svg class="i"><use href="#i-play"/></svg>Lancer la rotation</button></div>
       <div class="scroll pg" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;min-height:0;align-items:start">
         <div class="card list" id="ro-list"></div>
         <div style="display:flex;flex-direction:column;gap:16px">
-          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div><div class="small">Pendant la rotation la barre de gauche disparaît. Un appui n'importe où l'arrête.</div></div>
+          <div class="card set"><label>Changer d'écran toutes les</label><div class="seg" id="ro-int"></div></div>
           <div class="card set" id="ro-idle"></div>
           <div class="card set" id="ro-sensors"></div>
         </div>
@@ -613,7 +631,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.2 · 8 déc. 2026";
+const VERSION = "V2.3 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -868,7 +886,7 @@ const liveIc = (on, s = 18) => `<svg class="lvi${on ? "" : " off"}" viewBox="0 0
 const lateOf = (b) => (b && b.live ? Math.round(b.late) : 0);
 const lateCls = (b) => { const d = lateOf(b); return d >= 1 ? "lateC" : d <= -1 ? "earlyC" : ""; };
 const lateTag = (b) => { const d = lateOf(b); return d >= 1 ? `<span class="dly late" title="${d} min de retard">+${d}</span>` : d <= -1 ? `<span class="dly early" title="${-d} min d'avance">−${-d}</span>` : ""; };
-function waitHTML(b, cls = "") { const w = b.wait; const txt = w < 0.75 ? "<small>à quai</small>" : w < 59.5 ? `${Math.max(1, Math.floor(w))}<small> min</small>` : hm(b.t); return `<span class="${cls}"><b class="wt ${lateCls(b)}" style="font-weight:inherit">${txt}</b>${lateTag(b)}</span>`; }
+function waitHTML(b, cls = "") { const w = b.wait; const txt = w < 0.75 ? "<small>à quai</small>" : w < 59.5 ? `${Math.max(1, Math.floor(w))}<small> min</small>` : hm(b.t % 1440); return `<span class="${cls}"><b class="wt ${lateCls(b)}" style="font-weight:inherit">${txt}</b>${lateTag(b) || "<i></i>"}</span>`; }
 // Passages à un arrêt (minutes depuis minuit du jour), filtrés par ligne et destination
 function nextBuses(stopName, line, head, n = 5) {
   if (!net) return [];
@@ -1086,17 +1104,34 @@ document.addEventListener("click", (e) => {
 let WX = null;
 async function loadWx() {
   try {
-    const u = "https://api.open-meteo.com/v1/forecast?latitude=49.2583&longitude=4.0317&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,precipitation_probability,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max&forecast_days=7&timezone=Europe%2FParis";
+    const u = "https://api.open-meteo.com/v1/forecast?latitude=49.2583&longitude=4.0317&current=temperature_2m,apparent_temperature,weather_code,is_day,wind_speed_10m,relative_humidity_2m&hourly=temperature_2m,apparent_temperature,precipitation_probability,weather_code,is_day,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,sunrise,sunset,precipitation_probability_max,precipitation_sum,wind_speed_10m_max,uv_index_max&forecast_days=7&timezone=Europe%2FParis";
     WX = await (await fetch(u)).json(); WX.at = Date.now();
   } catch (e) {}
   if (["accueil", "meteo"].includes(VIEW)) render(VIEW);
 }
 function hourIdx() { if (!WX) return 0; const p = paris(); const key = `${p.iso}T${pad(p.h)}:00`; const i = WX.hourly.time.indexOf(key); return i < 0 ? 0 : i; }
+// conseil vestimentaire pour les 12 prochaines heures
+function wxAdvice() {
+  if (!WX || !WX.hourly) return null;
+  const h = WX.hourly, i0 = hourIdx(), I = []; for (let i = i0; i < i0 + 12 && i < h.time.length; i++) I.push(i);
+  const feel = Math.min(...I.map((i) => (h.apparent_temperature || h.temperature_2m)[i])), rain = Math.max(...I.map((i) => h.precipitation_probability[i] || 0));
+  const wind = Math.max(...I.map((i) => (h.wind_speed_10m || [])[i] || 0)), snow = I.some((i) => [71, 73, 75, 77, 85, 86].includes(h.weather_code[i]));
+  const uv = WX.daily && WX.daily.uv_index_max ? WX.daily.uv_index_max[0] : 0;
+  const base = feel <= 0 ? ["Manteau chaud, bonnet et gants", "therm"] : feel <= 7 ? ["Manteau et écharpe", "therm"] : feel <= 13 ? ["Veste chaude", "therm"] : feel <= 18 ? ["Veste légère ou pull", "therm"] : feel <= 24 ? ["T-shirt et une petite laine", "sun"] : ["Tenue légère et casquette", "sun"];
+  const plus = [];
+  if (snow) plus.push(["Chaussures qui accrochent", "flake"]);
+  if (rain >= 50) plus.push(["Parapluie", "drop"]); else if (rain >= 30) plus.push(["Parapluie au cas où", "drop"]);
+  if (wind >= 40) plus.push(["Coupe-vent", "wind"]);
+  if (uv >= 6) plus.push(["Lunettes et crème solaire", "sun"]);
+  return { main: base, plus, feel: Math.round(feel), rain, wind: Math.round(wind) };
+}
 function wxCard() {
   if (!WX || !WX.current) return `<div class="dim">Météo en chargement…</div>`;
   const c = WX.current, [n, col] = wxIcon(c.weather_code, c.is_day), h = WX.hourly, i0 = hourIdx();
   const hrs = [2, 4, 6, 8].map((d) => i0 + d).filter((i) => h.time[i]).map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i]; return `<div><span class="dim">${+h.time[i].slice(11, 13)} h</span>${ic(hn, `font-size:26px;color:${hc || "inherit"}`)}<b>${Math.round(h.temperature_2m[i])}°</b><span style="font-size:13px;color:var(--acc);min-height:17px">${pr >= 30 ? pr + " %" : ""}</span></div>`; }).join("");
-  return `<div class="row" style="gap:16px">${ic(n, `font-size:60px;stroke-width:1.4;color:${col || "inherit"}`)}<span class="big" style="font-size:58px" data-roll="temp">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:19px;font-weight:600">${esc(WMO[c.weather_code] || "")}</div><div class="dim">ressenti ${Math.round(c.apparent_temperature)}°</div></div></div><div class="hours">${hrs}</div>`;
+  return `<div class="row" style="gap:16px">${ic(n, `font-size:60px;stroke-width:1.4;color:${col || "inherit"}`)}<span class="big" style="font-size:58px" data-roll="temp">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:19px;font-weight:600">${esc(WMO[c.weather_code] || "")}</div><div class="dim">ressenti ${Math.round(c.apparent_temperature)}°</div></div></div><div class="hours">${hrs}</div>${(() => { const a = wxAdvice(), d = WX.daily; if (!a || !d) return "";
+    const days = [1, 2, 3].filter((k) => d.time[k]).map((k) => { const [dn, dc] = wxIcon(d.weather_code[k], 1); return `<div class="wd"><b>${JOURS[new Date(d.time[k] + "T12:00:00Z").getUTCDay()].slice(0, 3)}.</b>${ic(dn, `font-size:22px;color:${dc || "inherit"}`)}<span>${Math.round(d.temperature_2m_min[k])}° / <b>${Math.round(d.temperature_2m_max[k])}°</b></span>${d.precipitation_probability_max[k] >= 40 ? `<small>${d.precipitation_probability_max[k]} %</small>` : "<small></small>"}</div>`; }).join("");
+    return `<div class="wxmore"><div class="wadv">${ic(a.main[1], "font-size:22px;color:var(--acc)")}<div><b>${esc(a.main[0])}</b>${a.plus.length ? `<span>${a.plus.map((x) => esc(x[0])).join(" · ")}</span>` : ""}</div></div><div class="wdays">${days}</div></div>`; })()}`;
 }
 function renderMeteo() {
   if (!WX || !WX.current) { $("#mt-now").innerHTML = `<div class="dim">Météo indisponible pour l'instant.</div>`; return; }
@@ -1106,13 +1141,16 @@ function renderMeteo() {
     <div class="row" style="gap:20px;margin-top:12px">${ic(n, `font-size:84px;stroke-width:1.4;color:${col || "var(--acc)"}`)}<span class="big" style="font-size:104px">${Math.round(c.temperature_2m)}°</span><div><div style="font-size:22px;font-weight:700">${esc(WMO[c.weather_code] || "")}</div><div class="dim">min ${Math.round(d.temperature_2m_min[0])}° · max ${Math.round(d.temperature_2m_max[0])}°</div></div></div>
     <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:16px">${det.map(([i, l, v]) => `<div style="border-radius:18px;background:var(--chip);padding:10px 12px">${ic(i, "font-size:20px;color:var(--acc)")}<div class="small" style="margin-top:4px">${l}</div><b style="font-size:17px">${v}</b></div>`).join("")}</div>`;
   const lo = Math.min(...d.temperature_2m_min), hi = Math.max(...d.temperature_2m_max), sp = Math.max(1, hi - lo);
-  $("#mt-days").innerHTML = `<div style="font-size:19px;font-weight:700">7 jours</div>` + d.time.map((t, i) => { const [dn, dc] = wxIcon(d.weather_code[i], 1); const a = d.temperature_2m_min[i], b = d.temperature_2m_max[i]; return `<div style="display:grid;grid-template-columns:48px 30px 34px minmax(0,1fr) 34px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)"><b>${i ? JOURS[new Date(t + "T12:00:00Z").getUTCDay()].slice(0, 3) : "Auj."}</b>${ic(dn, `font-size:24px;color:${dc || "inherit"}`)}<span class="dim" style="text-align:right">${Math.round(a)}°</span><span class="bar"><span style="left:${(a - lo) / sp * 100}%;width:${Math.max(4, (b - a) / sp * 100)}%;background:linear-gradient(90deg,${tcol(a)},${tcol((a + b) / 2)},${tcol(b)})"></span></span><b>${Math.round(b)}°</b></div>`; }).join("");
+  const A = wxAdvice(), tday = [["drop", "Pluie aujourd'hui", (d.precipitation_sum ? d.precipitation_sum[0].toFixed(1).replace(".", ",") : "—") + " mm"], ["wind", "Vent max", (d.wind_speed_10m_max ? Math.round(d.wind_speed_10m_max[0]) : "—") + " km/h"], ["sun", "Indice UV", d.uv_index_max ? Math.round(d.uv_index_max[0]) : "—"], ["sun", "Lever · coucher", d.sunrise[0].slice(11, 16) + " · " + d.sunset[0].slice(11, 16)]];
+  const extra = `<div style="font-size:19px;font-weight:700;margin-top:18px">Conseil vestimentaire</div>${A ? `<div class="wadv" style="margin-top:8px">${ic(A.main[1], "font-size:26px;color:var(--acc)")}<div><b style="font-size:18px">${esc(A.main[0])}</b><span>Ressenti jusqu'à ${A.feel}° dans les 12 h${A.plus.length ? " · " + A.plus.map((x) => esc(x[0])).join(" · ") : ""}</span></div></div>` : ""}
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px">${tday.map(([i, l, v]) => `<div style="border-radius:18px;background:var(--chip);padding:10px 12px">${ic(i, "font-size:18px;color:var(--acc)")}<div class="small" style="margin-top:4px">${l}</div><b style="font-size:17px">${v}</b></div>`).join("")}</div>`;
+  $("#mt-days").innerHTML = `<div style="font-size:19px;font-weight:700">7 jours</div>` + d.time.map((t, i) => { const [dn, dc] = wxIcon(d.weather_code[i], 1); const a = d.temperature_2m_min[i], b = d.temperature_2m_max[i]; return `<div style="display:grid;grid-template-columns:48px 30px 34px minmax(0,1fr) 34px;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)"><b>${i ? JOURS[new Date(t + "T12:00:00Z").getUTCDay()].slice(0, 3) : "Auj."}</b>${ic(dn, `font-size:24px;color:${dc || "inherit"}`)}<span class="dim" style="text-align:right">${Math.round(a)}°</span><span class="bar"><span style="left:${(a - lo) / sp * 100}%;width:${Math.max(4, (b - a) / sp * 100)}%;background:linear-gradient(90deg,${tcol(a)},${tcol((a + b) / 2)},${tcol(b)})"></span></span><b>${Math.round(b)}°</b></div>`; }).join("") + extra;
   const h = WX.hourly, i0 = hourIdx();
   const cols = Array.from({ length: 10 }, (_, k) => i0 + 1 + k).filter((i) => h.time[i]);
   const T = cols.map((i) => h.temperature_2m[i]), tl = Math.min(...T), th = Math.max(...T), ts = Math.max(2, th - tl), nc = cols.length;
   const pts = T.map((t, k) => [(k + .5) / nc * 100, 78 - (t - tl) / ts * 56]);
   const path = pts.map((p, k) => (k ? "L" : "M") + p[0].toFixed(2) + " " + p[1].toFixed(2)).join(" ");
-  $("#mt-hours").innerHTML = `<div class="row" style="justify-content:space-between"><b style="font-size:19px">Prochaines heures</b><span class="small">température et risque de pluie</span></div>
+  $("#mt-hours").innerHTML = `<div class="row" style="justify-content:space-between"><b style="font-size:19px">Prochaines heures</b></div>
     <div style="flex:1;position:relative;min-height:90px;margin-top:6px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="${path} L${pts[nc - 1][0]} 100 L${pts[0][0]} 100 Z" fill="var(--acc)" opacity=".1"/><defs><linearGradient id="tgr" x1="0" x2="1" y1="0" y2="0">${pts.map((p, k) => `<stop offset="${p[0]}%" stop-color="${tcol(T[k])}"/>`).join("")}</linearGradient></defs><path d="${path}" fill="none" stroke="url(#tgr)" stroke-width="3.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-linecap="round"/></svg>
     ${pts.map((p, k) => `<span style="position:absolute;left:${p[0]}%;top:${p[1]}%;width:10px;height:10px;margin:-5px 0 0 -5px;border-radius:50%;background:${tcol(T[k])};box-shadow:0 0 0 3px var(--panel)"></span><b style="position:absolute;left:${p[0]}%;top:${p[1]}%;transform:translate(-50%,-150%);font-size:16px">${Math.round(T[k])}°</b>`).join("")}</div>
     <div style="display:grid;grid-template-columns:repeat(${nc},minmax(0,1fr));gap:6px;align-items:end;margin-top:8px">${cols.map((i) => { const [hn, hc] = wxIcon(h.weather_code[i], h.is_day[i]); const pr = h.precipitation_probability[i] || 0; return `<div style="display:flex;flex-direction:column;align-items:center;gap:5px">${ic(hn, `font-size:22px;color:${hc || "inherit"}`)}<span style="width:18px;height:${Math.round(pr / 100 * 40 + 4)}px;border-radius:6px;background:var(--acc);opacity:${pr >= 50 ? 1 : .35}"></span><span style="font-size:13px;color:var(--acc);font-weight:600">${pr}%</span><span class="small">${+h.time[i].slice(11, 13)} h</span></div>`; }).join("")}</div>`;
@@ -1161,18 +1199,21 @@ function renderTransports() {
   if (tab === "departs") renderDeparts(); else if (tab === "perturb") renderPerturb(); else renderLigne(!$("#lt-bar").children.length);
 }
 function renderDeparts() {
-  const all = stopDeps(C.stop, 1600), groups = new Map();
+  const all = stopDeps(C.stop, 1600).filter((r) => r.t < 27 * 60), groups = new Map();
   lineDirsAt(C.stop).forEach((g) => groups.set(g.line + "|" + norm(g.head), { line: g.line, head: g.head, list: [] }));
   all.forEach((r) => { const k = r.line + "|" + norm(r.head); if (!groups.has(k)) groups.set(k, { line: r.line, head: r.head, list: [] }); groups.get(k).list.push(r); });
   const G = [...groups.values()].sort((a, b) => (a.list[0] ? a.list[0].t : 1e9) - (b.list[0] ? b.list[0].t : 1e9));
   const mine = (g) => g.line === C.line && norm(g.head) === norm(C.head);
   const iso = paris().iso, seen = new Set(), A = [];
   G.forEach((g) => trafficFor(g.line).filter((x) => tfActive(x, iso) && !(x.c && x.c.nat === "info")).forEach((x) => { if (!seen.has(x.id || x.t)) { seen.add(x.id || x.t); A.push([g.line, x]); } }));
-  $("#tr-board").innerHTML = `<div class="dhead"><span>LIGNE</span><span>DIRECTION</span><span class="dts" style="font-size:12px"><span>PROCHAIN</span><span>PUIS</span><span></span></span></div>`
+  $("#tr-board").innerHTML = `<div class="dhead"><span>LIGNE</span><span>DIRECTION</span><span class="dts dh"><span><b>1ER</b><i></i></span><span><b>2E</b><i></i></span><span><b>3E</b><i></i></span></span></div>`
     + G.map((g) => { const L = g.list.filter((r) => r.wait < 240);
       return `<div class="drow press${mine(g) ? " mine" : ""}${L.length ? "" : " none"}" data-lt="${esc(g.line)}|${esc(g.head)}">${badgeLv(g.line, 34)}<div class="dn">${ic("arrow", "font-size:16px;color:var(--dim)")}<span>${esc(g.head)}</span></div>
-        <div class="dts">${L.length ? [0, 1, 2].map((i) => L[i] ? waitHTML(L[i], i ? "w1" : "w0") : `<span class="w1">—</span>`).join("") : `<span class="w1" style="grid-column:1/-1">—</span>`}</div></div>`; }).join("")
+        <div class="dts">${L.length ? [0, 1, 2].map((i) => L[i] ? waitHTML(L[i], i ? "w1" : "w0") : `<span class="w1"><b>—</b><i></i></span>`).join("") : `<span class="w1"><b>—</b><i></i></span>`}</div></div>`; }).join("")
     + `<div style="margin-top:auto"></div>` + A.slice(0, 2).map(([l, x]) => `<div class="dalert" data-ptgo="${esc(x.id || "")}">${badgeLv(l, 22)}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.t)}</span>${ic("arrow", "margin-left:auto;font-size:16px")}</div>`).join("");
+  // derniers départs de chaque sens
+  const lastRows = G.map((g) => ({ g, l: g.list[g.list.length - 1] })).filter((x) => x.l).sort((a, b) => a.l.t - b.l.t);
+  $("#tr-side").innerHTML = `<div class="k">DERNIERS DÉPARTS</div>` + (lastRows.map(({ g, l }) => `<div class="r">${lineBadge(g.line, 24)}<span>${esc(g.head)}</span><b>${hm(l.t % 1440)}</b></div>`).join("") || `<div class="small">Plus de départ aujourd'hui.</div>`);
   // mon trajet, carte sombre
   const my = all.filter((r) => r.line === C.line && norm(r.head) === norm(C.head)), f = my[0], last = my[my.length - 1];
   if (!f) { $("#tr-hero").innerHTML = `<div class="row">${badgeLv(C.line, 34)}<b style="font-size:18px">${esc(C.head)}</b></div><div class="dim" style="margin-top:12px">Plus de passage aujourd'hui.</div>`; return; }
@@ -1252,7 +1293,7 @@ function renderPerturb() {
   $("#pt-list").innerHTML = `<div class="k">MES LIGNES · ${esc(C.stop.toUpperCase())}</div>` + rows.map((r) => r.ok
     ? `<div class="ptrow">${badgeLv(r.l, 30)}<span class="ok">${ic("check")}Trafic normal</span></div>`
     : `<button class="ptrow${(r.x.id || r.x.t) === PT.sel ? " on" : ""}${r.soon ? " soon" : ""}" data-pt="${esc(r.x.id || r.x.t)}">${badgeLv(r.l, 30)}<span style="flex:1;min-width:0"><b>${esc(itemShort(r.x))}</b><small>${r.soon ? "à partir du " + dShort(r.x.start) : r.x.end ? "jusqu'au " + dShort(r.x.end) : "en cours"}</small></span>${ic("chev", "color:var(--dim)")}</button>`).join("")
-    + `<div class="small" style="margin-top:auto;padding:6px">Les lignes de ton arrêt. Les travaux annoncés mais pas encore commencés apparaissent en gris.</div>`;
+;
   const R = items.find((r) => (r.x.id || r.x.t) === PT.sel);
   if (!R) { $("#pt-detail").innerHTML = `<div class="ptok" style="background:color-mix(in srgb,#16a34a 14%,transparent);color:#15803d">${ic("check")}Rien à signaler sur les lignes de ${esc(C.stop)}.</div>`; return; }
   const x = R.x, n = R.soon ? 4 : R.n, col = ["", "#c99400", "#e8590c", "#e03131", "#8b9099"][n];
@@ -1267,12 +1308,17 @@ function renderPerturb() {
   } else if (x.p) dates = `<div class="row" style="gap:8px">${ic("cal")}${esc(x.p)}</div>`;
   $("#pt-detail").innerHTML = `<div class="row" style="gap:14px">${badgeLv(R.l, 44)}<span class="ptcat" style="background:color-mix(in srgb,${col} 20%,transparent);color:color-mix(in srgb,${col} 70%,#000)">${cat}</span><span class="small" style="margin-left:auto">${dirs.size > 1 ? "les deux sens" : dirs.size ? "vers " + esc([...dirs][0]) : ""}</span></div>
     <h2 class="ptt">${esc(x.t)}</h2>${dates}${bar}
-    <div class="ptok" style="${touched ? "background:color-mix(in srgb,#e8590c 14%,transparent);color:#b4400b" : "background:color-mix(in srgb,#16a34a 14%,transparent);color:#15803d"}">${ic(touched ? "alert" : "check")}${touched ? `Ton arrêt ${esc(C.stop)} est touché.` : `Ton arrêt ${esc(C.stop)} n'est pas touché.`}</div>
+    <div class="ptok" style="${touched ? "background:color-mix(in srgb,#e8590c 14%,transparent);color:#b4400b" : "background:color-mix(in srgb,#16a34a 14%,transparent);color:#15803d"}">${ic(touched ? "alert" : "check")}${touched ? "Votre arrêt habituel est impacté" : "Votre arrêt habituel non impacté"}</div>
     ${S.length ? `<div class="ptk" style="margin:6px 0 0">ARRÊTS TOUCHÉS</div>` + S.map((g) => `<div class="ptst"><b>${esc(g.name || "")}</b><span class="tg${/non/i.test(g.tag) ? " na" : ""}">${esc(g.tag)}</span><div class="dt">${stopDetail(g)}</div></div>`).join("") : x.p ? `<p class="dim" style="margin:0">${esc(x.p)}</p>` : ""}`;
 }
 
 // ---- ligne en direct : 5 arrêts avant le mien, les 2 suivants, le bus qui arrive ----
 const LT = { key: "", el: null };
+// lignes en correspondance à un arrêt (les autres lignes qui le desservent)
+function corresp(q, line) {
+  try { const L = [...new Set([...stopLineDirs(net, net.Q[q][0]).values()].map((g) => net.R[g.r].s))].filter((x) => x !== line).sort((a, b) => a.localeCompare(b, "fr", { numeric: true }));
+    return L.length ? `<div class="cor">${L.slice(0, 4).map((x) => lineBadge(x, 18)).join("")}${L.length > 4 ? `<small>+${L.length - 4}</small>` : ""}</div>` : ""; } catch (e) { return ""; }
+}
 function tripAt(r, t) {
   const p = net.pats[r.pat], dk = r.off === 0 ? r.day : r.day - 1, [A, D] = arr(net, p, dk), o = r.k * p.nS, off = r.off;
   const at = (i) => A[o + i] + off, dp = (i) => D[o + i] + off, sc = (i) => p.A[o + i] + off;
@@ -1307,22 +1353,23 @@ function renderLigne(full) {
     <div class="busmin"><span class="big ${lateCls(b)}" style="font-size:88px">${wait < .75 ? "0" : Math.max(1, Math.floor(wait))}</span><small>min</small>${lateTag(b)}</div>
     <div class="dim" style="font-size:15px">${T.atStop && T.i === m ? "Le bus est à l'arrêt" : "Passage " + hm(T.dp(m) % 1440)}</div>`;
   const left = Math.max(0, m - Math.max(0, T.next)), dur = Math.round(T.at(nS - 1) - T.dp(m));
-  $("#lt-info").innerHTML = `<div><div class="k">ARRIVÉE AU TERMINUS</div><b>${hm(T.at(nS - 1) % 1440)}</b><div class="small">${esc(qStop(p.stops[nS - 1]))}</div></div>
+  const dl = lateOf(b);
+  $("#lt-info").innerHTML = `<div><div class="k">RETARD / AVANCE</div><b class="${dl >= 1 ? "lateC" : dl <= -1 ? "earlyC" : ""}" style="${r.live && !dl ? "color:#15803d" : ""}">${!r.live ? "—" : dl >= 1 ? "+" + dl + " min" : dl <= -1 ? "−" + -dl + " min" : "À l'heure"}</b><div class="small">${!r.live ? "horaires théoriques" : dl >= 1 ? "en retard" : dl <= -1 ? "en avance" : "selon le temps réel"}</div></div>
     <div><div class="k">LE BUS EST À</div><b>${T.state === "before" ? "—" : left === 0 ? "ton arrêt" : left + " arrêt" + (left > 1 ? "s" : "")}</b><div class="small">${T.state === "before" ? "pas encore parti" : "de " + esc(C.stop)}</div></div>
-    <div><div class="k">BUS SUIVANTS</div><b>${next.map((x) => `<span class="${lateCls(x)}">${Math.max(1, Math.floor(x.t - t))} min</span>`).join(" · ") || "—"}</b><div class="small">${next[0] && next[0].live ? "temps réel" : "horaires théoriques"}</div></div>`;
+    <div><div class="k">BUS SUIVANTS</div><b style="display:flex;align-items:center;gap:5px;font-size:24px">${next.map((x) => `<span class="${lateCls(x)}" style="white-space:nowrap;flex:none">${Math.max(1, Math.floor(x.t - t))} min</span>${liveIc(x.live, 16)}`).join('<span style="width:6px"></span>') || "—"}</b><div class="small">${next[0] && next[0].live ? "temps réel" : "horaires théoriques"}</div></div>`;
   // thermomètre : construit une fois par bus suivi, puis seulement mis à jour (le bus glisse)
   if (LT.key !== key || full || !$("#lt-th .th")) {
     const switched = LT.key && LT.key !== key; LT.key = key;
     const stops = []; for (let i = w0; i <= w1; i++) stops.push(i);
-    $("#lt-th").innerHTML = `<div class="ptk" style="margin:0 6px">LES ARRÊTS AVANT LE TIEN${cutL ? " · " + w0 + " arrêts plus tôt depuis " + esc(qStop(p.stops[0])) : ""}</div>
-      <div class="th" style="--c:${col}"><i class="bg" style="right:auto;width:${z}%"></i><i class="fg"></i><span class="tail" style="left:${z + 3}%;width:${97 - z - 3}%"></span>${cutL ? `<span class="cut past" style="left:${a - 4}%"><i></i><i></i><i></i></span>` : ""}${cutR ? `<span class="cut" style="left:${z + 3.5}%"><i></i><i></i><i></i></span>` : ""}
-      ${stops.map((i, j) => `<span class="dot${i === m ? " me" : ""}" data-i="${i}" style="left:${X(j)}%"></span><div class="lab${i === m ? " me" : ""}${i === w1 && !cutR ? " end" : ""}" data-i="${i}" style="left:${X(j)}%">${esc(qStop(p.stops[i]))}<b></b></div>`).join("")}
+    $("#lt-th").innerHTML = `
+      <div class="th" style="--c:${col}"><i class="bg" style="left:${cutL ? a : 0}%;right:auto;width:${z - (cutL ? a : 0)}%"></i><i class="fg" style="left:${cutL ? a : 0}%"></i><span class="tail" style="left:${z + 3}%;width:${97 - z - 3}%"></span>${cutL ? `<span class="cut past" style="left:${a - 4}%"><i></i><i></i><i></i></span>` : ""}${cutR ? `<span class="cut" style="left:${z + 3.5}%"><i></i><i></i><i></i></span>` : ""}
+      ${stops.map((i, j) => `<span class="dot${i === m ? " me" : ""}" data-i="${i}" style="left:${X(j)}%"></span><div class="lab${i === m ? " me" : ""}${i === w1 && !cutR ? " end" : ""}" data-i="${i}" style="left:${X(j)}%">${esc(qStop(p.stops[i]))}<b></b>${corresp(p.stops[i], r.line)}</div>`).join("")}
       <span class="halo" hidden></span><span class="chev" hidden><span>${'<svg viewBox="0 0 16 10"><path d="M5 1.5 9 5 5 8.5"/></svg>'.repeat(40)}</span></span>
       <div class="bus"><div class="bb"><span class="bi">${ic("bus")}</span><span class="bt"></span>${liveIc(r.live, 18)}</div><i class="tip"></i></div></div>`;
     if (switched && MO) { const th = $("#lt-th .th"); MO.animate(th, { opacity: [0, 1], transform: ["translateX(60px)", "translateX(0px)"] }, { type: "spring", stiffness: 180, damping: 22 }); toast("Bus suivant · " + r.line + " " + hm(T.dp(m) % 1440), "bus"); }
   }
   const th = $("#lt-th .th"), bx = posX(T.pos), moving = T.state === "run" && !T.atStop;
-  th.querySelector(".fg").style.width = Math.max(0, bx) + "%";
+  th.querySelector(".fg").style.width = Math.max(0, bx - (cutL ? a : 0)) + "%";
   if (th.querySelector(".cut")) th.querySelector(".cut").classList.toggle("past", T.pos >= w0 - .5);
   th.querySelectorAll(".dot").forEach((d) => { const i = +d.dataset.i; d.classList.toggle("done", T.state !== "before" && i < T.next || (T.atStop && i === T.i)); d.classList.toggle("next", i === T.next && T.state !== "before" && !(T.atStop && i === T.i)); });
   th.querySelectorAll(".lab").forEach((l) => { const i = +l.dataset.i, sb = l.querySelector("b"), past = T.state !== "before" && i < T.next, dd = r.live ? Math.round(T.at(i) - T.sc(i)) : 0;
@@ -1383,7 +1430,7 @@ function renderGalerie() {
   if ($("#ga-list").dataset.ok) { document.querySelectorAll("#ga-list [data-pin]").forEach((b) => b.classList.toggle("on", C.pinned.includes(b.dataset.pin))); document.querySelectorAll("#ga-list [data-rot]").forEach((b) => b.classList.toggle("on", C.rot.includes(b.dataset.rot))); return; }
   $("#ga-list").dataset.ok = 1;
   $("#ga-list").innerHTML = list.map((k) => { const m = MODS[k], pin = C.pinned.includes(k), rot = C.rot.includes(k);
-    return `<div class="gapp press" data-gopen="${k}"><span class="gico">${ic(m.i)}</span><b>${esc(m.n)}</b><span class="small">${esc(m.d)}</span><button class="gpin${pin ? " on" : ""}" data-pin="${k}" aria-label="Épingler ${esc(m.n)} dans la barre">${ic("pin")}</button></div>`; }).join("");
+    return `<div class="gapp press" data-gopen="${k}"><span class="gico">${ic(m.i)}</span><b>${esc(m.n)}</b><button class="gpin${pin ? " on" : ""}" data-pin="${k}" aria-label="Épingler ${esc(m.n)} dans la barre">${ic("pin")}</button></div>`; }).join("");
 }
 $("#ga-list").addEventListener("click", (e) => {
   const p = e.target.closest("[data-pin]"), r = e.target.closest("[data-rot]"), a = null;
@@ -1404,18 +1451,16 @@ async function photoAll() { try { const db = await idb(); return await new Promi
 /* ================= rotation et capteurs ================= */
 function renderRotation() {
   const all = ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"];
-  $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div><b>${esc(MODS[k].n)}</b><div class="small">${esc(MODS[k].d)}</div></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
+  $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div style="align-self:center"><b>${esc(MODS[k].n)}</b></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
   $("#ro-int").innerHTML = [15, 30, 60, 300].map((s) => `<button data-int="${s}" class="${C.rotSec === s ? "on" : ""}">${s < 60 ? s + " s" : s / 60 + " min"}</button>`).join("");
   const segI = (k, opts, f) => `<div class="seg">${opts.map((m) => `<button data-${k}="${m}" class="${C[f] === m ? "on" : ""}">${m ? (m < 60 ? m + " min" : m / 60 + " h") : "Jamais"}</button>`).join("")}</div>`;
   const tot = (C.rotAfter && C.rot.length ? C.rotAfter : 0) + C.idle;
-  $("#ro-idle").innerHTML = `<label>Sans activité</label><div class="small">Personne ne touche l'écran${C.cam ? " ni ne bouge devant" : ""}.</div>
+  $("#ro-idle").innerHTML = `<label>Sans activité</label>
     <div class="row"><span style="flex:1;font-weight:600">Rotation après</span></div>${segI("rafter", [0, 1, 2, 5, 10], "rotAfter")}
     <div class="row"><span style="flex:1;font-weight:600">${C.rotAfter ? "Puis veille après" : "Veille après"}</span></div>${segI("idle", [0, 2, 5, 10, 30], "idle")}
-    <div class="row"><span style="flex:1;font-weight:600">Dans le noir, sans mouvement</span></div><div class="seg">${[["nuit", "Mode nuit"], ["off", "Écran noir"], ["rien", "Rien"]].map(([v, l]) => `<button data-darkm="${v}" class="${C.dark === v ? "on" : ""}">${l}</button>`).join("")}</div>
-    <div class="small">${C.rotAfter && C.rot.length ? `Rotation à ${C.rotAfter} min` : "Pas de rotation"}${C.idle ? `, veille à ${tot} min` : ", pas de veille"}${C.dark !== "rien" ? (C.cam ? ", puis " + (C.dark === "nuit" ? "mode nuit" : "écran noir") + " si la pièce est noire et vide." : ". Le noir se détecte avec la caméra (capteurs).") : "."}</div>`;
+    <div class="row"><span style="flex:1;font-weight:600">Dans le noir, sans mouvement</span></div><div class="seg">${[["nuit", "Mode nuit"], ["off", "Écran noir"], ["rien", "Rien"]].map(([v, l]) => `<button data-darkm="${v}" class="${C.dark === v ? "on" : ""}">${l}</button>`).join("")}</div>`;
   const SW = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C[k] ? " on" : ""}" data-flag="${k}" aria-label="${esc(l)}"></button></div>`;
   $("#ro-sensors").innerHTML = `<label>Capteurs</label>` + SW("cam", "Caméra frontale", "Détecte le mouvement et la lumière, rien n'est enregistré") + SW("presenceHome", "Quelqu'un entre", "retour à l'accueil") + SW("nightOn", "Mode nuit", `heure en rouge de ${esc(C.nightFrom)} à ${esc(C.nightTo)}`) + SW("departAlert", "Alerte « pars maintenant »", `en semaine de ${esc(C.departFrom)} à ${esc(C.departTo)}, avec un bip`);
-  $("#ro-status").innerHTML = CAM.on ? `<span class="live">caméra active · lumière ${CAM.lum}%</span>` : "caméra éteinte";
 }
 $("#v-rotation").addEventListener("click", (e) => {
   const k = e.target.closest("[data-rotk]"), i = e.target.closest("[data-int]"), f = e.target.closest("[data-flag]"), id = e.target.closest("[data-idle]"), ra = e.target.closest("[data-rafter]"), dm = e.target.closest("[data-darkm]");
@@ -1555,7 +1600,7 @@ function renderVeille(full) {
 /* ================= écran Mode Art ================= */
 let ARTTAB = "vStyle";
 function renderArt() {
-  const T = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div><div class="small">${d}</div></div><button class="sw${C.art.includes(k) ? " on" : ""}" data-artk="${k}" aria-label="${esc(l)}"></button></div>`;
+  const T = (k, l, d) => `<div class="row"><div style="flex:1"><div style="font-weight:600">${l}</div></div><button class="sw${C.art.includes(k) ? " on" : ""}" data-artk="${k}" aria-label="${esc(l)}"></button></div>`;
   $("#art-cols").innerHTML = `<label>Ce que montre la veille</label>`
     + T("oeuvres", "Œuvres célèbres", `${artPool().length} tableaux du domaine public${(C.artCats || []).length ? " (catégories choisies)" : ""}`) + T("coteaux", "Illustration", "Coteaux de Champagne au crépuscule") + T("reseau", "Plan du réseau en direct", "Bus et trams en temps réel") + T("photos", "Mes photos", "Photos ajoutées depuis cet iPad")
     + `<div class="row" style="flex-wrap:wrap"><label class="btn">${ic("plus")}Ajouter des photos<input type="file" accept="image/*" multiple id="art-photos" hidden></label></div>`
