@@ -424,6 +424,7 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 .rusec li{font-size:18px;font-weight:600;display:flex;align-items:center;gap:8px}
 .rusec li .vg{font-size:11px;font-weight:800;color:#15803d;background:color-mix(in srgb,#16a34a 16%,transparent);border-radius:999px;padding:2px 8px;display:inline-flex;align-items:center;gap:4px}
 .rusec .off{font-size:15px;color:var(--dim);font-style:italic}
+.ruoff{opacity:.75;align-self:start}.ruoff .rumsg{grid-column:auto;color:var(--dim)}
 .rumsg{grid-column:1/-1;display:flex;flex-direction:column;align-items:center;gap:14px;padding:50px 20px;text-align:center;font-size:20px;font-weight:600}
 #v-art{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px}
 #v-meteo{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:16px}
@@ -700,8 +701,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.5 · 8 déc. 2026";
-const NOTES = ["Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V2.5.1 · 8 déc. 2026";
+const NOTES = ["Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -1509,14 +1510,19 @@ function renderResto() {
     // regroupe par comptoir : « Entrées Self » -> Self / Entrées
     const groups = new Map(), closed = [];
     for (const sc of meal.sections) {
-      const m = sc.t.match(/^(.*?)\s+(self|brasserie)$/i), g = m ? m[2][0].toUpperCase() + m[2].slice(1).toLowerCase() : sc.closed ? "" : "Menu", k = m ? m[1] : sc.t;
-      if (sc.closed && !m) { closed.push(sc.t); continue; }
+      const m = sc.t.match(/^(.*?)\s+(self|brasserie)$/i), ex = /express/i.test(sc.t), g = m ? m[2][0].toUpperCase() + m[2].slice(1).toLowerCase() : ex ? "Express" : sc.closed ? "" : "Menu", k = m ? m[1] : ex ? "Menu" : sc.t;
+      if (sc.closed && !m && !ex) { closed.push(sc.t); continue; }
       if (!groups.has(g)) groups.set(g, []); groups.get(g).push({ ...sc, k });
     }
+    // les trois chaînes, toujours dans le même ordre : Self, Brasserie, Express
+    const GO = ["Self", "Brasserie", "Express"], gs = [...groups.keys()].sort((a, b) => (GO.indexOf(a) + 1 || 9) - (GO.indexOf(b) + 1 || 9));
+    const exWeek = (D.days || []).filter((d) => d.date >= today && d.meals.some((ml) => ml.sections.length)).every((d) => d.meals.every((ml) => ml.sections.filter((x) => /express/i.test(x.t)).every((x) => x.closed)));
+    $("#ru-body").style.gridTemplateColumns = gs.map((g) => g === "Express" && groups.get(g).every((x) => x.closed) ? "minmax(0,.62fr)" : "minmax(0,1fr)").join(" ");
     const order = (k) => /entr/i.test(k) ? 0 : /plat/i.test(k) ? 1 : /fromag/i.test(k) ? 2 : /dessert/i.test(k) ? 3 : 4;
-    for (const [g, secs] of groups) {
+    for (const g of gs) { const secs = groups.get(g);
       secs.sort((x, y) => order(x.k) - order(y.k));
-      h += `<div class="card rucol"><h3>${ic(g === "Brasserie" ? "cook" : "cook", "color:var(--acc)")}${esc(g)}${meal.meal && meal.meal !== "midi" ? ` · ${esc(meal.meal)}` : ""}</h3>${secs.map((sc) => `<div class="rusec"><div class="k">${esc(sc.k)}</div>${sc.closed ? `<div class="off">Fermé</div>` : sc.nc ? `<div class="off">Non communiqué</div>` : `<ul>${sc.items.map((x) => `<li>${esc(cleanDish(x))}${isVeg(x) ? `<span class="vg">${ic("leaf")}végé</span>` : ""}</li>`).join("")}</ul>`}</div>`).join("")}</div>`;
+      if (g === "Express" && secs.every((x) => x.closed)) { h += `<div class="card rucol ruoff"><h3>${ic("timer", "color:var(--dim)")}Express</h3><div class="rumsg" style="padding:30px 6px;font-size:18px">${ic("x", "font-size:34px;color:var(--dim)")}${exWeek ? "Fermée cette semaine" : "Fermée aujourd'hui"}</div></div>`; continue; }
+      h += `<div class="card rucol"><h3>${ic(g === "Express" ? "timer" : "cook", "color:var(--acc)")}${esc(g)}${meal.meal && meal.meal !== "midi" ? ` · ${esc(meal.meal)}` : ""}</h3>${secs.map((sc) => `<div class="rusec"><div class="k">${esc(sc.k)}</div>${sc.closed ? `<div class="off">Fermé</div>` : sc.nc ? `<div class="off">Non communiqué</div>` : `<ul>${sc.items.map((x) => `<li>${esc(cleanDish(x))}${isVeg(x) ? `<span class="vg">${ic("leaf")}végé</span>` : ""}</li>`).join("")}</ul>`}</div>`).join("")}</div>`;
     }
     if (closed.length) h += `<div class="small" style="grid-column:1/-1;padding:0 6px">${closed.map(esc).join(", ")} : fermé ce jour.</div>`;
   }
