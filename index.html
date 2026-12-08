@@ -499,6 +499,42 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 #intro .card .big small{font-size:.32em;font-weight:500;margin-left:10px}
 #intro .card .sub{font-size:22px;color:rgba(255,255,255,.72)}
 #intro .card .hl{font-size:30px;font-weight:600;line-height:1.25;margin-top:14px;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+/* ----- intro v2 : bleu pervenche, courbe verte, carte flottante ----- */
+#intro.v2{background:#000}
+#intro .pill2{display:flex;align-items:center;gap:16px;font-size:min(6vw,58px);font-weight:700;letter-spacing:-.02em;color:#fff}
+#intro .pill2 .tri{width:.8em;height:.8em;color:#fff}
+#intro .curve{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#intro .navy{position:absolute;inset:0;background:radial-gradient(circle,rgba(255,255,255,.16) 1.2px,transparent 1.6px) 0 0/26px 26px,linear-gradient(160deg,#2b3797,#1b2266 60%,#141a4f);opacity:0}
+#intro .glare{position:absolute;top:-20%;bottom:-20%;width:40%;left:-50%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-12deg);filter:blur(6px)}
+#intro .peri{position:absolute;inset:0;background:linear-gradient(135deg,#c4cbfd,#8f9cf6 50%,#6c7cf0)}
+#intro .contour{position:absolute;inset:0;width:100%;height:100%;opacity:.35}
+#intro .scard{position:relative;width:min(56vw,520px);border-radius:30px;background:#6c7cf0;padding:8px;box-shadow:0 50px 100px -30px rgba(20,26,90,.6);transform-style:preserve-3d}
+#intro .scard .in{background:#12141c;border-radius:24px;padding:22px 24px 18px;color:#fff}
+#intro .scard .top{display:flex;align-items:center;gap:12px}
+#intro .scard .top b{font-size:22px;display:block}#intro .scard .top small{font-size:14px;color:#9aa3c7}
+#intro .scard .top .dt{margin-left:auto;font-size:13px;color:#9aa3c7;text-align:right}
+#intro .scard svg{width:100%;height:120px;margin:12px 0 4px}
+#intro .scard .big{font-size:58px;font-weight:700;color:#4ade80;letter-spacing:-.02em;line-height:1}
+#intro .scard .big small{font-size:20px;color:#4ade80;margin-left:6px}
+#intro .scard .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px;padding-top:14px;border-top:1px solid #262a3a}
+#intro .scard .stats div{font-size:12px;color:#9aa3c7;text-align:center}#intro .scard .stats b{display:block;font-size:17px;color:#fff;margin-top:3px}
+#intro .scard .foot{display:flex;align-items:center;justify-content:space-between;padding:12px 14px 6px;color:#fff;font-size:13px}
+#intro .scard .foot b{font-size:26px;letter-spacing:-.03em;display:flex;align-items:center;gap:8px}#intro .scard .foot .i,#intro .scard .top .i{width:24px;height:24px;flex:none}#intro .ipad .mc .k .i{width:13px;height:13px}
+#intro .typed{font-size:min(7.4vw,76px);font-weight:600;color:#fff;letter-spacing:-.02em;display:flex;align-items:center}
+#intro .typed .car{width:5px;height:.95em;border-radius:3px;background:#4f6bff;margin-left:4px;animation:incur .9s steps(1) infinite}
+#intro .ring{position:absolute;left:50%;top:50%;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);box-shadow:inset 0 0 40px rgba(255,255,255,.12)}
+#intro .spark{position:absolute;color:#fff;font-size:22px;line-height:1;text-shadow:0 0 12px #fff}
+#intro .cloud{position:absolute;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(255,255,255,.75),rgba(196,203,253,.35) 60%,transparent 70%);filter:blur(4px)}
+#intro .ipad{position:relative;height:min(74vh,620px);aspect-ratio:3/4;border-radius:36px;background:#0b0c10;padding:14px;box-shadow:0 60px 120px -30px rgba(20,26,90,.7),inset 0 0 0 2px #2a2d3a}
+#intro .ipad .scr{position:relative;height:100%;border-radius:24px;overflow:hidden;background:linear-gradient(160deg,#1b2266,#12163f)}
+#intro .ipad .bar{display:flex;justify-content:space-between;padding:10px 16px 0;font-size:11px;font-weight:700;color:#fff}
+#intro .ipad .ttl{text-align:center;font-size:12px;font-weight:700;color:#c9cff7;margin:8px 0 10px}
+#intro .ipad .feed{display:flex;flex-direction:column;gap:10px;padding:0 12px}
+#intro .ipad .mc{background:#12141c;border:1.5px solid #6c7cf0;border-radius:18px;padding:12px 14px;color:#fff}
+#intro .ipad .mc .k{font-size:10px;font-weight:800;letter-spacing:.08em;color:#9aa3c7;display:flex;align-items:center;gap:6px}
+#intro .ipad .mc .v{font-size:30px;font-weight:700;margin-top:4px}#intro .ipad .mc .s{font-size:12px;color:#c9cff7;margin-top:2px;line-height:1.3}
+#intro .soft{font-size:min(5.4vw,54px);font-weight:400;color:rgba(255,255,255,.9);letter-spacing:-.01em}
+#intro .logo2{font-size:min(9vw,92px);font-weight:800;color:#fff;letter-spacing:-.04em;display:flex;align-items:center;gap:14px}
 #intro .url{font-size:28px;font-weight:500;color:#eee}#intro .url b{font-weight:500;color:#8ab4f8}
 #start{background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:30px;cursor:pointer}
 #start .lg{width:96px;height:96px;border-radius:30px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:48px}
@@ -701,8 +737,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.5.1 · 8 déc. 2026";
-const NOTES = ["Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V2.6 · 8 déc. 2026";
+const NOTES = ["Nouvelle vidéo d'intro (l'ancienne reste au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -1641,7 +1677,8 @@ async function startCam() {
 function stopCam() { clearInterval(CAM.t); if (CAM.stream) CAM.stream.getTracks().forEach((t) => t.stop()); CAM.on = false; }
 function presence() {
   const sleeping = !$("#veille").hidden || !$("#nuit").hidden;
-  if (sleeping) { wake("mouvement"); if (C.presenceHome) go("accueil"); }
+  // veille lancée à la main : la caméra ne la ferme pas (seul un toucher le fait)
+  if (sleeping && !(VE.manual && !$("#veille").hidden)) { wake("mouvement"); if (C.presenceHome) go("accueil"); }
   lastTouch = Math.max(lastTouch, Date.now() - 100000);
 }
 
@@ -1656,7 +1693,7 @@ function sleepTick() {
   if (!$("#nuit").hidden) renderNuit();
 }
 function screenOff() { if (!$("#off").hidden) return; $("#veille").hidden = true; $("#nuit").hidden = true; $("#off").hidden = false; }
-function wake(why) { userTouch(); CAM.lastMove = Date.now(); ["#veille", "#nuit", "#off"].forEach((s) => { $(s).hidden = true; }); applyTheme(); render(VIEW); }
+function wake(why) { VE.manual = false; userTouch(); CAM.lastMove = Date.now(); ["#veille", "#nuit", "#off"].forEach((s) => { $(s).hidden = true; }); applyTheme(); render(VIEW); }
 ["#veille", "#nuit", "#off"].forEach((s) => $(s).addEventListener("click", () => wake("toucher")));
 const FONTS = { Manrope: 200, Poppins: 300, "Playfair Display": 400, "Space Grotesk": 300, "Bebas Neue": 400, "DM Serif Display": 400, Fraunces: 300 };
 const SIZES = { S: 120, M: 160, L: 205, XL: 260 };
@@ -1752,7 +1789,7 @@ function fitPrev() { const pv = $("#art-style .prev"), sg = pv && pv.querySelect
 window.addEventListener("resize", fitPrev);
 $("#v-art").addEventListener("click", (e) => {
   const t = (sel) => e.target.closest(sel);
-  if (t("#art-go")) { showVeille(); return; }
+  if (t("#art-go")) { VE.manual = true; showVeille(); return; }
   if (t("[data-artk]")) { const k = t("[data-artk]").dataset.artk; C.art = C.art.includes(k) ? C.art.filter((x) => x !== k) : [...C.art, k]; if (!C.art.length) C.art = ["coteaux"]; }
   else if (t("[data-artmin]")) C.artMin = +t("[data-artmin]").dataset.artmin;
   else if (t("[data-artbg]")) C.artBg = t("[data-artbg]").dataset.artbg;
@@ -1836,10 +1873,11 @@ function renderReglages() {
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
   <div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : canape, lampe, eteint, tv, nuit, depart, cuisine, clim, chaud, arret, maison</div><label for="rg-cl">Clim : Libellé | raccourci</label><textarea class="field" id="rg-cl" data-in="clim" style="min-height:80px">${esc(C.clim)}</textarea></div>
   <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
-  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
+  <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:240px">${[[2, "Nouvelle"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 2) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
 }
 $("#rg-body").addEventListener("click", (e) => {
+  const iv = e.target.closest("[data-introv]"); if (iv) { C.introV = +iv.dataset.introv; save(); iv.parentNode.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === iv)); return; }
   const isw = e.target.closest("[data-introsw]"); if (isw) { C.intro = C.intro === false; save(); isw.classList.toggle("on", C.intro !== false); return; }
   const s = e.target.closest("[data-set]"), a = e.target.closest("[data-act]");
   const bgb = e.target.closest("[data-bg]");
@@ -1847,7 +1885,7 @@ $("#rg-body").addEventListener("click", (e) => {
   if (s) { C[s.dataset.set] = s.dataset.val; save(); applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo); renderReglages(); }
   if (a) { const k = a.dataset.act;
     if (k === "son") chime();
-    if (k === "intro") { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} } if (AC) AC.resume(); playIntro(); }
+    if (k === "intro") { if (!AC) { try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} } if (AC) AC.resume(); (C.introV === 1 ? playIntro : playIntro2)(); }
     if (k === "veille") showVeille(); if (k === "nuit") showNuit();
     if (k === "alerte") alertBig("Partez maintenant", `${C.line} à ${C.stop} dans 5 min`, "bus", `<button class="btn pri" data-close>J'y vais</button>`);
     if (k === "reload") hardReload(); if (k === "reset" && confirmReset()) { C = Object.assign({}, DEF); save(); location.reload(); } }
@@ -1981,8 +2019,140 @@ async function playIntro() {
     await wait(2000);
   } finally { if (alive()) stopIntro(); }
 }
+// ---------- intro v2 (≈ 27 s) : inspirée d'une vidéo de lancement, musique originale ----------
+function introMusic2() {
+  if (!AC) return null;
+  const t0 = AC.currentTime + .05, M = AC.createGain(); M.gain.setValueAtTime(0, t0); M.gain.linearRampToValueAtTime(.55, t0 + .8);
+  const comp = AC.createDynamicsCompressor(); M.connect(comp).connect(AC.destination);
+  const dl = AC.createDelay(); dl.delayTime.value = 0.39; const fb = AC.createGain(); fb.gain.value = .28; const dw = AC.createGain(); dw.gain.value = .35; M.connect(dl); dl.connect(fb).connect(dl); dl.connect(dw).connect(comp);
+  const hz = (m) => 440 * Math.pow(2, (m - 69) / 12), B = 60 / 116;
+  const env = (node, t, a, v, d) => { node.gain.setValueAtTime(0, t); node.gain.linearRampToValueAtTime(v, t + a); node.gain.exponentialRampToValueAtTime(.0008, t + d); };
+  const tone = (type, f, t, v, d, dest = M, a = .008) => { const o = AC.createOscillator(), g = AC.createGain(); o.type = type; o.frequency.value = f; env(g, t, a, v, d); o.connect(g).connect(dest); o.start(t); o.stop(t + d + .05); };
+  const kick = (t) => { const o = AC.createOscillator(), g = AC.createGain(); o.frequency.setValueAtTime(140, t); o.frequency.exponentialRampToValueAtTime(42, t + .18); env(g, t, .004, .5, .32); o.connect(g).connect(M); o.start(t); o.stop(t + .35); };
+  const noise = (t, d, v, f0, f1, type = "bandpass") => { const n = AC.createBufferSource(), b = AC.createBuffer(1, Math.ceil(AC.sampleRate * d), AC.sampleRate), a = b.getChannelData(0); for (let i = 0; i < a.length; i++) a[i] = Math.random() * 2 - 1; n.buffer = b; const f = AC.createBiquadFilter(); f.type = type; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t + d); const g = AC.createGain(); g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d); n.connect(f).connect(g).connect(M); n.start(t); };
+  const clap = (t) => { noise(t, .18, .22, 1800, 1200); noise(t + .012, .14, .15, 2200, 1400); };
+  const hat = (t, v = .05) => noise(t, .05, v, 9000, 7000, "highpass");
+  const pad = (ns, t, d, v = .02) => ns.forEach((n) => [-7, 7].forEach((dt) => { const o = AC.createOscillator(), g = AC.createGain(), lp = AC.createBiquadFilter(); o.type = "sawtooth"; o.frequency.value = hz(n); o.detune.value = dt; lp.type = "lowpass"; lp.frequency.value = 1600; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(v, t + .5); g.gain.setValueAtTime(v, t + d - .3); g.gain.linearRampToValueAtTime(0, t + d + .4); o.connect(lp).connect(g).connect(M); o.start(t); o.stop(t + d + .5); }));
+  // D majeur lumineux : D  Bm  G  A
+  const C4 = [[62, 66, 69, 73], [59, 62, 66, 69], [55, 59, 62, 66], [57, 61, 64, 69]];
+  const bars = Math.ceil(27 / (4 * B));
+  // ouverture : notes cristallines seules
+  [74, 81, 78, 86].forEach((n, i) => tone("sine", hz(n), t0 + .2 + i * B, .12, 1.6));
+  for (let bar = 0; bar < bars; bar++) {
+    const t = t0 + 2 * B * 4 * 0 + bar * 4 * B, c = C4[bar % 4];
+    if (t - t0 > 27) break;
+    const sec = t - t0;
+    if (sec >= 2.8) pad(c, t, 4 * B, sec > 9.5 && sec < 13 ? .012 : .02);
+    if (sec >= 2.8) for (let k = 0; k < 8; k++) tone("triangle", hz(c[[0, 1, 2, 3, 2, 1, 3, 2][k]] + 12), t + k * B / 2, sec < 6 ? .05 : .08, .35);
+    if (sec >= 6.2 && sec < 24.5) for (let k = 0; k < 4; k++) { kick(t + k * B); hat(t + k * B + B / 2); if (k % 2) clap(t + k * B); }
+    if (sec >= 6.2 && sec < 24.5) [0, 1.5, 2, 3.5].forEach((o, i) => tone("sine", hz(c[0] - 24 + (i === 3 ? 7 : 0)), t + o * B, .22, .45, M, .01));
+  }
+  noise(t0 + 8.6, 1.4, .12, 400, 9000); // montée avant la vague
+  tone("sine", hz(38), t0 + 10, .5, 1.6); noise(t0 + 10, .9, .1, 6000, 300, "lowpass"); // impact
+  [86, 90, 93, 98].forEach((n, i) => tone("sine", hz(n), t0 + 13.1 + i * .09, .06, 1.2)); // scintillement
+  [74, 78, 81, 86].forEach((n, i) => tone("sine", hz(n), t0 + 24.6 + i * .12, .1, 2.2)); // final
+  M.gain.setValueAtTime(.55, t0 + 25.5); M.gain.linearRampToValueAtTime(0, t0 + 28.5);
+  return M;
+}
+async function playIntro2() {
+  const ov = $("#intro"), st = ov.querySelector(".st"), id = ++IN.run, alive = () => IN.run === id;
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const A = (el, kf, o) => el.animate(kf, { duration: 700, easing: "cubic-bezier(.2,.8,.2,1)", fill: "both", ...o });
+  const el = (cls, html = "", tag = "div") => { const d = document.createElement(tag); d.className = cls; d.innerHTML = html; st.appendChild(d); return d; };
+  const scene = (html) => el("isc", html);
+  const gone = (x, ms = 500) => { A(x, [{ opacity: 1, filter: "blur(0)" }, { opacity: 0, filter: "blur(12px)" }], { duration: ms }); setTimeout(() => x.remove(), ms + 60); };
+  const contour = () => { let p = ""; for (let i = 0; i < 16; i++) { const rx = 60 + i * 55, ry = 40 + i * 38; p += `<ellipse cx="${78 + Math.sin(i) * 3}%" cy="${70 + Math.cos(i * 1.3) * 3}%" rx="${rx}" ry="${ry}" fill="none" stroke="#fff" stroke-width="1"/>`; } return `<svg class="contour">${p}</svg>`; };
+  st.innerHTML = ""; ov.hidden = false; ov.classList.add("v2"); A(ov, [{ opacity: 0 }, { opacity: 1 }], { duration: 300 });
+  IN.mus = introMusic2();
+  const p = paris(), hello = p.h < 5 || p.h >= 18 ? "Bonsoir" : "Bonjour", dLong = `${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}`;
+  // vraies données
+  let temps = []; try { const h = WX.hourly, i0 = hourIdx(); temps = h.temperature_2m.slice(i0, i0 + 14); } catch (e) {}
+  if (temps.length < 4) temps = [3, 4, 3.5, 5, 6, 5.5, 7, 6.2, 8, 7.4, 9, 8.5];
+  const bus = (() => { try { return nextBuses(C.stop, C.line, C.head, 3); } catch (e) { return []; } })();
+  const resto = (() => { try { const d = (RU.d.days || []).find((x) => x.date === p.iso); const sc = d && d.meals[0].sections.find((x) => /plat/i.test(x.t) && x.items.length); return sc ? cleanDish(sc.items[0]) : ""; } catch (e) { return ""; } })();
+  const top = (AC_.items || [])[0];
+  try {
+    // 1. pastille « lecture » sur fond noir, l'icône passe au vert
+    let sc = scene(`<div class="pill2"><svg class="tri" viewBox="0 0 24 24"><path d="M6 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.7l-12-7.5A1 1 0 0 0 6 4.5Z" fill="currentColor"/></svg><span>Votre journée</span></div>`);
+    const pill = sc.firstChild, tri = pill.querySelector(".tri"), lab = pill.querySelector("span");
+    A(pill, [{ opacity: 0, transform: "scale(.9)", filter: "blur(10px)" }, { opacity: 1, transform: "none", filter: "blur(0)" }], { duration: 700 });
+    await wait(1100); if (!alive()) return;
+    A(tri, [{ color: "#fff", transform: "scale(1)" }, { color: "#4ade80", transform: "scale(1.15)", offset: .5 }, { color: "#86efac", transform: "scale(.85)" }], { duration: 700 });
+    A(lab, [{ transform: "none" }, { transform: "translateX(14px)" }], { duration: 700 });
+    await wait(1300); if (!alive()) return; gone(sc, 400); await wait(300);
+    // 2. la courbe des températures se dessine, avec des étincelles en tête
+    const W = innerWidth, H = innerHeight, lo = Math.min(...temps), hi = Math.max(...temps), sp = Math.max(1, hi - lo);
+    const pts = temps.map((v, i) => [W * (.3 + .4 * i / (temps.length - 1)), H * (.6 - .22 * (v - lo) / sp) + Math.sin(i * 1.7) * 10]);
+    const path = pts.reduce((a, [x, y], i) => i ? a + ` S ${x - W * .015} ${y}, ${x} ${y}` : `M ${x} ${y}`, "");
+    const hold = el("isc", `<svg class="curve" viewBox="0 0 ${W} ${H}"><defs><filter id="ig" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><path d="${path}" fill="none" stroke="#4ade80" stroke-width="5" stroke-linecap="round" filter="url(#ig)"/><circle r="9" fill="#4ade80" filter="url(#ig)"/></svg>`); const svg = hold.firstChild; svg.style.transformOrigin = "0 0";
+    const pa = svg.querySelector("path"), dot = svg.querySelector("circle"), L = pa.getTotalLength();
+    pa.style.strokeDasharray = L; A(pa, [{ strokeDashoffset: L }, { strokeDashoffset: 0 }], { duration: 2600, easing: "cubic-bezier(.45,0,.2,1)" });
+    const t1 = performance.now(); (function head() { if (!alive() || !svg.isConnected) return; const k = Math.min(1, (performance.now() - t1) / 2600), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2, q = pa.getPointAtLength(L * e); dot.setAttribute("cx", q.x); dot.setAttribute("cy", q.y); if (k < 1) requestAnimationFrame(head); })();
+    for (let i = 0; i < 9; i++) setTimeout(() => { if (!alive()) return; const q = pa.getPointAtLength(L * Math.min(1, .55 + i * .05)), s2 = el("spark", "✦"); s2.style.left = q.x + (Math.random() * 60 - 30) + "px"; s2.style.top = q.y + (Math.random() * 60 - 40) + "px"; s2.style.fontSize = 10 + Math.random() * 14 + "px"; A(s2, [{ opacity: 0, transform: "scale(0) rotate(0)" }, { opacity: 1, transform: "scale(1) rotate(45deg)", offset: .4 }, { opacity: 0, transform: "scale(.2) rotate(90deg)" }], { duration: 900 }); setTimeout(() => s2.remove(), 950); }, 1300 + i * 140);
+    await wait(2900); if (!alive()) return;
+    // 3. plongée dans un panneau bleu nuit à points, la courbe s'épaissit, reflet qui passe
+    const navy = el("navy"); st.insertBefore(navy, hold);
+    const q = pts[pts.length - 1];
+    A(navy, [{ opacity: 0 }, { opacity: 1 }], { duration: 900 });
+    hold.style.transformOrigin = "0 0"; A(hold, [{ transform: "none" }, { transform: `translate(${W / 2 - q[0] * 2.2}px, ${H / 2 - q[1] * 2.2}px) scale(2.2)` }], { duration: 2600, easing: "cubic-bezier(.6,0,.2,1)" });
+    A(pa, [{ strokeWidth: 5 }, { strokeWidth: 9 }], { duration: 2600 });
+    const dt = el("isc", `<div style="position:absolute;top:8%;right:6%;font-size:22px;color:rgba(255,255,255,.75);font-weight:600">${esc(dLong)}</div>`); A(dt.firstChild, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "none" }], { duration: 700, delay: 900 });
+    const gl = el("glare"); A(gl, [{ left: "-50%" }, { left: "130%" }], { duration: 1500, delay: 1200, easing: "cubic-bezier(.5,0,.3,1)" });
+    await wait(3200); if (!alive()) return;
+    // 4. vague bleu pervenche et carte « partage » qui flotte
+    const peri = el("peri"); A(peri, [{ clipPath: "inset(0 100% 0 0 round 0)" }, { clipPath: "inset(0 0 0 0 round 0)" }], { duration: 700, easing: "cubic-bezier(.7,0,.2,1)" });
+    setTimeout(() => { [hold, navy, dt, gl].forEach((x) => x.remove()); }, 750);
+    const f = bus[0], wmin = f ? Math.max(0, Math.floor(f.wait)) : null;
+    const chart = (() => { const n = temps.length, pp = temps.map((v, i) => `${(i / (n - 1)) * 300},${100 - (v - lo) / sp * 80}`); return `<svg viewBox="0 0 300 110" preserveAspectRatio="none"><polyline points="${pp.join(" ")}" fill="none" stroke="#4ade80" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><line x1="0" x2="300" y1="${100 - (temps[0] - lo) / sp * 80}" y2="${100 - (temps[0] - lo) / sp * 80}" stroke="#4ade80" stroke-dasharray="3 5" opacity=".4"/></svg>`; })();
+    sc = scene(`<div class="scard"><div class="in"><div class="top">${lineBadge(C.line, 40)}<div><b>${esc(C.head)}</b><small>depuis ${esc(C.stop)}</small></div><div class="dt">${esc(dLong)}<br>${hm(nowT() % 1440)}</div></div>${chart}<div class="big">${wmin === null ? "—" : wmin}<small>min</small></div><div class="stats"><div>Météo<b>${WX && WX.current ? Math.round(WX.current.temperature_2m) + "°" : "—"}</b></div><div>Puis<b>${bus[1] ? Math.floor(bus[1].wait) + " min" : "—"}</b></div><div>Resto U<b>${resto ? "ouvert" : "—"}</b></div></div></div><div class="foot"><b>${ic("home")}hub</b><span>votre maison, en direct</span></div></div>`);
+    const card = sc.firstChild;
+    A(card, [{ opacity: 0, transform: "translateY(120px) rotateX(25deg) rotateZ(-6deg) scale(.85)" }, { opacity: 1, transform: "translateY(0) rotateX(8deg) rotateZ(-2deg) scale(1)" }], { duration: 1000, delay: 250 });
+    A(card, [{ transform: "rotateX(8deg) rotateZ(-2deg)" }, { transform: "rotateX(-4deg) rotateZ(2deg) translateY(-10px)" }], { duration: 2300, delay: 1250, easing: "ease-in-out", direction: "alternate" });
+    await wait(3400); if (!alive()) return;
+    A(card, [{ opacity: 1, transform: "rotateX(-4deg) rotateZ(2deg) translateY(-10px)" }, { opacity: 0, transform: "translateY(-180px) rotateZ(8deg) scale(.8)", filter: "blur(10px)" }], { duration: 600, fill: "forwards", easing: "cubic-bezier(.6,0,.8,.4)" });
+    await wait(500); sc.remove(); if (!alive()) return;
+    // 5. texte tapé avec curseur bleu, puis anneaux et étincelles
+    sc = scene(`<div class="typed"><span></span><i class="car"></i></div>`); const ty = sc.querySelector("span");
+    for (const ch of "aujourd'hui") { if (!alive()) return; ty.textContent += ch; await wait(75); }
+    await wait(700); if (!alive()) return;
+    for (let i = ty.textContent.length; i >= 0; i--) { ty.textContent = ty.textContent.slice(0, i); await wait(22); }
+    sc.remove();
+    const rings = []; for (let i = 0; i < 5; i++) { const r = el("ring"); const sz = 260 + i * 170; r.style.width = r.style.height = sz + "px"; r.style.margin = `${-sz / 2}px 0 0 ${-sz / 2}px`; A(r, [{ opacity: 0, transform: "scale(.6)" }, { opacity: 1, transform: "scale(1)" }], { duration: 1200, delay: i * 90 }); rings.push(r); }
+    sc = scene(`<div class="typed" style="font-size:min(6.4vw,64px)">${esc(hello.toLowerCase())}, tout est là</div>`);
+    A(sc.firstChild, [{ opacity: 0, filter: "blur(14px)", transform: "scale(1.06)" }, { opacity: 1, filter: "blur(0)", transform: "none" }], { duration: 800 });
+    const sparks = [[30, 38], [68, 34], [74, 60], [36, 64], [52, 26]].map(([x, y], i) => { const s2 = el("spark", "✦"); s2.style.left = x + "%"; s2.style.top = y + "%"; s2.style.fontSize = (i % 2 ? 26 : 16) + "px"; A(s2, [{ opacity: 0, transform: "scale(0)" }, { opacity: 1, transform: "scale(1) rotate(45deg)" }], { duration: 500, delay: 300 + i * 160 }); A(s2, [{ opacity: 1 }, { opacity: .3 }], { duration: 700, delay: 900 + i * 160, iterations: 3, direction: "alternate" }); return s2; });
+    const big = el("spark", "✦"); big.style.left = "4%"; big.style.top = "70%"; big.style.fontSize = "160px"; big.style.filter = "blur(3px)"; A(big, [{ opacity: 0, transform: "rotate(-30deg) scale(.4)" }, { opacity: .9, transform: "rotate(0) scale(1)" }], { duration: 1400 });
+    await wait(2600); if (!alive()) return;
+    [sc, big, ...sparks, ...rings].forEach((x) => gone(x, 500)); await wait(450);
+    // 6. l'iPad avec le fil de la journée qui défile, nuages doux sur les côtés
+    const clouds = [[-6, 30, 420], [2, 70, 360], [78, 26, 400], [86, 66, 380]].map(([x, y, sz], i) => { const c = el("cloud"); c.style.left = x + "%"; c.style.top = y + "%"; c.style.width = c.style.height = sz + "px"; c.style.margin = `${-sz / 2}px 0 0 ${-sz / 2}px`; A(c, [{ opacity: 0, transform: `translateX(${i < 2 ? -80 : 80}px)` }, { opacity: 1, transform: "none" }], { duration: 1200, delay: i * 120 }); return c; });
+    const cards = [
+      `<div class="mc"><div class="k">${lineBadge(C.line, 16)} PROCHAIN BUS</div><div class="v" style="color:#4ade80">${wmin === null ? "—" : wmin + " min"}</div><div class="s">vers ${esc(C.head)}${bus[1] ? " · puis " + Math.floor(bus[1].wait) + " min" : ""}</div></div>`,
+      WX && WX.current ? `<div class="mc"><div class="k">${ic("cloudsun")} MÉTÉO</div><div class="v">${Math.round(WX.current.temperature_2m)}°</div><div class="s">${esc(WMO[WX.current.weather_code] || "")}${wxAdvice() ? " · " + esc(wxAdvice().main[0]) : ""}</div></div>` : "",
+      resto ? `<div class="mc"><div class="k">${ic("cook")} RESTO U</div><div class="s" style="font-size:16px;font-weight:700;color:#fff;margin-top:6px">${esc(resto)}</div></div>` : "",
+      top ? `<div class="mc"><div class="k">${ic("news")} À LA UNE</div><div class="s" style="font-size:14px;font-weight:600;color:#fff;margin-top:6px">${esc(top.t)}</div></div>` : "",
+    ].filter(Boolean).join("");
+    sc = scene(`<div class="ipad"><div class="scr"><div class="bar"><span>${hm(nowT() % 1440)}</span><span>${ic("wifioff", "opacity:0")}100 %</span></div><div class="ttl">Votre journée</div><div class="feed">${cards}${cards}</div></div></div>`);
+    const ipad = sc.firstChild, feed = ipad.querySelector(".feed");
+    A(ipad, [{ opacity: 0, transform: "translateY(160px) scale(.9)" }, { opacity: 1, transform: "none" }], { duration: 1000, easing: "cubic-bezier(.2,.9,.2,1)" });
+    await wait(1400); if (!alive()) return;
+    A(feed, [{ transform: "translateY(0)" }, { transform: `translateY(-${Math.max(0, feed.scrollHeight / 2 - 40)}px)` }], { duration: 3600, easing: "cubic-bezier(.5,0,.3,1)" });
+    await wait(3900); if (!alive()) return;
+    A(ipad, [{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateY(80px) scale(.94)", filter: "blur(8px)" }], { duration: 600, fill: "forwards" }); clouds.forEach((c) => gone(c, 700));
+    await wait(600); sc.remove(); if (!alive()) return;
+    // 7. phrase douce sur les lignes de niveau
+    const ct = el("isc", contour()); A(ct, [{ opacity: 0 }, { opacity: 1 }], { duration: 1000 });
+    sc = scene(`<div class="soft">${p.h < 12 ? "belle journée à vous" : p.h < 18 ? "bel après-midi" : "bonne soirée"}</div>`);
+    A(sc.firstChild, [{ opacity: 0, letterSpacing: ".08em", filter: "blur(8px)" }, { opacity: 1, letterSpacing: "-.01em", filter: "blur(0)" }], { duration: 1200 });
+    await wait(2400); if (!alive()) return; gone(sc, 450); await wait(450);
+    // 8. logo
+    sc = scene(`<div class="logo2">${ic("home")}hub</div>`);
+    A(sc.firstChild, [{ opacity: 0, transform: "scale(.9)", filter: "blur(10px)" }, { opacity: 1, transform: "none", filter: "blur(0)" }], { duration: 800, easing: "cubic-bezier(.2,.9,.3,1.3)" });
+    await wait(2200);
+  } finally { if (alive()) { ov.classList.remove("v2"); stopIntro(); } }
+}
 function stopIntro() {
-  IN.run++; const ov = $("#intro");
+  IN.run++; const ov = $("#intro"); setTimeout(() => ov.classList.remove("v2"), 700);
   if (IN.mus && AC) { try { const g = IN.mus.gain, t = AC.currentTime; g.cancelScheduledValues(t); g.setValueAtTime(g.value, t); g.linearRampToValueAtTime(0, t + .6); } catch (e) {} IN.mus = null; }
   if (ov.hidden) return;
   const a = ov.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 600, fill: "forwards" }); a.onfinish = () => { ov.hidden = true; ov.querySelector(".st").innerHTML = ""; a.cancel(); };
@@ -1994,7 +2164,7 @@ $("#start").addEventListener("click", async () => {
   try { AC = new (window.AudioContext || window.webkitAudioContext)(); await AC.resume(); } catch (e) {}
   keepAwake(); userTouch();
   if (C.cam) startCam();
-  if (C.intro !== false) playIntro(); else chime();
+  if (C.intro !== false) (C.introV === 1 ? playIntro : playIntro2)(); else chime();
 });
 if (/[?&]go=1/.test(location.search)) $("#start").hidden = true;
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
@@ -2003,7 +2173,7 @@ go(location.hash.slice(1) || "accueil");
 loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000);
 if (!store.get("restoAdded", false)) { store.set("restoAdded", true); if (!C.pinned.includes("resto")) { const i = C.pinned.indexOf("actu"); C.pinned.splice(i < 0 ? C.pinned.length : i + 1, 0, "resto"); save(); renderRail(); } }
 setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
-window.__hub = { C, go, playIntro, showVeille, showNuit, startRotation, startEdit, nextBuses, net: () => net, RT: () => RT, art: () => ARTLIB };
+window.__hub = { C, go, playIntro, playIntro2, showVeille, showNuit, startRotation, startEdit, nextBuses, net: () => net, RT: () => RT, art: () => ARTLIB };
 }
 </script>
 </body>
