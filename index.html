@@ -242,10 +242,15 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 #v-transports{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:14px}
 .trtop{display:flex;align-items:center;gap:14px;min-width:0}
 .trtop .seg{width:470px}
-#tr-live .livetag{white-space:nowrap}
+#tr-tabs button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+#tr-pbadge .tlp{position:static;box-shadow:none;width:16px;height:16px}
+#tr-live .livetag{max-width:96px;white-space:normal;line-height:1.15}
+#tr-live .livetag.on{color:#15803d}
+
 #tr-set{max-width:200px;flex:none}#tr-set span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .trpane{min-height:0;display:grid;gap:16px}
-#tr-departs{grid-template-columns:minmax(0,1fr) 330px}
+#tr-departs{grid-template-columns:minmax(0,1fr) 300px}
+#tr-perturb{grid-template-columns:300px minmax(0,1fr)}
 .trside{display:flex;flex-direction:column;gap:16px;min-height:0}
 #tr-board{display:flex;flex-direction:column;gap:2px;padding:14px}
 #tr-board .dalert{margin-top:6px}
@@ -260,7 +265,12 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .drow .tag{font-size:10px;font-weight:800;letter-spacing:.04em;color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent);padding:3px 8px;border-radius:999px;flex:none}
 .dts{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:6px;align-items:baseline;justify-items:end}
 .dts>span{display:inline-flex;align-items:baseline;gap:4px;white-space:nowrap}
-.dts .w0{font-size:24px;font-weight:800}.dts .w1{font-size:17px;font-weight:600;color:var(--dim)}
+.dts .w0{font-size:24px;font-weight:800}
+.trsep{height:1px;background:rgba(255,255,255,.14);margin:10px 0 6px}
+.trkv{display:flex;justify-content:space-between;align-items:baseline;font-size:14px;color:#c8d3e0}.trkv b{color:#fff;font-size:15px}
+.trhint{display:flex;align-items:center;gap:12px;padding:14px 18px;border-radius:22px;background:rgba(255,255,255,.45);font-size:14px;color:var(--dim)}
+.trhint .i{font-size:20px;flex:none}
+.trwalk{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:700;color:#ffb27a;margin-top:6px}.dts .w1{font-size:17px;font-weight:600;color:var(--dim)}
 .drow.none{opacity:.45;cursor:default}
 .dalert{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:16px;background:color-mix(in srgb,var(--warn) 14%,transparent);font-size:14px;font-weight:600;margin-top:6px}
 .wt small{font-size:12px;font-weight:600}
@@ -296,9 +306,28 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .ltpick button{display:flex;align-items:center;gap:8px;height:50px;padding:0 12px 0 6px;border-radius:16px;border:2px solid transparent;background:var(--chip);font-weight:700;font-size:14px;white-space:nowrap;flex:none;transition:border-color .3s,background .3s}
 .ltpick button.on{border-color:var(--acc);background:var(--chip2)}
 .ltrow{display:grid;grid-template-columns:330px minmax(0,1fr);gap:16px}
+.ltpick button .ar{color:var(--dim);font-size:15px}
+/* perturbations */
+#pt-list{display:flex;flex-direction:column;gap:6px;padding:16px}
+#pt-list .k,.ptk{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--dim);margin:2px 6px 6px}
+.ptrow{display:flex;align-items:center;gap:14px;padding:12px;border-radius:18px;border:2px solid transparent;cursor:pointer;text-align:left;background:transparent;width:100%;transition:border-color .3s,background .3s}
+.ptrow.on{border-color:var(--acc);background:var(--chip2)}
+.ptrow b{display:block;font-size:15px;line-height:1.25}.ptrow small{display:block;font-size:12px;color:var(--dim);margin-top:2px}
+.ptrow .ok{color:#15803d;font-weight:700;display:flex;align-items:center;gap:6px}
+.ptrow.soon b{color:var(--dim)}
+#pt-detail{display:flex;flex-direction:column;gap:14px;padding:24px}
+#pt-detail>*{flex-shrink:0}
+.ptcat{font-size:12px;font-weight:800;letter-spacing:.05em;padding:6px 12px;border-radius:999px}
+.ptt{font-size:28px;font-weight:700;line-height:1.2;letter-spacing:-.01em;margin:0}
+.ptbar{height:8px;border-radius:4px;background:var(--chip);overflow:hidden}.ptbar i{display:block;height:100%;border-radius:4px}
+.ptok{display:flex;align-items:center;gap:10px;padding:12px 16px;border-radius:14px;font-weight:700;font-size:15px}
+.ptst{display:grid;grid-template-columns:150px 110px minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line);align-items:start}
+.ptst>b{font-size:16px}.ptst .tg{justify-self:start;font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;background:color-mix(in srgb,#c99400 22%,transparent);color:#7a5a00}
+.ptst .tg.na{background:color-mix(in srgb,#e03131 18%,transparent);color:#a61e1e}
+.ptst .dt{font-size:14px;line-height:1.5}
 #lt-info{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-content:center}
 #lt-info .k{font-size:12px;font-weight:700;letter-spacing:.05em;color:var(--dim)}
-#lt-info b{display:block;font-size:30px;font-weight:700;letter-spacing:-.02em}
+#lt-info b{display:block;font-size:28px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
 #lt-th{position:relative;overflow:hidden;display:flex;flex-direction:column}
 .th{position:relative;flex:none;height:250px;margin:auto 10px}
 .th .bg,.th .fg{position:absolute;top:96px;height:8px;border-radius:4px}
@@ -307,7 +336,8 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .th .dot{position:absolute;top:92px;width:16px;height:16px;margin-left:-8px;border-radius:50%;box-sizing:border-box;background:var(--panelo,#fff);border:3px solid color-mix(in srgb,var(--c) 55%,transparent);transition:background .4s,border-color .4s,transform .4s}
 .th .dot.done{background:var(--c);border-color:var(--c)}
 .th .dot.next{background:#fff;border:0;box-shadow:0 0 0 4px var(--c);transform:scale(1.15)}
-.th .dot.me{top:86px;width:28px;height:28px;margin-left:-14px;border:5px solid var(--acc);background:#fff}
+.th .dot.me{top:84px;width:32px;height:32px;margin-left:-16px;border:5px solid var(--c);background:#fff;box-shadow:0 0 0 10px color-mix(in srgb,var(--c) 14%,transparent)}
+.th .tail{position:absolute;top:96px;height:0;border-top:8px dotted color-mix(in srgb,var(--c) 55%,transparent)}
 .th .dot.me.done{background:var(--c)}
 .th .halo{position:absolute;top:92px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--c);animation:thHalo 1.6s cubic-bezier(.2,.8,.3,1) infinite;pointer-events:none}
 @keyframes thHalo{from{transform:scale(1);opacity:.7}to{transform:scale(3);opacity:0}}
@@ -316,7 +346,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .th .cut.past i{background:var(--c)}
 .th .lab{position:absolute;top:122px;width:110px;margin-left:-55px;text-align:center;font-size:14px;font-weight:600;line-height:1.25;color:var(--dim)}
 .th .lab b{display:block;color:inherit;font-size:13px;margin-top:4px}
-.th .lab.me{color:var(--ink);font-weight:800;font-size:15px}
+.th .lab.me{color:var(--ink);font-weight:800;font-size:18px;top:126px}
 .th .lab.end{color:var(--ink);font-weight:700}
 .th .lab .mel{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.05em;color:#fff;background:var(--acc);border-radius:999px;padding:2px 8px;margin-bottom:4px}
 .th .chev{position:absolute;top:95px;height:10px;overflow:hidden}
@@ -451,6 +481,10 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
 <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
 <symbol id="i-up" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+<symbol id="i-loc" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+<symbol id="i-walk" viewBox="0 0 24 24"><path d="M13 4a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3M10 22l2-7 3 3v6M8 12l2-5 4 1 3 4M10 7l-3 3"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M9 11V5a2 2 0 0 1 4 0v6M13 10V8a2 2 0 0 1 4 0v4M9 11 7.5 9.5a2 2 0 0 0-3 2.6L8 17c1.2 1.8 3 3 5 3h1a5 5 0 0 0 5-5v-3"/></symbol>
+<symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 17v5M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1Z"/></symbol>
 <symbol id="i-loc" viewBox="0 0 24 24"><path d="M20 10c0 4.99-5.54 10.19-7.4 11.8a1 1 0 0 1-1.2 0C9.54 20.19 4 14.99 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
 <symbol id="i-timer" viewBox="0 0 24 24"><path d="M10 2h4M12 14l3-3M12 22a8 8 0 1 0 0-16 8 8 0 1 0 0 16"/></symbol>
@@ -483,20 +517,24 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     <section class="view" id="v-transports" data-v="transports">
       <div class="trtop">
         <img class="logo" data-logo style="height:32px" alt="Grand Reims Mobilités">
-        <div class="seg" id="tr-tabs"><button data-trtab="departs">Prochains départs</button><button data-trtab="ligne">Ma ligne</button><button data-trtab="auto">Prochain départ</button></div>
+        <div class="seg" id="tr-tabs"><button data-trtab="departs">Prochains départs</button><button data-trtab="ligne">Ligne en direct</button><button data-trtab="perturb">Perturbations<span id="tr-pbadge"></span></button></div>
         <div style="flex:1"></div>
         <span id="tr-live"></span>
-        <button class="btn" id="tr-set"><svg class="i"><use href="#i-pin"/></svg><span id="tr-stopname">Arrêt</span></button>
+        <button class="btn" id="tr-set"><svg class="i"><use href="#i-loc"/></svg><span id="tr-stopname">Arrêt</span></button>
         <datalist id="tr-stops"></datalist>
       </div>
       <div class="trpane" id="tr-departs">
         <div class="card scroll" id="tr-board"></div>
-        <div class="trside"><div class="hero trdark" id="tr-hero"></div><div class="card" id="tr-side"></div></div>
+        <div class="trside"><div class="hero trdark" id="tr-hero"></div><div class="trhint" id="tr-side"><svg class="i"><use href="#i-hand"/></svg><span>Touche une ligne pour la suivre en direct.</span></div></div>
       </div>
       <div class="trpane" id="tr-ligne" hidden>
         <div class="ltbar" id="lt-bar"></div>
         <div class="ltrow"><div class="hero trdark" id="lt-hero"></div><div class="card" id="lt-info"></div></div>
         <div class="card" id="lt-th"></div>
+      </div>
+      <div class="trpane" id="tr-perturb" hidden>
+        <div class="card" id="pt-list"></div>
+        <div class="card scroll" id="pt-detail"></div>
       </div>
     </section>
 
@@ -575,7 +613,7 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V2.1 · 8 déc. 2026";
+const VERSION = "V2.2 · 8 déc. 2026";
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -1113,12 +1151,14 @@ function stopDeps(stopName, horizon = 240, t = nowT()) {
 function renderTransports() {
   const tab = C.trTab || "departs";
   $("#tr-tabs").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.trtab === tab));
-  $("#tr-departs").hidden = tab !== "departs"; $("#tr-ligne").hidden = tab === "departs";
-  if (tab !== "departs") { const m = tab === "auto" ? "auto" : "ligne"; if (!C.lt || C.lt.mode !== m) { C.lt = { ...(C.lt || {}), mode: m }; LT.key = ""; $("#lt-bar").innerHTML = ""; } }
+  $("#tr-departs").hidden = tab !== "departs"; $("#tr-ligne").hidden = tab !== "ligne"; $("#tr-perturb").hidden = tab !== "perturb";
+  if (C.lt && C.lt.mode === "auto") C.lt.mode = "ligne";
+  const pl = Math.max(0, ...[...new Set(lineDirsAt(C.stop).map((g) => g.line))].map((l) => lineLevel(l)).filter((n) => n < 4));
+  $("#tr-pbadge").innerHTML = pl ? `<i class="tlp" style="background:${["", "#c99400", "#e8590c", "#e03131"][pl]}">${TLV_PICTO[pl]}</i>` : "";
   $("#tr-stopname").textContent = C.stop;
-  $("#tr-live").innerHTML = `<span class="livetag small">${liveIc(RT.ok)}${RT.ok ? "Temps réel" : "Théorique"}</span>`;
+  $("#tr-live").innerHTML = `<span class="livetag small${RT.ok ? " on" : ""}">${liveIc(RT.ok)}${RT.ok ? "Temps réel" : "Horaires théoriques"}</span>`;
   if (!net) { $("#tr-board").innerHTML = `<div class="dim">${esc(NETERR || "Chargement des horaires…")}</div>`; return; }
-  if (tab === "departs") renderDeparts(); else renderLigne(!$("#lt-bar").children.length);
+  if (tab === "departs") renderDeparts(); else if (tab === "perturb") renderPerturb(); else renderLigne(!$("#lt-bar").children.length);
 }
 function renderDeparts() {
   const all = stopDeps(C.stop, 1600), groups = new Map();
@@ -1126,22 +1166,24 @@ function renderDeparts() {
   all.forEach((r) => { const k = r.line + "|" + norm(r.head); if (!groups.has(k)) groups.set(k, { line: r.line, head: r.head, list: [] }); groups.get(k).list.push(r); });
   const G = [...groups.values()].sort((a, b) => (a.list[0] ? a.list[0].t : 1e9) - (b.list[0] ? b.list[0].t : 1e9));
   const mine = (g) => g.line === C.line && norm(g.head) === norm(C.head);
+  const iso = paris().iso, seen = new Set(), A = [];
+  G.forEach((g) => trafficFor(g.line).filter((x) => tfActive(x, iso) && !(x.c && x.c.nat === "info")).forEach((x) => { if (!seen.has(x.id || x.t)) { seen.add(x.id || x.t); A.push([g.line, x]); } }));
   $("#tr-board").innerHTML = `<div class="dhead"><span>LIGNE</span><span>DIRECTION</span><span class="dts" style="font-size:12px"><span>PROCHAIN</span><span>PUIS</span><span></span></span></div>`
-    + G.map((g) => { const L = g.list.filter((r) => r.wait < 240), last = g.list[g.list.length - 1];
-      return `<div class="drow press${mine(g) ? " mine" : ""}${L.length ? "" : " none"}" data-lt="${esc(g.line)}|${esc(g.head)}">${badgeLv(g.line, 34)}<div style="min-width:0"><div class="dn">${ic("arrow", "font-size:16px;color:var(--dim)")}<span>${esc(g.head)}</span></div><div class="dsub">${mine(g) ? `<i class="tag">MON TRAJET</i> ` : ""}${last ? "dernier départ " + hm(last.t % 1440) : "plus de départ aujourd'hui"}</div></div>
-        <div class="dts">${L.length ? [0, 1, 2].map((i) => L[i] ? waitHTML(L[i], i ? "w1" : "w0") + (i === 0 ? "" : "") : `<span class="w1">—</span>`).join("") : `<span class="w1" style="grid-column:1/-1">—</span>`}</div></div>`; }).join("")
-    + (() => { const iso = paris().iso, seen = new Set(), A = [];
-      G.forEach((g) => trafficFor(g.line).filter((x) => tfActive(x, iso) && !(x.c && x.c.nat === "info")).forEach((x) => { if (!seen.has(x.id || x.t)) { seen.add(x.id || x.t); A.push([g.line, x]); } }));
-      return A.slice(0, 2).map(([l, x]) => `<div class="dalert" data-go-v="trafic">${lineBadge(l, 24)}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.t)}</span>${ic("arrow", "margin-left:auto;font-size:16px")}</div>`).join("");  })()
-    + `<div class="dleg">${[["#c99400", "travaux, déviation"], ["#e8590c", "perturbation"], ["#e03131", "ligne interrompue"], ["#8b9099", "travaux à venir"]].map(([c, t]) => `<span><i style="border-color:${c}"></i>${t}</span>`).join("")}<span><b class="lateC">3 min</b><span class="dly late">+3</span>retard</span><span><b class="earlyC">1 min</b><span class="dly early">−1</span>avance</span><span>${liveIc(true, 16)}temps réel</span></div>`;
-  // ma ligne en grand, à droite
-  const my = all.filter((r) => r.line === C.line && norm(r.head) === norm(C.head)).slice(0, 4);
-  $("#tr-hero").innerHTML = busCard(my, { track: false });
-  const lastMy = all.filter((r) => r.line === C.line && norm(r.head) === norm(C.head)).pop();
-  $("#tr-side").innerHTML = `<b style="font-size:15px">Mon trajet</b><div class="row" style="gap:10px">${badgeLv(C.line, 28)}<span style="font-weight:700">${esc(C.head)}</span></div>
-    <div class="small">Puis ${my.slice(1, 4).map((b) => `<b class="${lateCls(b)}">${hm(b.t % 1440)}</b>`).join(" · ") || "—"}</div>
-    <div class="small">Dernier départ <b>${lastMy ? hm(lastMy.t % 1440) : "—"}</b></div>
-    <div class="small" style="margin-top:4px">Touche une ligne pour la suivre en direct.</div>`;
+    + G.map((g) => { const L = g.list.filter((r) => r.wait < 240);
+      return `<div class="drow press${mine(g) ? " mine" : ""}${L.length ? "" : " none"}" data-lt="${esc(g.line)}|${esc(g.head)}">${badgeLv(g.line, 34)}<div class="dn">${ic("arrow", "font-size:16px;color:var(--dim)")}<span>${esc(g.head)}</span></div>
+        <div class="dts">${L.length ? [0, 1, 2].map((i) => L[i] ? waitHTML(L[i], i ? "w1" : "w0") : `<span class="w1">—</span>`).join("") : `<span class="w1" style="grid-column:1/-1">—</span>`}</div></div>`; }).join("")
+    + `<div style="margin-top:auto"></div>` + A.slice(0, 2).map(([l, x]) => `<div class="dalert" data-ptgo="${esc(x.id || "")}">${badgeLv(l, 22)}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(x.t)}</span>${ic("arrow", "margin-left:auto;font-size:16px")}</div>`).join("");
+  // mon trajet, carte sombre
+  const my = all.filter((r) => r.line === C.line && norm(r.head) === norm(C.head)), f = my[0], last = my[my.length - 1];
+  if (!f) { $("#tr-hero").innerHTML = `<div class="row">${badgeLv(C.line, 34)}<b style="font-size:18px">${esc(C.head)}</b></div><div class="dim" style="margin-top:12px">Plus de passage aujourd'hui.</div>`; return; }
+  const w = f.wait, leave = w - (C.walk || 0);
+  $("#tr-hero").innerHTML = `<div class="row">${badgeLv(C.line, 34)}<div style="min-width:0"><div style="font-size:18px;font-weight:700">${esc(C.head)}</div><div class="dim" style="font-size:13px">depuis ${esc(C.stop)}</div></div><span style="margin-left:auto">${liveIc(f.live, 22)}</span></div>
+    <div class="busmin"><span class="big ${lateCls(f)}" data-roll="busmin">${w < .75 ? "0" : Math.floor(w)}</span><small>min</small>${lateTag(f)}</div>
+    <div class="dim" style="font-size:15px">Passage ${hm(f.t % 1440)}</div>
+    <div class="trwalk"><svg class="i"><use href="#i-walk"/></svg>${leave <= 0 ? "Pars maintenant" : leave < 60 ? "Pars dans " + Math.floor(leave) + " min" : "Pars à " + hm((f.t - (C.walk || 0)) % 1440)}</div>
+    <div class="trsep"></div>
+    <div class="trkv"><span>Puis</span><b>${my.slice(1, 4).map((b) => `<span class="${lateCls(b)}">${hm(b.t % 1440)}</span>`).join(" · ") || "—"}</b></div>
+    <div class="trkv" style="margin-top:6px"><span>Dernier départ</span><b>${last ? hm(last.t % 1440) : "—"}</b></div>`;
 }
 function setupModal() {
   const LD = lineDirsAt(C.stop);
@@ -1157,10 +1199,77 @@ $("#v-transports").addEventListener("click", (e) => {
   const tb = e.target.closest("[data-trtab]"); if (tb) { C.trTab = tb.dataset.trtab; save(); $("#lt-bar").innerHTML = ""; renderTransports(); return; }
   if (e.target.closest("#tr-set")) { setupModal(); return; }
   const r = e.target.closest("[data-lt]"); if (r && !r.classList.contains("none")) { const [l, h] = r.dataset.lt.split("|"); C.lt = { mode: "ligne", line: l, head: h }; C.trTab = "ligne"; save(); LT.key = ""; $("#lt-bar").innerHTML = ""; renderTransports(); return; }
-  const m = e.target.closest("[data-ltmode]"); if (m) { C.lt = { ...(C.lt || {}), mode: m.dataset.ltmode }; save(); LT.key = ""; renderLigne(true); return; }
+  const pg = e.target.closest("[data-ptgo]"); if (pg) { PT.sel = pg.dataset.ptgo; C.trTab = "perturb"; save(); renderTransports(); return; }
+  const ps = e.target.closest("[data-pt]"); if (ps) { PT.sel = ps.dataset.pt; renderPerturb(); return; }
   const pk = e.target.closest("[data-ltp]"); if (pk) { const [l, h] = pk.dataset.ltp.split("|"); C.lt = { mode: "ligne", line: l, head: h }; save(); LT.key = ""; renderLigne(true); return; }
-  if (e.target.closest("#lt-test")) { SIM = SIM ? null : { r0: Date.now(), m0: paris().minF, speed: 30 }; LT.key = ""; renderLigne(true); toast(SIM ? "Test animé : le temps passe 30 fois plus vite" : "Retour à l'heure réelle", "play"); return; }
 });
+
+// ---- perturbations des lignes de l'arrêt ----
+const PT = { sel: null };
+const JOURS_L = ["dimanche", "lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi"];
+const dLong = (iso) => { const d = new Date(iso + "T12:00:00Z"); return `${JOURS_L[d.getUTCDay()]} ${d.getUTCDate()} ${MOIS[d.getUTCMonth()]}`; };
+const dShort = (iso) => { const d = new Date(iso + "T12:00:00Z"); return `${d.getUTCDate()} ${MOIS[d.getUTCMonth()]}`; };
+function itemLevel(x) { const t = norm([x.t, x.p].join(" ")); return x.c ? Math.max(1, x.c.niv | 0) : TLV_R.test(t) ? 3 : TLV_O.test(t) ? 2 : 1; }
+function itemShort(x) {
+  const e = (x.c && x.c.effets) || [], tr = /travaux/i.test(x.t);
+  if (e.includes("non_assure")) return "Courses non assurées";
+  if (e.includes("blocage")) return "Ligne bloquée";
+  if (e.includes("deviation")) return tr ? "Travaux, déviation" : "Déviation";
+  if (e.includes("deplacement")) return tr ? "Travaux, arrêts déplacés" : "Arrêts déplacés";
+  if (e.includes("horaires")) return "Horaires modifiés";
+  return x.t;
+}
+// nom d'arrêt lisible : celui des horaires si on le reconnaît, sinon en minuscules accentuées au mieux
+function prettyStop(n) {
+  const k = norm(n); if (net) { const p = net.P.find((q) => norm(q[0]) === k); if (p) return p[0]; }
+  return n.toLowerCase().replace(/(^|[\s'-])(\p{L})/gu, (a, b, c) => b + c.toUpperCase()).replace(/\b(De|Du|Des|La|Le|Les|Et|Au|Aux|À)\b/g, (w) => w.toLowerCase()).replace(/^./, (c) => c.toUpperCase());
+}
+function stopsOf(x) {
+  const by = new Map();
+  (x.b || []).forEach((bl) => {
+    const R = bl.r || [], txt = R.map((r) => r[0]).join(""), bold = R.filter((r) => r[1]).map((r) => r[0]);
+    const m = /^L'arr[êe]t\s*$/i.test((R[0] || [""])[0].trim()) && bold.length >= 1;
+    if (!m) { const k = "_" + by.size; by.set(k, { name: "", tag: "Info", rows: [txt] }); return; }
+    const stop = bold[0], dir = / dans le sens /i.test(txt) ? bold[1] : null, after = R.slice(R.findIndex((r) => r[0] === (dir || stop)) + 1);
+    const verb = after.filter((r) => !r[1]).map((r) => r[0]).join(" ").toLowerCase(), target = after.filter((r) => r[1]).map((r) => r[0]).join(" ");
+    const tag = /report/.test(verb) ? "Reporté" : /deplac|déplac/.test(verb) ? "Déplacé" : /desservi/.test(verb) ? "Non desservi" : "Modifié";
+    const g = by.get(stop) || { name: prettyStop(stop), tag, list: [] }; g.list = g.list || []; g.list.push({ dir: dir ? prettyStop(dir) : null, target, verb }); by.set(stop, g);
+  });
+  return [...by.values()];
+}
+function stopDetail(g) {
+  if (g.rows) return esc(g.rows.join(" "));
+  const fmt = (it) => { const t = it.target; if (/report/.test(it.verb)) { const m = t.match(/^arr[êe]t\s+(.+?)(\s+de la ligne.*)?$/i); return m ? `à l'arrêt <b>${esc(prettyStop(m[1]))}</b>${esc(m[2] || "")}` : esc(t); } return esc(t); };
+  const same = g.list.length > 1 && g.list.every((it) => it.target === g.list[0].target);
+  if (same || g.list.every((it) => !it.dir)) return fmt(g.list[0]) + (same ? ", dans les deux sens" : "");
+  return g.list.map((it) => `${it.dir ? `<b>vers ${esc(it.dir)}</b> : ` : ""}${fmt(it)}`).join("<br>");
+}
+function renderPerturb() {
+  const iso = paris().iso, lines = [...new Set(lineDirsAt(C.stop).map((g) => g.line))], rows = [];
+  lines.forEach((l) => { const its = trafficFor(l).filter((x) => !(x.c && x.c.nat === "info") && (!x.end || x.end >= iso)); if (!its.length) rows.push({ l, ok: true }); else its.forEach((x) => rows.push({ l, x, soon: !!(x.start && x.start > iso), n: itemLevel(x) })); });
+  rows.sort((a, b) => (a.ok - b.ok) || (a.soon - b.soon) || ((b.n || 0) - (a.n || 0)));
+  const items = rows.filter((r) => r.x); if (!items.some((r) => (r.x.id || r.x.t) === PT.sel)) PT.sel = items[0] ? items[0].x.id || items[0].x.t : null;
+  $("#pt-list").innerHTML = `<div class="k">MES LIGNES · ${esc(C.stop.toUpperCase())}</div>` + rows.map((r) => r.ok
+    ? `<div class="ptrow">${badgeLv(r.l, 30)}<span class="ok">${ic("check")}Trafic normal</span></div>`
+    : `<button class="ptrow${(r.x.id || r.x.t) === PT.sel ? " on" : ""}${r.soon ? " soon" : ""}" data-pt="${esc(r.x.id || r.x.t)}">${badgeLv(r.l, 30)}<span style="flex:1;min-width:0"><b>${esc(itemShort(r.x))}</b><small>${r.soon ? "à partir du " + dShort(r.x.start) : r.x.end ? "jusqu'au " + dShort(r.x.end) : "en cours"}</small></span>${ic("chev", "color:var(--dim)")}</button>`).join("")
+    + `<div class="small" style="margin-top:auto;padding:6px">Les lignes de ton arrêt. Les travaux annoncés mais pas encore commencés apparaissent en gris.</div>`;
+  const R = items.find((r) => (r.x.id || r.x.t) === PT.sel);
+  if (!R) { $("#pt-detail").innerHTML = `<div class="ptok" style="background:color-mix(in srgb,#16a34a 14%,transparent);color:#15803d">${ic("check")}Rien à signaler sur les lignes de ${esc(C.stop)}.</div>`; return; }
+  const x = R.x, n = R.soon ? 4 : R.n, col = ["", "#c99400", "#e8590c", "#e03131", "#8b9099"][n];
+  const cat = R.soon ? "À VENIR" : ["", /travaux/i.test(x.t) ? "TRAVAUX · DÉVIATION" : "DÉVIATION", "PERTURBATION", "LIGNE INTERROMPUE"][n];
+  const S = stopsOf(x), dirs = new Set(S.flatMap((g) => (g.list || []).map((it) => it.dir)).filter(Boolean));
+  const touched = S.some((g) => g.name && norm(g.name) === norm(C.stop));
+  let dates = "", bar = "";
+  if (x.start && x.end) {
+    const d0 = Date.parse(x.start), d1 = Date.parse(x.end) + 864e5, now = Date.parse(iso), f = Math.max(0, Math.min(1, (now - d0) / (d1 - d0))), left = Math.round((d1 - now) / 864e5) - 1;
+    dates = `<div class="row" style="justify-content:space-between"><span class="row" style="gap:8px">${ic("cal")}Du ${dLong(x.start)} au ${dLong(x.end)}</span><b>${now < d0 ? "dans " + Math.round((d0 - now) / 864e5) + " jours" : left > 0 ? "encore " + left + " jour" + (left > 1 ? "s" : "") : "dernier jour"}</b></div>`;
+    bar = `<div class="ptbar"><i style="width:${f * 100}%;background:${col}"></i></div>`;
+  } else if (x.p) dates = `<div class="row" style="gap:8px">${ic("cal")}${esc(x.p)}</div>`;
+  $("#pt-detail").innerHTML = `<div class="row" style="gap:14px">${badgeLv(R.l, 44)}<span class="ptcat" style="background:color-mix(in srgb,${col} 20%,transparent);color:color-mix(in srgb,${col} 70%,#000)">${cat}</span><span class="small" style="margin-left:auto">${dirs.size > 1 ? "les deux sens" : dirs.size ? "vers " + esc([...dirs][0]) : ""}</span></div>
+    <h2 class="ptt">${esc(x.t)}</h2>${dates}${bar}
+    <div class="ptok" style="${touched ? "background:color-mix(in srgb,#e8590c 14%,transparent);color:#b4400b" : "background:color-mix(in srgb,#16a34a 14%,transparent);color:#15803d"}">${ic(touched ? "alert" : "check")}${touched ? `Ton arrêt ${esc(C.stop)} est touché.` : `Ton arrêt ${esc(C.stop)} n'est pas touché.`}</div>
+    ${S.length ? `<div class="ptk" style="margin:6px 0 0">ARRÊTS TOUCHÉS</div>` + S.map((g) => `<div class="ptst"><b>${esc(g.name || "")}</b><span class="tg${/non/i.test(g.tag) ? " na" : ""}">${esc(g.tag)}</span><div class="dt">${stopDetail(g)}</div></div>`).join("") : x.p ? `<p class="dim" style="margin:0">${esc(x.p)}</p>` : ""}`;
+}
 
 // ---- ligne en direct : 5 arrêts avant le mien, les 2 suivants, le bus qui arrive ----
 const LT = { key: "", el: null };
@@ -1176,7 +1285,7 @@ function tripAt(r, t) {
 }
 function ltPick() {
   const L = stopDeps(C.stop, 240), lt = C.lt || { mode: "ligne", line: C.line, head: C.head };
-  const pool = lt.mode === "auto" ? L : L.filter((r) => r.line === (lt.line || C.line) && norm(r.head) === norm(lt.head || C.head));
+  const pool = L.filter((r) => r.line === (lt.line || C.line) && norm(r.head) === norm(lt.head || C.head));
   return { lt, r: pool[0], next: pool.slice(1, 3) };
 }
 function renderLigne(full) {
@@ -1184,34 +1293,32 @@ function renderLigne(full) {
   const t = nowT(), { lt, r, next } = ltPick();
   if (full) {
     const LD = lineDirsAt(C.stop), cur = { line: lt.line || C.line, head: lt.head || C.head };
-    $("#lt-bar").innerHTML = `<div class="ltpick">${lt.mode === "auto" ? `<span class="small" style="align-self:center">Toutes les lignes de ${esc(C.stop)} : on suit le premier bus qui part, puis le suivant, quelle que soit la ligne.</span>` : LD.slice().sort((x, y) => (y.line === cur.line && norm(y.head) === norm(cur.head)) - (x.line === cur.line && norm(x.head) === norm(cur.head))).map((g) => `<button data-ltp="${esc(g.line)}|${esc(g.head)}" class="${g.line === cur.line && norm(g.head) === norm(cur.head) ? "on" : ""}">${badgeLv(g.line, 30)}${esc(g.head)}</button>`).join("")}</div>
-      <button class="btn${SIM ? " on" : ""}" id="lt-test">${ic(SIM ? "x" : "play")}${SIM ? "Arrêter le test" : "Test animé"}</button>`;
+    $("#lt-bar").innerHTML = `<div class="ltpick">${LD.slice().sort((x, y) => (y.line === cur.line && norm(y.head) === norm(cur.head)) - (x.line === cur.line && norm(x.head) === norm(cur.head))).map((g) => `<button data-ltp="${esc(g.line)}|${esc(g.head)}" class="${g.line === cur.line && norm(g.head) === norm(cur.head) ? "on" : ""}">${badgeLv(g.line, 30)}<span class="ar">→</span>${esc(g.head)}</button>`).join("")}</div>`;
   }
   if (!r) { LT.key = ""; $("#lt-hero").innerHTML = `<div class="dim">Pas de passage dans les 4 prochaines heures.</div>`; $("#lt-info").innerHTML = ""; $("#lt-th").innerHTML = ""; return; }
   const T = tripAt(r, t), p = T.p, m = r.i, nS = p.nS, col = r.c && r.c[0] !== "#" ? "#" + r.c : r.c || "var(--acc)";
-  const w0 = Math.max(0, m - 5), w1 = Math.min(nS - 1, m + 2), n = w1 - w0 + 1, cutL = w0 > 0, cutR = w1 < nS - 1;
-  const a = cutL ? 7 : 3, z = cutR ? 93 : 97, X = (j) => a + (n > 1 ? j / (n - 1) : 0) * (z - a);
+  const w0 = Math.max(0, m - 6), w1 = m, n = w1 - w0 + 1, cutL = w0 > 0, cutR = false;
+  const a = cutL ? 7 : 4, z = 82, X = (j) => a + (n > 1 ? j / (n - 1) : 0) * (z - a);
   const posX = (pos) => pos <= w0 ? (pos < w0 ? (cutL ? 2 : Math.max(0, a - 3)) : X(0)) : pos >= w1 ? X(n - 1) + (pos > w1 ? 2 : 0) : (() => { const j = Math.floor(pos - w0), f = pos - w0 - j; return X(j) + (X(j + 1) - X(j)) * f; })();
   const key = r.pat + ":" + r.k + ":" + r.off;
   const wait = Math.max(0, T.dp(m) - t), b = { ...r, wait, t: T.dp(m) };
   // carte du bus suivi
   $("#lt-hero").innerHTML = `<div class="row">${badgeLv(r.line, 34)}<div style="min-width:0"><div style="font-size:18px;font-weight:700">${esc(r.head)}</div><div class="dim" style="font-size:13px">à ${esc(C.stop)}</div></div><span style="margin-left:auto">${liveIc(r.live, 22)}</span></div>
-    <div class="busmin"><span class="big ${lateCls(b)}" style="font-size:96px">${wait < .75 ? "0" : Math.max(1, Math.floor(wait))}</span><small>min</small>${lateTag(b)}</div>
-    <div class="dim" style="font-size:15px">${T.atStop && T.i === m ? "Le bus est à l'arrêt" : T.state === "before" ? "Part du terminus à " + hm(T.dp(0) % 1440) : "Passage " + hm(T.dp(m) % 1440)}${lateOf(b) >= 1 ? ` · <b class="lateC">${lateOf(b)} min de retard</b>` : lateOf(b) <= -1 ? ` · <b class="earlyC">${-lateOf(b)} min d'avance</b>` : ""}</div>`;
+    <div class="busmin"><span class="big ${lateCls(b)}" style="font-size:88px">${wait < .75 ? "0" : Math.max(1, Math.floor(wait))}</span><small>min</small>${lateTag(b)}</div>
+    <div class="dim" style="font-size:15px">${T.atStop && T.i === m ? "Le bus est à l'arrêt" : "Passage " + hm(T.dp(m) % 1440)}</div>`;
   const left = Math.max(0, m - Math.max(0, T.next)), dur = Math.round(T.at(nS - 1) - T.dp(m));
   $("#lt-info").innerHTML = `<div><div class="k">ARRIVÉE AU TERMINUS</div><b>${hm(T.at(nS - 1) % 1440)}</b><div class="small">${esc(qStop(p.stops[nS - 1]))}</div></div>
     <div><div class="k">LE BUS EST À</div><b>${T.state === "before" ? "—" : left === 0 ? "ton arrêt" : left + " arrêt" + (left > 1 ? "s" : "")}</b><div class="small">${T.state === "before" ? "pas encore parti" : "de " + esc(C.stop)}</div></div>
-    <div><div class="k">${lt.mode === "auto" ? "ENSUITE" : "BUS SUIVANTS"}</div><b style="font-size:22px;line-height:1.5">${next.map((x) => `<span class="${lateCls(x)}">${lt.mode === "auto" ? x.line + " " : ""}${hm(x.t % 1440)}</span>`).join(" · ") || "—"}</b><div class="small">trajet jusqu'au terminus ${dur} min</div></div>`;
+    <div><div class="k">BUS SUIVANTS</div><b>${next.map((x) => `<span class="${lateCls(x)}">${Math.max(1, Math.floor(x.t - t))} min</span>`).join(" · ") || "—"}</b><div class="small">${next[0] && next[0].live ? "temps réel" : "horaires théoriques"}</div></div>`;
   // thermomètre : construit une fois par bus suivi, puis seulement mis à jour (le bus glisse)
   if (LT.key !== key || full || !$("#lt-th .th")) {
     const switched = LT.key && LT.key !== key; LT.key = key;
     const stops = []; for (let i = w0; i <= w1; i++) stops.push(i);
-    $("#lt-th").innerHTML = `<div class="row" style="justify-content:space-between;padding:0 6px"><b style="font-size:16px;display:flex;align-items:center;gap:8px">${lineBadge(r.line, 22)} vers ${esc(r.head)}</b><span class="small">5 arrêts avant le tien et 2 après${cutL ? " · " + w0 + " arrêts plus tôt depuis " + esc(qStop(p.stops[0])) : ""}</span></div>
-      <div class="th" style="--c:${col}"><i class="bg"></i><i class="fg"></i>${cutL ? `<span class="cut past" style="left:${a - 4}%"><i></i><i></i><i></i></span>` : ""}${cutR ? `<span class="cut" style="left:${z + 3.5}%"><i></i><i></i><i></i></span>` : ""}
-      ${stops.map((i, j) => `<span class="dot${i === m ? " me" : ""}" data-i="${i}" style="left:${X(j)}%"></span><div class="lab${i === m ? " me" : ""}${i === w1 && !cutR ? " end" : ""}" data-i="${i}" style="left:${X(j)}%">${i === m ? `<span class="mel">TON ARRÊT</span><br>` : ""}${esc(qStop(p.stops[i]))}<b></b></div>`).join("")}
+    $("#lt-th").innerHTML = `<div class="ptk" style="margin:0 6px">LES ARRÊTS AVANT LE TIEN${cutL ? " · " + w0 + " arrêts plus tôt depuis " + esc(qStop(p.stops[0])) : ""}</div>
+      <div class="th" style="--c:${col}"><i class="bg" style="right:auto;width:${z}%"></i><i class="fg"></i><span class="tail" style="left:${z + 3}%;width:${97 - z - 3}%"></span>${cutL ? `<span class="cut past" style="left:${a - 4}%"><i></i><i></i><i></i></span>` : ""}${cutR ? `<span class="cut" style="left:${z + 3.5}%"><i></i><i></i><i></i></span>` : ""}
+      ${stops.map((i, j) => `<span class="dot${i === m ? " me" : ""}" data-i="${i}" style="left:${X(j)}%"></span><div class="lab${i === m ? " me" : ""}${i === w1 && !cutR ? " end" : ""}" data-i="${i}" style="left:${X(j)}%">${esc(qStop(p.stops[i]))}<b></b></div>`).join("")}
       <span class="halo" hidden></span><span class="chev" hidden><span>${'<svg viewBox="0 0 16 10"><path d="M5 1.5 9 5 5 8.5"/></svg>'.repeat(40)}</span></span>
-      <div class="bus"><div class="bb"><span class="bi">${ic("bus")}</span><span class="bt"></span>${liveIc(r.live, 18)}</div><i class="tip"></i></div></div>
-      <div class="ltfoot">${SIM ? `<b class="simclk" style="color:var(--acc)"></b>` : ""}<span style="margin-left:auto">${lt.mode === "auto" ? "Prochain départ : on change de bus dès qu'il quitte ton arrêt" : "On passe au bus suivant dès qu'il quitte ton arrêt"}</span></div>`;
+      <div class="bus"><div class="bb"><span class="bi">${ic("bus")}</span><span class="bt"></span>${liveIc(r.live, 18)}</div><i class="tip"></i></div></div>`;
     if (switched && MO) { const th = $("#lt-th .th"); MO.animate(th, { opacity: [0, 1], transform: ["translateX(60px)", "translateX(0px)"] }, { type: "spring", stiffness: 180, damping: 22 }); toast("Bus suivant · " + r.line + " " + hm(T.dp(m) % 1440), "bus"); }
   }
   const th = $("#lt-th .th"), bx = posX(T.pos), moving = T.state === "run" && !T.atStop;
@@ -1226,7 +1333,6 @@ function renderLigne(full) {
   const bus = th.querySelector(".bus"); bus.style.left = Math.max(0, Math.min(100, bx)) + "%"; bus.style.transform = `translateX(-${bx < 12 ? 12 : bx > 88 ? 88 : 50}%)`; bus.classList.toggle("stop", T.atStop);
   const ahead = T.pos < w0 - .5 && T.state !== "before";
   bus.querySelector(".bt").textContent = T.state === "before" ? "au départ · " + hm(T.dp(0) % 1440) : wait < .75 ? (T.atStop && T.i === m ? "à quai" : "arrive") : Math.max(1, Math.floor(wait)) + " min" + (ahead ? " · à " + (m - T.next) + " arrêts" : "");
-  const sc = $("#lt-th .simclk"); if (sc) sc.textContent = "Test animé · " + hm(Math.floor(t) % 1440);
 }
 setInterval(() => { if (VIEW === "transports" && (C.trTab || "departs") !== "departs" && !$("#tr-ligne").hidden) renderLigne(false); if (SIM && Date.now() - SIM.r0 > 6 * 60000) { SIM = null; LT.key = ""; } }, 300);
 
