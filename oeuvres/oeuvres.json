@@ -1,0 +1,429 @@
+{
+ "at": "2026-12-08T11:01:47Z",
+ "items": [
+  {
+   "t": "La Joconde",
+   "a": "Léonard de Vinci",
+   "d": "1503",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q12418.jpg",
+   "th": "oeuvres/wd-Q12418-t.jpg"
+  },
+  {
+   "t": "La Jeune Fille à la perle",
+   "a": "Johannes Vermeer",
+   "d": "1665",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q185372.jpg",
+   "th": "oeuvres/wd-Q185372-t.jpg"
+  },
+  {
+   "t": "La Liberté guidant le peuple",
+   "a": "Eugène Delacroix",
+   "d": "1830",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q29530.jpg",
+   "th": "oeuvres/wd-Q29530-t.jpg"
+  },
+  {
+   "t": "La Ronde de nuit",
+   "a": "Rembrandt",
+   "d": "1642",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q219831.jpg",
+   "th": "oeuvres/wd-Q219831-t.jpg"
+  },
+  {
+   "t": "Les Ménines",
+   "a": "Diego Vélasquez",
+   "d": "1656",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q208758.jpg",
+   "th": "oeuvres/wd-Q208758-t.jpg"
+  },
+  {
+   "t": "La Naissance de Vénus",
+   "a": "Sandro Botticelli",
+   "d": "1485",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q151047.jpg",
+   "th": "oeuvres/wd-Q151047-t.jpg"
+  },
+  {
+   "t": "Les Mangeurs de pommes de terre",
+   "a": "Vincent van Gogh",
+   "d": "1885",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q154469.jpg",
+   "th": "oeuvres/wd-Q154469-t.jpg"
+  },
+  {
+   "t": "Impression, Soleil levant",
+   "a": "Claude Monet",
+   "d": "1872",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q328523.jpg",
+   "th": "oeuvres/wd-Q328523-t.jpg"
+  },
+  {
+   "t": "La Mort de Socrate",
+   "a": "Jacques-Louis David",
+   "d": "1787",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1752990.jpg",
+   "th": "oeuvres/wd-Q1752990-t.jpg"
+  },
+  {
+   "t": "L'Origine du monde",
+   "a": "Gustave Courbet",
+   "d": "1866",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q334138.jpg",
+   "th": "oeuvres/wd-Q334138-t.jpg"
+  },
+  {
+   "t": "Le Baiser",
+   "a": "Gustav Klimt",
+   "d": "1907",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q698487.jpg",
+   "th": "oeuvres/wd-Q698487-t.jpg"
+  },
+  {
+   "t": "La Dame à l'hermine",
+   "a": "Léonard de Vinci",
+   "d": "1490",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q474338.jpg",
+   "th": "oeuvres/wd-Q474338-t.jpg"
+  },
+  {
+   "t": "Salvator Mundi",
+   "a": "Léonard de Vinci",
+   "d": "1500",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1892745.jpg",
+   "th": "oeuvres/wd-Q1892745-t.jpg"
+  },
+  {
+   "t": "Le Jardin des délices",
+   "a": "Jérôme Bosch",
+   "d": "1490",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q321303.jpg",
+   "th": "oeuvres/wd-Q321303-t.jpg"
+  },
+  {
+   "t": "Le Voyageur contemplant une mer de nuages",
+   "a": "Caspar David Friedrich",
+   "d": "1817",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q311243.jpg",
+   "th": "oeuvres/wd-Q311243-t.jpg"
+  },
+  {
+   "t": "Le Radeau de la Méduse",
+   "a": "Théodore Géricault",
+   "d": "1819",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q212616.jpg",
+   "th": "oeuvres/wd-Q212616-t.jpg"
+  },
+  {
+   "t": "Le Déjeuner sur l'herbe",
+   "a": "Édouard Manet",
+   "d": "1863",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q152509.jpg",
+   "th": "oeuvres/wd-Q152509-t.jpg"
+  },
+  {
+   "t": "La Maja nue",
+   "a": "Francisco de Goya",
+   "d": "1795",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q152867.jpg",
+   "th": "oeuvres/wd-Q152867-t.jpg"
+  },
+  {
+   "t": "La Leçon d'anatomie du docteur Tulp",
+   "a": "Rembrandt",
+   "d": "1632",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q661378.jpg",
+   "th": "oeuvres/wd-Q661378-t.jpg"
+  },
+  {
+   "t": "Tres de mayo",
+   "a": "Francisco de Goya",
+   "d": "1814",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1091086.jpg",
+   "th": "oeuvres/wd-Q1091086-t.jpg"
+  },
+  {
+   "t": "La Laitière",
+   "a": "Johannes Vermeer",
+   "d": "1660",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q167605.jpg",
+   "th": "oeuvres/wd-Q167605-t.jpg"
+  },
+  {
+   "t": "Bal du moulin de la Galette",
+   "a": "Auguste Renoir",
+   "d": "1876",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q683274.jpg",
+   "th": "oeuvres/wd-Q683274-t.jpg"
+  },
+  {
+   "t": "Les Époux Arnolfini",
+   "a": "Jan van Eyck",
+   "d": "1434",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q220859.jpg",
+   "th": "oeuvres/wd-Q220859-t.jpg"
+  },
+  {
+   "t": "Champ de blé aux corbeaux",
+   "a": "Vincent van Gogh",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q634122.jpg",
+   "th": "oeuvres/wd-Q634122-t.jpg"
+  },
+  {
+   "t": "Olympia",
+   "a": "Édouard Manet",
+   "d": "1863",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q737062.jpg",
+   "th": "oeuvres/wd-Q737062-t.jpg"
+  },
+  {
+   "t": "Iris",
+   "a": "Vincent van Gogh",
+   "d": "1889",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2282256.jpg",
+   "th": "oeuvres/wd-Q2282256-t.jpg"
+  },
+  {
+   "t": "Le Serment des Horaces",
+   "a": "Jacques-Louis David",
+   "d": "1784",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q476458.jpg",
+   "th": "oeuvres/wd-Q476458-t.jpg"
+  },
+  {
+   "t": "Le Printemps",
+   "a": "Sandro Botticelli",
+   "d": "1480",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q549847.jpg",
+   "th": "oeuvres/wd-Q549847-t.jpg"
+  },
+  {
+   "t": "Vue de Delft",
+   "a": "Johannes Vermeer",
+   "d": "1661",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q523974.jpg",
+   "th": "oeuvres/wd-Q523974-t.jpg"
+  },
+  {
+   "t": "La Mort de Marat",
+   "a": "Jacques-Louis David",
+   "d": "1793",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q636537.jpg",
+   "th": "oeuvres/wd-Q636537-t.jpg"
+  },
+  {
+   "t": "Vénus d'Urbin",
+   "a": "Titien",
+   "d": "1538",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q727875.jpg",
+   "th": "oeuvres/wd-Q727875-t.jpg"
+  },
+  {
+   "t": "Terrasse du café le soir",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1025704.jpg",
+   "th": "oeuvres/wd-Q1025704-t.jpg"
+  },
+  {
+   "t": "Portrait de Ginevra de' Benci",
+   "a": "Léonard de Vinci",
+   "d": "1476",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1267893.jpg",
+   "th": "oeuvres/wd-Q1267893-t.jpg"
+  },
+  {
+   "t": "Chasseurs dans la neige",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1565",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q500985.jpg",
+   "th": "oeuvres/wd-Q500985-t.jpg"
+  },
+  {
+   "t": "La Vierge, l'Enfant Jésus et sainte Anne",
+   "a": "Léonard de Vinci",
+   "d": "1511",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q563727.jpg",
+   "th": "oeuvres/wd-Q563727-t.jpg"
+  },
+  {
+   "t": "L'Enfant bleu",
+   "a": "Thomas Gainsborough",
+   "d": "1770",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q604761.jpg",
+   "th": "oeuvres/wd-Q604761-t.jpg"
+  },
+  {
+   "t": "L'Agneau mystique",
+   "a": "Jan van Eyck",
+   "d": "1432",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q734834.jpg",
+   "th": "oeuvres/wd-Q734834-t.jpg"
+  },
+  {
+   "t": "Un bar aux Folies Bergère",
+   "a": "Édouard Manet",
+   "d": "1882",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1245354.jpg",
+   "th": "oeuvres/wd-Q1245354-t.jpg"
+  },
+  {
+   "t": "Les Proverbes flamands",
+   "a": "Pieter Brueghel l'Ancien",
+   "d": "1559",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q533619.jpg",
+   "th": "oeuvres/wd-Q533619-t.jpg"
+  },
+  {
+   "t": "La Madone Sixtine",
+   "a": "Raphaël",
+   "d": "1512",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q328079.jpg",
+   "th": "oeuvres/wd-Q328079-t.jpg"
+  },
+  {
+   "t": "Le Café de nuit",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q674846.jpg",
+   "th": "oeuvres/wd-Q674846-t.jpg"
+  },
+  {
+   "t": "La Reddition de Bréda",
+   "a": "Diego Vélasquez",
+   "d": "1634",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1133420.jpg",
+   "th": "oeuvres/wd-Q1133420-t.jpg"
+  },
+  {
+   "t": "Madonna Benois",
+   "a": "Léonard de Vinci",
+   "d": "1480",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1142058.jpg",
+   "th": "oeuvres/wd-Q1142058-t.jpg"
+  },
+  {
+   "t": "Le Sacre de Napoléon",
+   "a": "Jacques-Louis David",
+   "d": "1807",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1231009.jpg",
+   "th": "oeuvres/wd-Q1231009-t.jpg"
+  },
+  {
+   "t": "La Nuit étoilée",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1464531.jpg",
+   "th": "oeuvres/wd-Q1464531-t.jpg"
+  },
+  {
+   "t": "Vénus endormie",
+   "a": "Giorgione",
+   "d": "1509",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q500812.jpg",
+   "th": "oeuvres/wd-Q500812-t.jpg"
+  },
+  {
+   "t": "La Neuvième Vague",
+   "a": "Ivan Aïvazovski",
+   "d": "1850",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1070896.jpg",
+   "th": "oeuvres/wd-Q1070896-t.jpg"
+  },
+  {
+   "t": "Saturne dévorant un de ses enfants",
+   "a": "Francisco de Goya",
+   "d": "1820",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1150997.jpg",
+   "th": "oeuvres/wd-Q1150997-t.jpg"
+  },
+  {
+   "t": "L'Église d'Auvers-sur-Oise",
+   "a": "Vincent van Gogh",
+   "d": "1890",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1213917.jpg",
+   "th": "oeuvres/wd-Q1213917-t.jpg"
+  },
+  {
+   "t": "La Vigne rouge",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1926628.jpg",
+   "th": "oeuvres/wd-Q1926628-t.jpg"
+  },
+  {
+   "t": "La Maison jaune",
+   "a": "Vincent van Gogh",
+   "d": "1888",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q2200610.jpg",
+   "th": "oeuvres/wd-Q2200610-t.jpg"
+  },
+  {
+   "t": "La Belle Ferronnière",
+   "a": "Léonard de Vinci",
+   "d": "1495",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q656434.jpg",
+   "th": "oeuvres/wd-Q656434-t.jpg"
+  },
+  {
+   "t": "Un dimanche après-midi à l'Île de la Grande Jatte",
+   "a": "Georges Seurat",
+   "d": "1884",
+   "src": "Wikimedia Commons",
+   "img": "oeuvres/wd-Q1044742.jpg",
+   "th": "oeuvres/wd-Q1044742-t.jpg"
+  }
+ ]
+}
