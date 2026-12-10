@@ -411,6 +411,40 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-content:start}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start}
 #v-resto{grid-template-rows:auto minmax(0,1fr);gap:16px}
+#v-elec{grid-template-rows:auto minmax(0,1fr);gap:16px}
+#el-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-content:start}
+.tday{border-radius:26px;padding:22px 24px;display:flex;flex-direction:column;gap:6px;color:#fff;position:relative;overflow:hidden}
+.tday .k{font-size:13px;font-weight:800;letter-spacing:.08em;opacity:.85}
+.tday .c{font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1}
+.tday .p{font-size:16px;font-weight:600;opacity:.92}
+.tday .now{margin-top:8px;display:flex;align-items:baseline;flex-wrap:wrap;column-gap:8px;font-size:15px;font-weight:600}.tday .now b{white-space:nowrap}
+.tday .now b{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.tday.t-bleu{background:linear-gradient(135deg,#2f6bff,#1d4ed8)}
+.tday.t-blanc{background:linear-gradient(135deg,#ffffff,#e7eaf0);color:#1b2333}
+.tday.t-rouge{background:linear-gradient(135deg,#f0443a,#b91c1c)}
+.tday.t-inconnu{background:var(--chip);color:var(--ink)}
+.tday .ic{position:absolute;right:-18px;top:-18px;font-size:120px;opacity:.14}
+.trow2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ttab{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:16px}
+.ttab th{font-size:12px;font-weight:800;letter-spacing:.06em;color:var(--dim);text-align:right;padding:0 10px}
+.ttab th:first-child{text-align:left}
+.ttab td{padding:10px;text-align:right;font-weight:700;background:var(--chip)}
+.ttab td:first-child{text-align:left;border-radius:12px 0 0 12px;display:flex;align-items:center;gap:10px}.ttab td:last-child{border-radius:0 12px 12px 0}
+.ttab td.on{background:var(--acc);color:#fff}
+.tdot{width:16px;height:16px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.18)}
+.tcnt{display:flex;flex-direction:column;gap:14px}
+.tcnt .r{display:grid;grid-template-columns:90px 1fr auto;align-items:center;gap:12px;font-weight:700}
+.tcnt .bar{height:14px;border-radius:7px;background:var(--chip);overflow:hidden;display:flex}
+.tcnt .bar i{display:block;height:100%}
+.tcnt .n{font-size:15px;text-align:right;min-width:110px}.tcnt .n b{font-size:22px}
+.tcal{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:8px}
+.tcal .h{font-size:12px;font-weight:800;color:var(--dim);text-align:center;padding-bottom:2px}
+.tcal .d{height:40px;border-radius:12px;display:grid;place-items:center;font-size:15px;font-weight:700;background:var(--chip);color:var(--dim)}
+.tcal .d.bleu{background:#2f6bff;color:#fff}.tcal .d.blanc{background:#fff;color:#1b2333;box-shadow:inset 0 0 0 1.5px #d4d8e2}.tcal .d.rouge{background:#e5342b;color:#fff}
+.tcal .d.today{outline:3px solid var(--ink);outline-offset:2px}
+.tcal .d.next{opacity:.75;background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.25) 0 4px,transparent 4px 8px)}
+.tcal .d.out{visibility:hidden}
+.tnav{display:flex;align-items:center;gap:10px}.tnav b{font-size:20px;flex:1;text-transform:capitalize}
 #ru-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-content:start}
 .ruh{grid-column:1/-1;display:flex;align-items:center;gap:18px}
 .ruh .ic{width:64px;height:64px;border-radius:20px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:32px;flex:none}
@@ -635,6 +669,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
 <symbol id="i-bulboff" viewBox="0 0 24 24"><path d="M16.8 11.2c.8-.9 1.2-2 1.2-3.2a6 6 0 0 0-9.3-5M6.3 6.3A5.8 5.8 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5M9 18h6M10 22h4M2 2l20 20"/></symbol>
 <symbol id="i-tv" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="2"/><path d="m17 2-5 5-5-5"/></symbol>
 <symbol id="i-door" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.2a.5.5 0 0 0 .4.8H11l-1 8 8.5-11.2a.5.5 0 0 0-.4-.8H12l1-8Z"/></symbol>
 <symbol id="i-cook" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></symbol>
 <symbol id="i-flake" viewBox="0 0 24 24"><path d="M2 12h20M12 2v20M20 16l-4-4 4-4M4 8l4 4-4 4M16 4l-4 4-4-4M8 20l4-4 4 4"/></symbol>
 <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5Z"/></symbol>
@@ -731,6 +766,11 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
       </div>
     </section>
 
+    <section class="view" id="v-elec" data-v="elec">
+      <div class="head"><h1 class="h1">Électricité</h1><span class="small">Option Tempo EDF</span><span class="small" id="el-at" style="margin-left:auto"></span></div>
+      <div class="scroll pg" id="el-body"></div>
+    </section>
+
     <section class="view" id="v-resto" data-v="resto">
       <div class="head"><h1 class="h1">Resto U</h1><div id="ru-days" class="row" style="flex-wrap:wrap;gap:8px"></div><span class="small" id="ru-at" style="margin-left:auto"></span></div>
       <div class="scroll pg" id="ru-body"></div>
@@ -783,8 +823,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V3.0 · 8 déc. 2026";
-const NOTES = ["Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V3.1 · 10 déc. 2026";
+const NOTES = ["Nouvel onglet Électricité : jours Tempo EDF, tarifs, jours restants et calendrier", "Actu mises à jour toutes les 2 heures", "Resto U : nouvelle source pour les menus", "Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -891,6 +931,7 @@ const MODS = {
   meteo: { n: "Météo", i: "cloudsun", d: "Maintenant, cette nuit, 7 jours" },
   actu: { n: "Actu", i: "news", d: "Titres des flux RSS" },
   resto: { n: "Resto U", i: "cook", d: "Menu du Moulin de la Housse" },
+  elec: { n: "Électricité", i: "bolt", d: "Jours Tempo EDF et tarifs" },
   trafic: { n: "Info trafic", i: "alert", d: "Perturbations du réseau" },
   art: { n: "Mode Art", i: "art", d: "Écran de veille, œuvres et heure" },
   galerie: { n: "Galerie", i: "grid", d: "Choisir les modules" },
@@ -1606,6 +1647,51 @@ function renderTrafic() {
 
 /* ================= actu ================= */
 let AC_ = { items: [], at: null, cat: "Tout" };
+// ---------- Électricité : jours Tempo EDF ----------
+// Couleurs : RTE, jeu « Tempo Like Supply Contract » (data.gouv.fr / data.rte-france.com), relayé sans clé par l'API Jour Tempo (CORS ouvert).
+// Tarifs : option Tempo du tarif réglementé EDF, TTC, en vigueur depuis le 1er août 2026 (délibération CRE du 15 juillet 2026).
+const TEMPO_PRIX = { depuis: "1er août 2026", bleu: { hc: 0.1356, hp: 0.1654 }, blanc: { hc: 0.1536, hp: 0.1921 }, rouge: { hc: 0.1615, hp: 0.7295 } };
+const TCOL = { bleu: "#2f6bff", blanc: "#ffffff", rouge: "#e5342b" }, TLAB = { bleu: "Bleu", blanc: "Blanc", rouge: "Rouge", inconnu: "Pas encore annoncée" };
+const TP = { d: store.get("tempo", null), mon: null };
+async function loadTempo() {
+  try { const r = await fetch("https://jourtempo.fr/api/v1/tempo.json", { cache: "no-cache" }); if (r.ok) { TP.d = await r.json(); store.set("tempo", TP.d); } } catch (e) {}
+  if (VIEW === "elec") renderElec();
+}
+const euro = (v) => v.toFixed(4).replace(".", ",") + " €";
+// la journée Tempo va de 6 h à 6 h le lendemain ; heures creuses 22 h – 6 h
+function tempoNow() {
+  const p = paris(), d = TP.d; if (!d) return null;
+  const iso = p.h < 6 ? isoAdd(p.iso, -1) : p.iso, col = (d.calendrier || {})[iso] || (d.aujourdhui && d.aujourdhui.date === iso ? d.aujourdhui.code : null);
+  const hc = p.h >= 22 || p.h < 6, until = hc ? "6 h" : "22 h";
+  return { col, hc, until, prix: col && TEMPO_PRIX[col] ? TEMPO_PRIX[col][hc ? "hc" : "hp"] : null };
+}
+const isoAdd = (iso, n) => { const t = new Date(iso + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+function renderElec() {
+  const d = TP.d, el = $("#el-body");
+  if (!d) { el.innerHTML = `<div class="card rumsg" style="grid-column:1/-1">${ic("bolt", "font-size:40px;color:var(--acc)")}Chargement des jours Tempo…</div>`; return; }
+  const p = paris(), cal = d.calendrier || {}, now = tempoNow();
+  $("#el-at").textContent = d.collecte_le ? "relevé à " + d.collecte_le.slice(11, 16) : "";
+  const day = (lbl, o, big) => { const c = o && o.code && TCOL[o.code] ? o.code : "inconnu", dt = o && o.date ? new Date(o.date + "T12:00:00Z") : null;
+    return `<div class="tday t-${c}"><span class="ic">${ic("bolt")}</span><div class="k">${lbl}${dt ? " · " + JOURS[dt.getUTCDay()].toUpperCase() + " " + dt.getUTCDate() + " " + MOIS[dt.getUTCMonth()].toUpperCase() : ""}</div><div class="c">${c === "inconnu" ? "Pas encore annoncée" : "Jour " + TLAB[c].toLowerCase()}</div>${c === "inconnu" ? `<div class="p">RTE publie la couleur du lendemain vers 11 h</div>` : `<div class="p">HC ${euro(TEMPO_PRIX[c].hc)} · HP ${euro(TEMPO_PRIX[c].hp)}</div>`}${big && now && now.prix ? `<div class="now">Maintenant <b>${euro(now.prix)}</b> /kWh · ${now.hc ? "heures creuses" : "heures pleines"} jusqu'à ${now.until}</div>` : ""}</div>`; };
+  // jours suivants : seul demain est publié ; au-delà, inconnu
+  const next = [2, 3, 4].map((k) => { const iso = isoAdd(p.iso, k), dt = new Date(iso + "T12:00:00Z"), sun = dt.getUTCDay() === 0; // le dimanche est toujours bleu
+    return `<div style="flex:1;text-align:center;padding:10px 4px;border-radius:14px;background:${sun ? TCOL.bleu : "var(--chip)"};color:${sun ? "#fff" : "inherit"}"><div class="small" style="font-weight:700;color:inherit">${JOURS[dt.getUTCDay()].slice(0, 3)}. ${dt.getUTCDate()}</div><div style="font-size:${sun ? 15 : 22}px;font-weight:800;color:${sun ? "#fff" : "var(--dim)"};line-height:1.6">${sun ? "Bleu" : "?"}</div></div>`; }).join("");
+  const tarifs = `<table class="ttab"><tr><th>COULEUR</th><th>HEURES CREUSES<br><span style="font-weight:600">22 h – 6 h</span></th><th>HEURES PLEINES<br><span style="font-weight:600">6 h – 22 h</span></th></tr>${["bleu", "blanc", "rouge"].map((c) => `<tr><td><span class="tdot" style="background:${TCOL[c]}"></span>${TLAB[c]}</td><td class="${now && now.col === c && now.hc ? "on" : ""}">${euro(TEMPO_PRIX[c].hc)}</td><td class="${now && now.col === c && !now.hc ? "on" : ""}">${euro(TEMPO_PRIX[c].hp)}</td></tr>`).join("")}</table><div class="small" style="margin-top:4px">Prix TTC du kWh, tarif réglementé EDF en vigueur depuis le ${TEMPO_PRIX.depuis}.</div>`;
+  const C3 = (d.saison && d.saison.compteurs) || {};
+  const cnt = ["bleu", "blanc", "rouge"].map((c) => { const o = C3[c] || {}, q = o.quota || 0, t = o.tombes || 0, r = o.restants ?? q - t; return `<div class="r"><span style="display:flex;align-items:center;gap:8px"><span class="tdot" style="background:${TCOL[c]}"></span>${TLAB[c]}</span><span class="bar"><i style="width:${q ? (t / q) * 100 : 0}%;background:${c === "blanc" ? "#c9ced9" : TCOL[c]}"></i></span><span class="n"><b>${r}</b> restants / ${q}</span></div>`; }).join("");
+  // calendrier du mois
+  if (!TP.mon) TP.mon = p.iso.slice(0, 7);
+  const [Y, M] = TP.mon.split("-").map(Number), first = new Date(Date.UTC(Y, M - 1, 1)), nd = new Date(Date.UTC(Y, M, 0)).getUTCDate(), lead = (first.getUTCDay() + 6) % 7;
+  let grid = ["L", "M", "M", "J", "V", "S", "D"].map((x) => `<div class="h">${x}</div>`).join("") + `<div class="d out"></div>`.repeat(lead);
+  for (let i = 1; i <= nd; i++) { const iso = `${TP.mon}-${String(i).padStart(2, "0")}`, c = cal[iso]; grid += `<div class="d ${c && TCOL[c] ? c : ""}${iso === p.iso ? " today" : ""}${iso > p.iso && c ? " next" : ""}">${i}</div>`; }
+  const sd = d.saison || {}, canPrev = !sd.debut || `${TP.mon}-01` > sd.debut, canNext = TP.mon < p.iso.slice(0, 7);
+  el.innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">${day("AUJOURD'HUI", d.aujourdhui, true)}${day("DEMAIN", d.demain, false)}<div class="card"><div class="small" style="font-weight:800;letter-spacing:.06em;margin-bottom:8px">ENSUITE</div><div style="display:flex;gap:8px">${next}</div><div class="small" style="margin-top:8px">Les couleurs ne sont connues que la veille (le dimanche est toujours bleu, jamais de rouge le week-end).</div></div></div>
+    <div style="display:flex;flex-direction:column;gap:16px"><div class="card">${tarifs}</div><div class="card tcnt"><div class="small" style="font-weight:800;letter-spacing:.06em">SAISON ${esc(sd.periode || "")} · JOURS RESTANTS</div>${cnt}</div>
+    <div class="card"><div class="tnav"><button class="chip" data-tm="-1" ${canPrev ? "" : "disabled style=\"opacity:.3\""}>${ic("chev", "transform:rotate(180deg)")}</button><b>${MOIS[M - 1]} ${Y}</b><button class="chip" data-tm="1" ${canNext ? "" : "disabled style=\"opacity:.3\""}>${ic("chev")}</button></div><div class="tcal">${grid}</div></div></div>
+    <div class="small" style="grid-column:1/-1;padding:0 6px 6px">Source : RTE, jeu de données « Tempo Like Supply Contract », via Jour Tempo.</div>`;
+  requestAnimationFrame(roundAll);
+}
+document.addEventListener("click", (e) => { const b = e.target.closest("[data-tm]"); if (!b || b.disabled) return; const [Y, M] = TP.mon.split("-").map(Number), t = new Date(Date.UTC(Y, M - 1 + +b.dataset.tm, 1)); TP.mon = t.toISOString().slice(0, 7); renderElec(); });
 // ---------- Resto U (menus CROUS, fichier menu.json mis à jour par une tâche GitHub) ----------
 const RU = { d: null, sel: null };
 async function loadMenu() { try { RU.d = await (await fetch("menu.json?v=" + Math.floor(Date.now() / 600000), { cache: "no-cache" })).json(); } catch (e) {} if (VIEW === "resto") renderResto(); }
@@ -1670,7 +1756,7 @@ $("#ac-cats").addEventListener("click", (e) => { const b = e.target.closest("[da
 
 /* ================= galerie ================= */
 function renderGalerie() {
-  const list = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"].filter((k) => MODS[k]);
+  const list = ["accueil", "maison", "transports", "meteo", "actu", "resto", "elec", "trafic", "art"].filter((k) => MODS[k]);
   if ($("#ga-list").dataset.ok) { document.querySelectorAll("#ga-list [data-pin]").forEach((b) => b.classList.toggle("on", C.pinned.includes(b.dataset.pin))); document.querySelectorAll("#ga-list [data-rot]").forEach((b) => b.classList.toggle("on", C.rot.includes(b.dataset.rot))); return; }
   $("#ga-list").dataset.ok = 1;
   $("#ga-list").innerHTML = list.map((k) => { const m = MODS[k], pin = C.pinned.includes(k), rot = C.rot.includes(k);
@@ -1694,7 +1780,7 @@ async function photoAll() { try { const db = await idb(); return await new Promi
 
 /* ================= rotation et capteurs ================= */
 function renderRotation() {
-  const all = ["accueil", "maison", "transports", "meteo", "actu", "resto", "trafic", "art"].filter((k) => MODS[k]);
+  const all = ["accueil", "maison", "transports", "meteo", "actu", "resto", "elec", "trafic", "art"].filter((k) => MODS[k]);
   $("#ro-list").innerHTML = `<b style="font-size:17px">Écrans qui défilent</b>` + all.map((k) => `<div class="it" style="grid-template-columns:44px minmax(0,1fr) 50px"><span style="width:44px;height:44px;border-radius:50%;background:var(--chip2);display:grid;place-items:center;font-size:22px">${ic(MODS[k].i)}</span><div style="align-self:center"><b>${esc(MODS[k].n)}</b></div><button class="sw${C.rot.includes(k) ? " on" : ""}" data-rotk="${k}" aria-label="${esc(MODS[k].n)} dans la rotation"></button></div>`).join("");
   $("#ro-int").innerHTML = [15, 30, 60, 300].map((s) => `<button data-int="${s}" class="${C.rotSec === s ? "on" : ""}">${s < 60 ? s + " s" : s / 60 + " min"}</button>`).join("");
   const segI = (k, opts, f) => `<div class="seg">${opts.map((m) => `<button data-${k}="${m}" class="${C[f] === m ? "on" : ""}">${m ? (m < 60 ? m + " min" : m / 60 + " h") : "Jamais"}</button>`).join("")}</div>`;
@@ -2108,7 +2194,7 @@ function render(v) {
   requestAnimationFrame(roundAll);
   try {
     if (v === "accueil") renderAccueil(); else if (v === "meteo") renderMeteo(); else if (v === "maison") renderMaison(); else if (v === "transports") renderTransports();
-    else if (v === "trafic") renderTrafic(); else if (v === "art") renderArt(); else if (v === "actu") renderActu(); else if (v === "galerie") renderGalerie(); else if (v === "resto") renderResto();
+    else if (v === "trafic") renderTrafic(); else if (v === "art") renderArt(); else if (v === "actu") renderActu(); else if (v === "galerie") renderGalerie(); else if (v === "resto") renderResto(); else if (v === "elec") renderElec();
     else if (v === "rotation") renderRotation(); else if (v === "reglages") renderReglages();
   } catch (e) { console.error(e); }
 }
@@ -2508,12 +2594,13 @@ document.addEventListener("pointerdown", () => { if (!AC) { try { AC = new (wind
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
 { const was = store.get("ver", ""); if (was && was !== VERSION) setTimeout(() => modal(`<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:10px 6px"><div style="width:72px;height:72px;border-radius:24px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:38px">${ic("check")}</div><div class="h1" style="font-size:30px">Mise à jour ${esc(VERSION.split(" · ")[0])} effectuée</div>${NOTES.length ? `<ul style="text-align:left;margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:16px">${NOTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<button class="btn pri" data-close style="margin-top:6px">Super</button></div>`, 12000), 1500); store.set("ver", VERSION); }
-loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000);
+loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000); loadTempo(); setInterval(loadTempo, 30 * 60000);
 if (!store.get("scenes3", false)) { store.set("scenes3", true); C.scenes = DEF.scenes; C.sleepSc = "Sleep"; delete C.clim; save(); render(VIEW); }
 seqTick();
 if (!store.get("introExpress", false)) { store.set("introExpress", true); C.introV = 3; C.intro = true; save(); }
+if (!store.get("elecAdded", false)) { store.set("elecAdded", true); if (!C.pinned.includes("elec")) { const i = C.pinned.indexOf("resto"); C.pinned.splice(i < 0 ? C.pinned.length : i + 1, 0, "elec"); save(); renderRail(); } }
 if (!store.get("restoAdded", false)) { store.set("restoAdded", true); if (!C.pinned.includes("resto")) { const i = C.pinned.indexOf("actu"); C.pinned.splice(i < 0 ? C.pinned.length : i + 1, 0, "resto"); save(); renderRail(); } }
-setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 15 * 60000);
+setInterval(loadWx, 15 * 60000); setInterval(loadTrafic, 5 * 60000); setInterval(loadActu, 10 * 60000);
 window.__hub = { C, go, playIntro, playIntro2, playIntro3, showVeille, showNuit, startRotation, startEdit, nextBuses, net: () => net, RT: () => RT, art: () => ARTLIB };
 }
 </script>
