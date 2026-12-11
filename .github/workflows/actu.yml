@@ -1,6 +1,8 @@
 name: Mises à jour (actu toutes les 2 h + menus)
 # GitHub lance mal les tâches programmées (souvent 1 à 2 fois par jour seulement).
-# Chaque lancement tourne donc ~4 h et fait lui-même une mise à jour toutes les 2 heures.
+# Lancement programmé : la tâche reste ouverte ~4 h et refait la mise à jour toutes les 2 heures
+# (elle apparaît « en cours » pendant ce temps : c'est normal, elle attend la mise à jour suivante).
+# Lancement à la main : une seule mise à jour, terminée en moins d'une minute.
 on:
   schedule:
     - cron: "11 */4 * * *"
@@ -23,11 +25,14 @@ jobs:
         run: |
           git config user.name "hub-bot"
           git config user.email "hub-bot@users.noreply.github.com"
-          for i in 1 2 3; do
+          n=3; [ "${{ github.event_name }}" = "workflow_dispatch" ] && n=1
+          for i in $(seq 1 $n); do
+            echo "::group::Mise à jour $i/$n ($(TZ=Europe/Paris date +%H:%M))"
             git pull --rebase -q || true
             python tools/actu.py || echo "actu en échec"
             python tools/menu.py || echo "menus en échec"
             git add actu.json menu.json
             git diff --cached --quiet || (git commit -q -m "Actu et menus : mise à jour" && (git push -q || (git pull --rebase -q && git push -q)))
-            [ $i -lt 3 ] && sleep 7200
+            echo "::endgroup::"
+            if [ $i -lt $n ]; then echo "Prochaine mise à jour vers $(TZ=Europe/Paris date -d '+2 hours' +%H:%M), la tâche reste ouverte en attendant."; sleep 7200; fi
           done
