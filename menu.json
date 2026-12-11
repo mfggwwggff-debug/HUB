@@ -1,5 +1,5 @@
 {
- "at": "2026-12-11T10:03:03+00:00",
+ "at": "2026-12-11T12:03:10+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -23,7 +23,8 @@
        "items": [
         "Potage",
         "Torsades au pesto",
-        "Tarte aux légumes"
+        "Maïs en salade",
+        "Blé méditerranéen"
        ]
       },
       {
@@ -32,8 +33,8 @@
         "Cordon bleu tomaté vg",
         "Colin pané",
         "Cervelas d'Alsace",
-        "Haricots verts",
-        "Pâtes spaghettis"
+        "Haricots beurres",
+        "Pâtes"
        ]
       },
       {
@@ -41,7 +42,8 @@
        "items": [
         "Potage",
         "Torsades au pesto",
-        "Tarte aux légumes"
+        "Maïs en salade",
+        "Blé méditerranéen"
        ]
       },
       {
@@ -55,7 +57,7 @@
       {
        "t": "Plats Brasserie",
        "items": [
-        "Pâtes à la carbonara",
+        "Pâtes à la dinde curry",
         "Pâtes à la mexicaine"
        ]
       },
