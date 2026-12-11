@@ -161,8 +161,34 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 .view.on{display:grid}
 
 /* ---------- accueil ---------- */
-#v-accueil{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr) 108px;grid-template-areas:"a b" "c b" "d d";gap:16px}
-#v-accueil .slot[data-slot=a]{grid-area:a}#v-accueil .slot[data-slot=b]{grid-area:b}#v-accueil .slot[data-slot=c]{grid-area:c}
+#v-accueil{--rows:3;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:calc((100% - (var(--rows) - 1) * 16px) / var(--rows));grid-auto-flow:row dense;gap:16px;overflow-y:auto;overflow-x:hidden;align-content:start}
+#v-accueil .slot[data-size=S]{grid-column:span 1;grid-row:span 1}
+#v-accueil .slot[data-size=M]{grid-column:span 2;grid-row:span 1}
+#v-accueil .slot[data-size=L]{grid-column:span 2;grid-row:span 2}
+#v-accueil .slot[data-size=W]{grid-column:span 4;grid-row:span 1}
+#v-accueil .slot[data-size=XL]{grid-column:span 4;grid-row:span 2}
+#v-accueil .scenes{grid-column:1/-1}
+#v-accueil .slot[data-size=S]{padding:18px}
+.slot .wdel{position:absolute;top:-2px;left:-2px;z-index:6;width:34px;height:34px;border-radius:50%;border:0;background:#8e8e93;color:#fff;display:none;place-items:center;font-size:18px;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+#v-accueil.editing .slot .wdel{display:grid}
+#v-accueil .slot.adding{animation:wadd .5s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes wadd{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+/* petits widgets */
+.ws-s{display:flex;flex-direction:column;justify-content:space-between;height:100%;gap:6px}
+.ws-s .k{font-size:12px;font-weight:800;letter-spacing:.06em;opacity:.65;display:flex;align-items:center;gap:6px}
+.ws-s .v{font-size:min(54px,28cqw);font-weight:300;letter-spacing:-.03em;line-height:1}
+.ws-s .v small{font-size:.38em;font-weight:600;margin-left:3px}
+.ws-s .t{font-size:15px;font-weight:650;line-height:1.25;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ws-s .sub{font-size:13px;opacity:.7;font-weight:600}
+/* galerie de widgets */
+.wgal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:min(620px,74vw);max-height:62vh;overflow:auto;padding:4px}
+.wgal .it{border-radius:20px;background:var(--chip);padding:14px;display:flex;flex-direction:column;gap:10px}
+.wgal .it b{display:flex;align-items:center;gap:8px;font-size:17px}
+.wgal .sz{display:flex;gap:6px;flex-wrap:wrap}
+.wgal .sz button{border:0;border-radius:12px;background:var(--panel);color:var(--ink);font-weight:700;font-size:13px;padding:8px 10px;display:flex;align-items:center;gap:6px}
+.wgal .sz button i{display:grid;gap:2px}
+.szico{display:inline-grid;grid-template-columns:repeat(4,7px);grid-auto-rows:7px;gap:2px}
+.szico span{background:var(--dim);opacity:.25;border-radius:2px}.szico span.on{background:var(--acc);opacity:1}
 #v-accueil .slot{container-type:size;display:flex;flex-direction:column;overflow:hidden;position:relative}
 .wbox{flex:1;min-height:0;display:flex;flex-direction:column;animation:wswap .55s cubic-bezier(.2,.9,.25,1) both}
 @keyframes wswap{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
@@ -196,7 +222,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 @container (max-height:250px){.slot .track,.slot .wbus>.chip{display:none}.wtrafic .it2:nth-of-type(n+2){display:none}}
 @container (max-height:340px){.slot .wbus>.chip{display:none}}
 #v-accueil.editing .flipping{animation:none!important}
-#v-accueil.editing .slot::after{content:"Toucher pour choisir";position:absolute;top:12px;right:14px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--acc);color:#fff;z-index:3}
+#v-accueil.editing .slot::after{content:"Toucher pour modifier";position:absolute;top:12px;right:14px;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--acc);color:#fff;z-index:3}
 .wpick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:min(540px,66vw)}
 .wpick button{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 8px;border-radius:20px;border:2px solid transparent;background:var(--herochip);color:inherit;font-weight:600;font-size:15px;transition:background .3s,border-color .3s,transform .3s cubic-bezier(.34,1.56,.64,1)}
 .wpick button .i{font-size:28px}
@@ -205,6 +231,7 @@ html[data-theme=givre] .rail .nv.on{background:var(--chip2);color:var(--ink)}
 #editbar .htab{background:rgba(127,127,127,.22);color:inherit;font-weight:600}
 #editbar .htab.on{background:var(--onstrong);color:var(--strong)}
 #editbar .htab.add{padding:0 12px}
+#editbar #edit-add{display:inline-flex;align-items:center;gap:4px}#editbar #edit-add .i{width:18px;height:18px}
 #tr-hero{display:flex;flex-direction:column}
 .busmin{display:flex;align-items:baseline;gap:10px;margin-top:auto}
 .busmin .big{font-size:clamp(90px,11vw,140px)}
@@ -412,7 +439,25 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-content:start}
 #v-resto{grid-template-rows:auto minmax(0,1fr);gap:16px}
 #v-elec{grid-template-rows:auto minmax(0,1fr);gap:16px}
-#el-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-content:start}
+#el-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-content:start}
+.tduo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tduo .tday{padding:16px 18px;gap:4px}.tduo .tday .c{font-size:32px}.tduo .tday .p{font-size:13px}.tduo .tday .ic{font-size:90px}
+.tchart{width:100%;height:auto;max-height:230px;color:var(--ink);margin-top:6px}
+.tchart .tcur{animation:tblink 2.2s ease-in-out infinite}
+@keyframes tblink{0%,100%{opacity:1}50%{opacity:.45}}
+#v-elec .tcal{gap:4px;margin-top:6px}#v-elec .tcal .d{height:30px;border-radius:9px;font-size:13px}#v-elec .tcnt{gap:10px}
+.tbar{position:relative;padding-bottom:22px}.tbar.sm{padding-bottom:0}
+.tbar .tb{position:relative;border-radius:14px;overflow:visible}
+.tbar .sg{position:absolute;top:0;bottom:0;display:grid;place-items:center;font-size:14px;font-weight:800;box-shadow:inset 0 0 0 1px rgba(0,0,0,.06)}
+.tbar .sg:first-child{border-radius:14px 0 0 14px}.tbar .sg:nth-child(3){border-radius:0 14px 14px 0}
+.tbar .sg span{display:flex;align-items:center;gap:6px;white-space:nowrap}
+.tbar.sm .sg{font-size:12px}.tbar.sm .sg:first-child{border-radius:10px 0 0 10px}.tbar.sm .sg:nth-child(3){border-radius:0 10px 10px 0}
+.tbar .sg.cur{animation:tblink 2.2s ease-in-out infinite}
+.tbar .cursor{position:absolute;top:-8px;bottom:-8px;width:3px;margin-left:-1.5px;background:var(--ink);border-radius:2px;box-shadow:0 0 0 2px var(--panelo,#fff)}
+.tbar .cursor b{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:800;background:var(--ink);color:var(--panelo,#fff);padding:2px 7px;border-radius:7px;white-space:nowrap}
+.tbar.sm .cursor b{display:none}
+.tbar .tt{position:absolute;left:0;right:0;bottom:0;height:18px}.tbar .tt span{position:absolute;transform:translateX(-50%);font-size:11px;font-weight:700;opacity:.55;white-space:nowrap}
+.tbar .tt span:first-child{transform:none}.tbar .tt span:last-child{transform:translateX(-100%)}
 .tday{border-radius:26px;padding:22px 24px;display:flex;flex-direction:column;gap:6px;color:#fff;position:relative;overflow:hidden}
 .tday .k{font-size:13px;font-weight:800;letter-spacing:.08em;opacity:.85}
 .tday .c{font-size:44px;font-weight:800;letter-spacing:-.02em;line-height:1}
@@ -476,6 +521,8 @@ textarea.field{height:auto;min-height:110px;padding:12px 14px;line-height:1.5;re
 @media (orientation:portrait){#ga-list{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .mod .pv{height:96px;border-radius:18px;padding:12px 14px;display:flex;flex-direction:column;justify-content:space-between}
 .set{display:flex;flex-direction:column;gap:10px}
+.rgcol{display:flex;flex-direction:column;gap:16px;min-width:0}
+.set .row>label,.set .row>span:first-child{font-weight:600}
 .set label{font-size:14px;color:var(--dim);font-weight:600}
 .set .row label{color:var(--ink);font-size:15px}
 
@@ -514,8 +561,7 @@ html[data-theme=givre][data-mode=light] .pg .card,html[data-theme=givre][data-mo
 #nuit .sub span{display:inline-flex;align-items:center;gap:8px}
 #off{background:#000;cursor:pointer}
 body.nomaison #acc-scenes{display:none}
-body.nomaison #v-accueil{grid-template-rows:minmax(0,1fr) minmax(0,1fr);grid-template-areas:"a b" "c b"}
-@media (orientation:portrait){body.nomaison #v-accueil{grid-template-rows:minmax(0,.8fr) minmax(0,1.3fr) minmax(0,.8fr);grid-template-areas:"a" "b" "c"}}
+
 #lune{background:#000;color:#f6dfb8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;font-family:Manrope,sans-serif;cursor:pointer;overflow:hidden;animation:lu-out 1.4s ease-in var(--fin,8600ms) both}
 #lune .lu-sky{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 38%,#151a33 0,#07080f 55%,#000 100%);animation:lu-fade 2s ease both}
 #lune .lu-sky i{position:absolute;width:var(--s);height:var(--s);border-radius:50%;background:#fff;opacity:.85;animation:lu-tw 2.6s ease-in-out infinite both}
@@ -630,7 +676,8 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   .rail .sp{display:none}
   .rail .ib{width:58px;height:58px}
   #app.rot .rail{width:auto;height:0;padding:0 6px;margin:0 0 -18px;transform:translateY(40px) scale(.96)}
-  #v-accueil{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,.75fr) minmax(0,1.25fr) minmax(0,.75fr) auto;grid-template-areas:"a" "b" "c" "d"}
+  #v-accueil{--rows:5;grid-template-columns:repeat(2,minmax(0,1fr))}
+  #v-accueil .slot[data-size=W],#v-accueil .slot[data-size=XL]{grid-column:span 2}
 
   .scenes{grid-auto-flow:row;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:84px}
   #v-transports,#v-meteo,#v-art{grid-template-columns:minmax(0,1fr);overflow:auto}
@@ -701,9 +748,6 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   <main id="views">
 
     <section class="view" id="v-accueil" data-v="accueil">
-      <div class="card slot press" data-w="0" data-fk="w0"></div>
-      <div class="card slot press" data-w="1" data-fk="w1"></div>
-      <div class="card slot press" data-w="2" data-fk="w2"></div>
       <div class="scenes" id="acc-scenes"></div>
     </section>
 
@@ -767,7 +811,7 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-elec" data-v="elec">
-      <div class="head"><h1 class="h1">Électricité</h1><span class="small">Option Tempo EDF</span><span class="small" id="el-at" style="margin-left:auto"></span></div>
+      <div class="head"><h1 class="h1">Électricité</h1><span class="small" id="el-at" style="margin-left:auto"></span></div>
       <div class="scroll pg" id="el-body"></div>
     </section>
 
@@ -823,8 +867,8 @@ const pad = (n) => String(n).padStart(2, "0");
 const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hidden="true"><use href="#i-${n}"/></svg>`;
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
-const VERSION = "V3.1 · 10 déc. 2026";
-const NOTES = ["Nouvel onglet Électricité : jours Tempo EDF, tarifs, jours restants et calendrier", "Actu mises à jour toutes les 2 heures", "Resto U : nouvelle source pour les menus", "Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const VERSION = "V3.2 · 11 déc. 2026";
+const NOTES = ["Accueil : widgets à la carte en 5 tailles, comme sur iPhone (appui long, puis « + Widget »)", "Électricité sur une seule page : graphique des prix, barre de la journée avec l'heure actuelle", "Réglages mieux alignés", "Nouvel onglet Électricité : jours Tempo EDF, tarifs, jours restants et calendrier", "Actu mises à jour toutes les 2 heures", "Resto U : nouvelle source pour les menus", "Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -844,7 +888,7 @@ const DEF = {
   departAlert: true, departFrom: "07:30", departTo: "08:30", departDays: "1-5",
   rot: ["accueil", "transports", "meteo", "trafic"], rotAfter: 2, rotSec: 30,
   pinned: ["accueil", "maison", "transports", "meteo", "actu", "trafic", "art"],
-  homes: [{ n: "Journée", from: "00:00", cards: [{ pos: "a", ws: ["clock"] }, { pos: "b", ws: ["bus"] }, { pos: "c", ws: ["wx"] }] }], wRot: 12, bg: "defaut",
+  homes: [{ n: "Journée", from: "00:00", grid: [{ ws: ["clock"], s: "M" }, { ws: ["bus"], s: "L" }, { ws: ["wx"], s: "M" }, { ws: ["elec"], s: "M" }, { ws: ["resto"], s: "M" }] }], wRot: 12, bg: "defaut",
   vStyle: { font: "Manrope", size: "L", comps: ["date", "bus", "meteo"] },
   nStyle: { font: "Manrope", size: "XL", comps: ["bus", "meteo"] },
   cam: false, dark: "nuit", idle: 10, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
@@ -857,6 +901,8 @@ const save = () => store.set("cfg", C);
   if (RAW.rotAfter === undefined && RAW.rotOn !== undefined) C.rotAfter = RAW.rotOn ? 2 : 0;
   if (RAW.dark === undefined && RAW.darkOff === false) C.dark = "rien";
   if (!RAW.homes && RAW.layout) C.homes = [{ n: "Journée", from: "00:00", cards: ["clock", "bus", "wx"].map((k) => ({ pos: RAW.layout[k] || "a", ws: [k] })) }];
+  // anciens écrans à 3 blocs fixes (a, b, c) -> grille de widgets
+  C.homes.forEach((h) => { if (!h.grid) { const by = (p) => (h.cards || []).find((c) => c.pos === p); h.grid = [["a", "M"], ["b", "L"], ["c", "M"]].map(([p, sz]) => by(p) && { ws: by(p).ws, s: sz }).filter(Boolean).concat([{ ws: ["elec"], s: "M" }, { ws: ["resto"], s: "M" }]); delete h.cards; } });
   delete C.rotOn; delete C.darkOff; delete C.layout; }
 let BASE = "";
 const slash = (u) => u.replace(/\/?$/, "/");
@@ -1185,15 +1231,22 @@ const WIDGETS = {
   actu: { n: "Actu", i: "news", open: "actu" },
   trafic: { n: "Info trafic", i: "alert", open: "trafic" },
   oeuvre: { n: "Œuvre", i: "art", open: "art" },
+  elec: { n: "Électricité", i: "bolt", open: "elec" },
+  resto: { n: "Resto U", i: "cook", open: "resto" },
 };
+const WSIZES = { S: ["Petit", 1, 1], M: ["Moyen", 2, 1], L: ["Grand", 2, 2], W: ["Bandeau", 4, 1], XL: ["Très grand", 4, 2] };
+const szIco = (z) => { const [, w, h] = WSIZES[z]; let x = ""; for (let r = 0; r < 2; r++) for (let c = 0; c < 4; c++) x += `<span class="${r < h && c < w ? "on" : ""}"></span>`; return `<span class="szico">${x}</span>`; };
 let EDITH = -1; const WST = {};
 function homeIdx() {
   const p = paris(), H = C.homes.map((h, i) => ({ i, m: toMin(h.from) ?? 0 })).sort((a, b) => a.m - b.m);
   let cur = H[H.length - 1]; for (const h of H) if (h.m <= p.min) cur = h; return cur ? cur.i : 0;
 }
 const curHome = () => C.homes[EDIT && EDITH >= 0 ? EDITH : homeIdx()] || C.homes[0];
-function widgetHTML(k, w) {
+function widgetHTML(k, w, sz = "M") {
   const p = paris();
+  if (sz === "S") return smallWidget(k);
+  if (k === "elec") return elecWidget(sz);
+  if (k === "resto") return restoWidget(sz);
   if (k === "clock") { const rem = nextReminder();
     return `<div class="row" style="justify-content:space-between"><span class="chip">${JOURS[p.wd]} ${p.day} ${MOIS[p.mon]}</span><span class="small">${navigator.onLine ? "" : ic("wifioff", "font-size:22px;color:var(--warn)")}</span></div><div class="big">${rolls(`${pad(p.h)}:${pad(p.m)}`, "t" + w)}</div>${rem ? `<div class="pill">${ic("bell", "color:var(--sun)")}<span>${esc(hm(rem.t) + " · " + rem.msg)}</span></div>` : "<div></div>"}`; }
   if (k === "bus") return busCard(nextBuses(C.stop, C.line, C.head, 4));
@@ -1206,19 +1259,59 @@ function widgetHTML(k, w) {
     return `<div class="woeuvre"><img src="${esc(o.img)}" alt="" referrerpolicy="no-referrer"><span>${esc(o.t)}${o.a ? " · " + esc(o.a) : ""}</span></div>`; }
   return "";
 }
+// version « petit widget » (1 case)
+function smallWidget(k) {
+  const p = paris(), box = (key, v, sub) => `<div class="ws-s"><div class="k">${key}</div><div>${v}</div>${sub ? `<div class="sub">${sub}</div>` : ""}</div>`;
+  if (k === "clock") return box(`${JOURS[p.wd].slice(0, 3).toUpperCase()}. ${p.day}`, `<div class="v" style="font-weight:200">${rolls(`${pad(p.h)}:${pad(p.m)}`, "ts")}</div>`, MOIS[p.mon]);
+  if (k === "bus") { const f = nextBuses(C.stop, C.line, C.head, 2), a = f[0];
+    return box(`${lineBadge(C.line, 22)}<span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(C.head)}</span>`, `<div class="v">${a ? (a.wait < 1 ? "<small>à quai</small>" : Math.floor(a.wait) + "<small>min</small>") : "—"}</div>`, f[1] ? "puis " + Math.floor(f[1].wait) + " min" : a ? "dernier" : "plus de bus"); }
+  if (k === "wx") { if (!WX || !WX.current) return box("MÉTÉO", "…"); const [n, c] = wxIcon(WX.current.weather_code, WX.current.is_day);
+    return box(`${ic(n, `font-size:20px;color:${c || "inherit"}`)}REIMS`, `<div class="v">${Math.round(WX.current.temperature_2m)}°</div>`, esc(WMO[WX.current.weather_code] || "")); }
+  if (k === "actu") { const t = (AC_.items || [])[Math.floor(Date.now() / 45000) % Math.max(1, Math.min(8, (AC_.items || []).length))]; return t ? box(`${ic("news")}${esc((t.cat || "Actu").toUpperCase())}`, `<div class="t">${esc(t.t)}</div>`) : box("ACTU", "…"); }
+  if (k === "trafic") { const n = trafficFor(C.line).filter((x) => !x.end || x.end >= p.iso).length; return box(`${ic("alert")}TRAFIC`, `<div class="v">${n}</div>`, n ? "sur votre ligne" : "rien sur votre ligne"); }
+  if (k === "elec") { const d = TP.d, t = d && d.aujourdhui && d.aujourdhui.code, nw = tempoNow(); return `<div class="ws-s" style="margin:-18px;padding:18px;height:calc(100% + 36px);border-radius:inherit;${t && TCOL[t] ? `background:${t === "blanc" ? "#f4f5f8" : TCOL[t]};color:${t === "blanc" ? "#1b2333" : "#fff"}` : ""}"><div class="k">${ic("bolt")}TEMPO</div><div class="v" style="font-weight:700;font-size:min(30px,18cqw)">${t ? TLAB[t] : "…"}</div><div class="sub">${nw && nw.prix ? euro(nw.prix).replace(" €", " €/kWh") : ""}</div></div>`; }
+  if (k === "resto") { const r = restoToday(); return box(`${ic("cook")}RESTO U`, `<div class="t">${r.plats.length ? esc(r.plats[0]) : esc(r.msg)}</div>`, r.plats.length > 1 ? `+ ${r.plats.length - 1} autres plats` : ""); }
+  if (k === "oeuvre") return widgetHTML("oeuvre", 0, "M");
+  return "";
+}
+// plats du jour du Resto U
+function restoToday() {
+  const D = RU.d, iso = paris().iso, d = D && (D.days || []).find((x) => x.date === iso);
+  if (!d) return { plats: [], msg: D ? "Pas de menu aujourd'hui" : "Menu en chargement…", groups: [] };
+  const groups = new Map(); let msg = "";
+  for (const m of d.meals) { if (m.msg) msg = m.msg; for (const sc of m.sections) { const mm = sc.t.match(/^(.*?)\s+(self|brasserie)$/i), g = mm ? mm[2][0].toUpperCase() + mm[2].slice(1).toLowerCase() : /express/i.test(sc.t) ? "Express" : "Menu"; if (!/plat/i.test(sc.t) && g !== "Express") continue; if (!groups.has(g)) groups.set(g, []); if (!sc.closed) groups.get(g).push(...sc.items.map(cleanDish)); } }
+  const plats = [...groups.values()].flat();
+  return { plats, msg: msg || (plats.length ? "" : "Fermé aujourd'hui"), groups: [...groups].filter(([, v]) => v.length) };
+}
+function restoWidget(sz) {
+  const r = restoToday(), head = `<div class="row" style="justify-content:space-between"><span class="chip" style="height:28px">${ic("cook")}Resto U · aujourd'hui</span><span class="small">11h30 – 13h45</span></div>`;
+  if (!r.groups.length) return head + `<div style="flex:1;display:grid;place-items:center;font-size:18px;font-weight:600;opacity:.7;text-align:center">${esc(r.msg)}</div>`;
+  const cols = sz === "M" ? r.groups.slice(0, 2) : r.groups;
+  return head + `<div style="flex:1;min-height:0;display:grid;grid-template-columns:repeat(${cols.length},minmax(0,1fr));gap:14px;margin-top:10px;overflow:hidden">${cols.map(([g, L]) => `<div style="min-width:0"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;opacity:.6;margin-bottom:4px">${esc(g.toUpperCase())}</div>${L.slice(0, sz === "M" ? 3 : 7).map((x) => `<div style="font-size:${sz === "M" ? 15 : 16}px;font-weight:600;line-height:1.3;padding:3px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">${esc(x)}${isVeg(x) ? ` ${ic("leaf", "color:#16a34a")}` : ""}</div>`).join("")}</div>`).join("")}</div>`;
+}
+function elecWidget(sz) {
+  const d = TP.d; if (!d) return `<div class="dim">Jours Tempo en chargement…</div>`;
+  const nw = tempoNow(), tile = (lbl, o) => { const c = o && TCOL[o.code] ? o.code : null; return `<div style="flex:1;border-radius:18px;padding:12px 14px;background:${c ? (c === "blanc" ? "#f4f5f8" : TCOL[c]) : "var(--chip)"};color:${c && c !== "blanc" ? "#fff" : "#1b2333"};${c === "blanc" ? "box-shadow:inset 0 0 0 1.5px #d4d8e2" : ""}"><div style="font-size:12px;font-weight:800;letter-spacing:.06em;opacity:.8">${lbl}</div><div style="font-size:24px;font-weight:800">${c ? TLAB[c] : "?"}</div></div>`; };
+  return `<div class="row" style="justify-content:space-between"><span class="chip" style="height:28px">${ic("bolt")}Tempo EDF</span>${nw && nw.prix ? `<span style="font-weight:800;font-size:17px">${euro(nw.prix)}<span class="small"> /kWh · ${nw.hc ? "HC" : "HP"}</span></span>` : ""}</div>
+    <div style="display:flex;gap:10px;margin-top:10px">${tile("AUJOURD'HUI", d.aujourdhui)}${tile("DEMAIN", d.demain)}</div>${sz !== "M" ? `<div style="margin-top:auto">${tempoDayBar(true)}</div>` : ""}`;
+}
 function renderAccueil() {
-  const h = curHome(), now = Date.now();
+  const h = curHome(), now = Date.now(), root = $("#v-accueil"), sc = $("#acc-scenes");
+  // un bloc par widget de la grille (créés / retirés à la volée)
+  const want = h.grid.length; let have = root.querySelectorAll(".slot").length;
+  while (have < want) { const el = document.createElement("div"); el.className = "card slot press"; el.dataset.w = have; el.dataset.fk = "w" + have; root.insertBefore(el, sc); have++; }
+  root.querySelectorAll(".slot").forEach((el) => { if (+el.dataset.w >= want) el.remove(); });
   document.querySelectorAll("#v-accueil .slot").forEach((el) => {
-    const w = +el.dataset.w, c = h.cards[w]; if (!c) { el.hidden = true; return; } el.hidden = false;
-    el.dataset.slot = c.pos;
+    const w = +el.dataset.w, c = h.grid[w]; if (!c) { el.hidden = true; return; } el.hidden = false;
+    if (el.dataset.size !== c.s) { el.dataset.size = c.s; el.dataset.kind = ""; }
     const ws = c.ws.filter((k) => WIDGETS[k]); if (!ws.length) ws.push("clock");
     const st = WST[w] || (WST[w] = { i: 0, at: now - w * 4000 });
     if (ws.length > 1 && now - st.at >= C.wRot * 1000) { st.i++; st.at = now; }
     const k = ws[st.i % ws.length]; el.dataset.multi = ws.length > 1 ? 1 : "";
-    el.dataset.open = WIDGETS[k].open; el.classList.toggle("hero", k === "bus"); el.classList.toggle("card", k !== "bus");
-    const html = `<div class="wbox w${k}${k === "wx" ? " wwx" : ""}">${widgetHTML(k, w)}</div>` + (ws.length > 1 ? `<div class="wdots">${ws.map((x) => `<i class="${x === k ? "on" : ""}"></i>`).join("")}<button class="wgo" aria-label="Ouvrir ${esc(WIDGETS[k].n)}">${ic("up")}</button></div>` : "");
+    el.dataset.open = WIDGETS[k].open; el.classList.toggle("hero", k === "bus" && c.s !== "S"); el.classList.toggle("card", !(k === "bus" && c.s !== "S"));
+    const html = `<button class="wdel" data-wdel="${w}" aria-label="Retirer le widget">${ic("x")}</button><div class="wbox w${k}${k === "wx" ? " wwx" : ""}">${widgetHTML(k, w, c.s)}</div>` + (ws.length > 1 ? `<div class="wdots">${ws.map((x) => `<i class="${x === k ? "on" : ""}"></i>`).join("")}<button class="wgo" aria-label="Ouvrir ${esc(WIDGETS[k].n)}">${ic("up")}</button></div>` : "");
     if (el.dataset.kind !== k) { el.dataset.kind = k; el.innerHTML = html; }
-    else { const b = el.querySelector(".wbox"); b.innerHTML = widgetHTML(k, w); const d = el.querySelector(".wdots"); if (d) d.outerHTML = html.slice(html.indexOf('<div class="wdots">')); }
+    else { const b = el.querySelector(".wbox"); b.innerHTML = widgetHTML(k, w, c.s); const d = el.querySelector(".wdots"); if (d) d.outerHTML = html.slice(html.indexOf('<div class="wdots">')); }
   });
   const S = parseList(C.scenes).slice(0, 6);
   const html = S.map((s, i) => `<button class="sc press" data-scene="${i}" data-fk="sc:${esc(s.label)}">${ic(s.icon)}<span>${esc(s.label)}</span></button>`).join("");
@@ -1288,13 +1381,15 @@ function startEdit() { EDIT = true; EDITH = homeIdx(); $("#v-accueil").classList
 function drawEditBar() {
   const b = $("#editbar"); if (!b) return;
   const H = C.homes.map((h, i) => ({ h, i })).sort((x, y) => (toMin(x.h.from) ?? 0) - (toMin(y.h.from) ?? 0));
-  b.innerHTML = H.map(({ h, i }) => `<button class="htab${i === EDITH ? " on" : ""}" data-home="${i}">${esc(h.n)} · ${esc(h.from)}</button>`).join("") + `<button class="htab add" data-home="new" aria-label="Nouvel écran d'accueil">${ic("plus")}</button><button id="edit-ok">Terminé</button>`;
+  b.innerHTML = H.map(({ h, i }) => `<button class="htab${i === EDITH ? " on" : ""}" data-home="${i}">${esc(h.n)} · ${esc(h.from)}</button>`).join("") + `<button class="htab add" data-home="new" aria-label="Nouvel écran d'accueil">${ic("plus")}</button><button id="edit-add">${ic("plus", "margin-right:4px")}Widget</button><button id="edit-ok">Terminé</button>`;
 }
+function removeWidget(w) { const h = curHome(); if (h.grid.length <= 1) { toast("Gardez au moins un widget"); return; } flip(() => { h.grid.splice(w, 1); document.querySelectorAll("#v-accueil .slot").forEach((x) => (x.dataset.kind = "")); renderAccueil(); }); save(); }
+document.addEventListener("click", (e) => { if (e.target.closest("#edit-add")) { galleryModal(); return; } const d = e.target.closest("[data-wdel]"); if (d && EDIT) { e.stopPropagation(); removeWidget(+d.dataset.wdel); } }, true);
 function endEdit() { EDIT = false; EDITH = -1; $("#v-accueil").classList.remove("editing"); const b = $("#editbar"); if (b) b.remove(); save(); LP.at = Date.now(); renderAccueil(); }
 document.addEventListener("click", (e) => {
   if (e.target.closest("#edit-ok")) { endEdit(); return; }
   const t = e.target.closest("#editbar [data-home]"); if (!t) return;
-  if (t.dataset.home === "new") { const src = curHome(); C.homes.push({ n: "Écran " + (C.homes.length + 1), from: "18:00", cards: JSON.parse(JSON.stringify(src.cards)) }); EDITH = C.homes.length - 1; save(); flip(renderAccueil); drawEditBar(); homeModal(); return; }
+  if (t.dataset.home === "new") { const src = curHome(); C.homes.push({ n: "Écran " + (C.homes.length + 1), from: "18:00", grid: JSON.parse(JSON.stringify(src.grid)) }); EDITH = C.homes.length - 1; save(); flip(renderAccueil); drawEditBar(); homeModal(); return; }
   const i = +t.dataset.home; if (i === EDITH) { homeModal(); return; } EDITH = i; drawEditBar(); flip(renderAccueil);
 });
 function homeModal() {
@@ -1309,25 +1404,36 @@ $("#modal").addEventListener("click", (e) => {
   else { const h = C.homes[EDITH]; h.n = $("#hm-n").value.trim() || h.n; const f = $("#hm-f").value.trim(); if (toMin(f) !== null && toMin(f) !== undefined) h.from = f; }
   save(); closeModal(); drawEditBar(); flip(renderAccueil);
 });
+function galleryModal() {
+  modal(`<div style="font-size:28px;font-weight:700">Ajouter un widget</div><div class="dim">Choisissez le contenu et sa taille.</div>
+    <div class="wgal">${Object.entries(WIDGETS).map(([k, x]) => `<div class="it"><b>${ic(x.i, "color:var(--acc)")}${esc(x.n)}</b><div class="sz">${Object.entries(WSIZES).map(([z, [l]]) => `<button data-wadd="${k}" data-wsz="${z}">${szIco(z)}${l}</button>`).join("")}</div></div>`).join("")}</div>
+    <button class="btn" data-close style="margin-top:6px">Fermer</button>`, 0);
+}
 function widgetModal(w) {
-  const c = curHome().cards[w];
-  modal(`<div style="font-size:28px;font-weight:700">Contenu du bloc</div><div class="dim">Choisissez un ou plusieurs contenus. À plusieurs, ils tournent.</div>
+  const c = curHome().grid[w];
+  modal(`<div style="font-size:28px;font-weight:700">Widget</div><label class="dim">Taille</label><div class="seg" style="width:min(560px,72vw)">${Object.entries(WSIZES).map(([z, [l]]) => `<button data-wsize="${z}" class="${c.s === z ? "on" : ""}">${l}</button>`).join("")}</div>
+    <div class="dim">Contenu : choisissez-en un ou plusieurs. À plusieurs, ils tournent (comme une pile de widgets).</div>
     <div class="wpick">${Object.entries(WIDGETS).map(([k, x]) => `<button class="${c.ws.includes(k) ? "on" : ""}" data-wk="${k}">${ic(x.i)}${esc(x.n)}<b>${c.ws.includes(k) ? c.ws.indexOf(k) + 1 : ""}</b></button>`).join("")}</div>
     <label class="dim" style="margin-top:4px">Changer toutes les</label><div class="seg" style="width:min(420px,70vw)">${[6, 12, 30, 60].map((n) => `<button data-wrot="${n}" class="${C.wRot === n ? "on" : ""}">${n < 60 ? n + " s" : "1 min"}</button>`).join("")}</div>
-    <button class="btn pri" data-close style="margin-top:6px">${ic("check")}OK</button>`, 0);
+    <div class="row" style="gap:10px;margin-top:6px"><button class="btn" data-wremove="${w}">${ic("x")}Retirer</button><button class="btn pri" data-close>${ic("check")}OK</button></div>`, 0);
   $("#modal-box").dataset.w = w;
 }
 $("#modal").addEventListener("click", (e) => {
+  const add = e.target.closest("[data-wadd]");
+  if (add) { const h = curHome(); h.grid.push({ ws: [add.dataset.wadd], s: add.dataset.wsz }); save(); closeModal(); flip(renderAccueil); const el = document.querySelector(`#v-accueil .slot[data-w="${h.grid.length - 1}"]`); if (el) { el.classList.add("adding"); el.scrollIntoView({ behavior: "smooth", block: "nearest" }); setTimeout(() => el.classList.remove("adding"), 600); } return; }
+  const wsz = e.target.closest("[data-wsize]"), wrm = e.target.closest("[data-wremove]");
+  if (wsz) { const c = curHome().grid[+$("#modal-box").dataset.w]; c.s = wsz.dataset.wsize; $("#modal-box").querySelectorAll("[data-wsize]").forEach((b) => b.classList.toggle("on", b === wsz)); save(); flip(renderAccueil); return; }
+  if (wrm) { removeWidget(+wrm.dataset.wremove); closeModal(); return; }
   const w = +$("#modal-box").dataset.w, k = e.target.closest("[data-wk]"), r = e.target.closest("[data-wrot]");
   if (!k && !r) return;
-  const c = curHome().cards[w];
+  const c = curHome().grid[w];
   if (k) { const x = k.dataset.wk; c.ws = c.ws.includes(x) ? c.ws.filter((y) => y !== x) : [...c.ws, x]; if (!c.ws.length) c.ws = [x];
     $("#modal-box").querySelectorAll("[data-wk]").forEach((b) => { const on = c.ws.includes(b.dataset.wk); b.classList.toggle("on", on); b.querySelector("b").textContent = on ? c.ws.indexOf(b.dataset.wk) + 1 : ""; }); }
   if (r) { C.wRot = +r.dataset.wrot; $("#modal-box").querySelectorAll("[data-wrot]").forEach((b) => b.classList.toggle("on", b === r)); }
   save(); const el = document.querySelector(`#v-accueil .slot[data-w="${w}"]`); if (el) el.dataset.kind = ""; renderAccueil();
 });
 { let d = null;
-  $("#v-accueil").addEventListener("pointerdown", (e) => { if (!EDIT) return; const c = e.target.closest(".slot,.sc"); if (!c) return; e.preventDefault(); d = { c, x: e.clientX, y: e.clientY, over: null, moved: false }; c.classList.add("dragging"); c.setPointerCapture(e.pointerId); });
+  $("#v-accueil").addEventListener("pointerdown", (e) => { if (!EDIT || e.target.closest(".wdel")) return; const c = e.target.closest(".slot,.sc"); if (!c) return; e.preventDefault(); d = { c, x: e.clientX, y: e.clientY, over: null, moved: false }; c.classList.add("dragging"); c.setPointerCapture(e.pointerId); });
   $("#v-accueil").addEventListener("pointermove", (e) => { if (!d) return; if (Math.abs(e.clientX - d.x) + Math.abs(e.clientY - d.y) > 8) d.moved = true; d.c.style.transform = `translate(${e.clientX - d.x}px,${e.clientY - d.y}px) scale(1.03)`; d.c.style.visibility = "hidden"; const under = document.elementFromPoint(e.clientX, e.clientY); d.c.style.visibility = ""; const t = under && under.closest(d.c.classList.contains("sc") ? ".sc" : ".slot"); if (d.over && d.over !== t) d.over.classList.remove("drop-target"); d.over = t && t !== d.c ? t : null; if (d.over) d.over.classList.add("drop-target"); });
   const drop = () => { if (!d) return; const { c, over, moved } = d; d = null;
     if (!moved) { c.classList.remove("dragging"); c.style.transform = ""; if (c.classList.contains("slot")) widgetModal(+c.dataset.w); return; }
@@ -1336,7 +1442,7 @@ $("#modal").addEventListener("click", (e) => {
     flip(() => {
       c.classList.remove("dragging"); c.style.transform = "";
       if (c.classList.contains("sc")) { const L = C.scenes.split("\n"); const a = +c.dataset.scene, b = +over.dataset.scene; const raw = L.filter((l) => l.split("|").length >= 2 && l.split("|")[0].trim() && l.split("|")[1].trim()); [raw[a], raw[b]] = [raw[b], raw[a]]; C.scenes = raw.join("\n"); }
-      else { const h = curHome(), A = h.cards[+c.dataset.w], B = h.cards[+over.dataset.w]; [A.pos, B.pos] = [B.pos, A.pos]; }
+      else { const h = curHome(), a = +c.dataset.w, b = +over.dataset.w, [it] = h.grid.splice(a, 1); h.grid.splice(b, 0, it); document.querySelectorAll("#v-accueil .slot").forEach((x) => (x.dataset.kind = "")); }
       renderAccueil();
     });
     save(); };
@@ -1666,29 +1772,49 @@ function tempoNow() {
   return { col, hc, until, prix: col && TEMPO_PRIX[col] ? TEMPO_PRIX[col][hc ? "hc" : "hp"] : null };
 }
 const isoAdd = (iso, n) => { const t = new Date(iso + "T12:00:00Z"); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0, 10); };
+// barre de la journée : de minuit à minuit, périodes HC / HP et leur prix, curseur à l'heure actuelle
+function tempoDayBar(compact) {
+  const d = TP.d; if (!d) return "";
+  const p = paris(), cal = d.calendrier || {}, cToday = cal[p.iso] || (d.aujourdhui || {}).code, cPrev = cal[isoAdd(p.iso, -1)] || cToday;
+  const seg = [[0, 6, cPrev, "hc"], [6, 22, cToday, "hp"], [22, 24, cToday, "hc"]];
+  const bg = (c, hc) => !TCOL[c] ? "var(--chip)" : c === "blanc" ? (hc ? "#fbfbfd" : "#eef0f5") : hc ? `color-mix(in srgb,${TCOL[c]} 62%,#fff)` : TCOL[c];
+  const now = (p.h * 60 + p.m) / 1440 * 100, H = compact ? 34 : 54;
+  return `<div class="tbar${compact ? " sm" : ""}"><div class="tb" style="height:${H}px">${seg.map(([a, b, c, k]) => { const pr = TEMPO_PRIX[c] ? TEMPO_PRIX[c][k] : null, cur = (p.h * 60 + p.m) >= a * 60 && (p.h * 60 + p.m) < b * 60;
+      return `<div class="sg${cur ? " cur" : ""}" style="left:${a / 24 * 100}%;width:${(b - a) / 24 * 100}%;background:${bg(c, k === "hc")};color:${c === "blanc" || !TCOL[c] ? "#1b2333" : "#fff"}">${b - a >= 2 || !compact ? `<span>${k === "hc" ? ic("moon") : ic("sun")}${compact || b - a < 4 ? "" : (k === "hc" ? "Creuses" : "Pleines") + " · "}${pr ? euro(pr).replace(" €", "") : "?"}</span>` : ""}</div>`; }).join("")}
+    <i class="cursor" style="left:${now}%"><b>${pad(p.h)}:${pad(p.m)}</b></i></div>${compact ? "" : `<div class="tt">${[0, 6, 12, 18, 22, 24].map((h) => `<span style="left:${h / 24 * 100}%">${h} h</span>`).join("")}</div>`}</div>`;
+}
+// graphique en barres des 6 prix, le tarif en cours clignote doucement
+function tempoChart(now) {
+  const W = 460, H = 230, top = 30, bot = 44, max = .75, cols = ["bleu", "blanc", "rouge"], gw = W / 3, bw = 46;
+  const y = (v) => top + (H - top - bot) * (1 - v / max);
+  let g = `<line x1="0" x2="${W}" y1="${H - bot}" y2="${H - bot}" stroke="currentColor" opacity=".15"/>`;
+  [.25, .5, .75].forEach((v) => g += `<line x1="0" x2="${W}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" opacity=".07" stroke-dasharray="3 5"/><text x="0" y="${y(v) - 4}" font-size="11" fill="currentColor" opacity=".45">${String(v.toFixed(2)).replace(".", ",")} €</text>`);
+  cols.forEach((c, i) => { ["hc", "hp"].forEach((k, j) => { const v = TEMPO_PRIX[c][k], x = i * gw + gw / 2 - bw - 4 + j * (bw + 8), yy = y(v), cur = now && now.col === c && (k === "hc") === now.hc;
+      const fill = c === "blanc" ? (k === "hc" ? "#fbfbfd" : "#e6e9f0") : k === "hc" ? `color-mix(in srgb,${TCOL[c]} 60%,#fff)` : TCOL[c];
+      g += `<g class="${cur ? "tcur" : ""}"><rect x="${x}" y="${yy}" width="${bw}" height="${H - bot - yy}" rx="9" fill="${fill}" ${c === "blanc" ? 'stroke="#c9ced9" stroke-width="1.5"' : ""}/>${cur ? `<rect x="${x - 4}" y="${yy - 4}" width="${bw + 8}" height="${H - bot - yy + 8}" rx="12" fill="none" stroke="var(--acc)" stroke-width="3"/>` : ""}<text x="${x + bw / 2}" y="${yy - 8}" text-anchor="middle" font-size="13" font-weight="800" fill="currentColor">${v.toFixed(4).replace(".", ",")}</text><text x="${x + bw / 2}" y="${H - bot + 17}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor" opacity=".6">${k.toUpperCase()}</text></g>`; });
+    g += `<text x="${i * gw + gw / 2}" y="${H - 6}" text-anchor="middle" font-size="14" font-weight="800" fill="currentColor">${TLAB[c]}</text>`; });
+  return `<svg class="tchart" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid meet">${g}</svg>`;
+}
 function renderElec() {
   const d = TP.d, el = $("#el-body");
   if (!d) { el.innerHTML = `<div class="card rumsg" style="grid-column:1/-1">${ic("bolt", "font-size:40px;color:var(--acc)")}Chargement des jours Tempo…</div>`; return; }
   const p = paris(), cal = d.calendrier || {}, now = tempoNow();
   $("#el-at").textContent = d.collecte_le ? "relevé à " + d.collecte_le.slice(11, 16) : "";
-  const day = (lbl, o, big) => { const c = o && o.code && TCOL[o.code] ? o.code : "inconnu", dt = o && o.date ? new Date(o.date + "T12:00:00Z") : null;
-    return `<div class="tday t-${c}"><span class="ic">${ic("bolt")}</span><div class="k">${lbl}${dt ? " · " + JOURS[dt.getUTCDay()].toUpperCase() + " " + dt.getUTCDate() + " " + MOIS[dt.getUTCMonth()].toUpperCase() : ""}</div><div class="c">${c === "inconnu" ? "Pas encore annoncée" : "Jour " + TLAB[c].toLowerCase()}</div>${c === "inconnu" ? `<div class="p">RTE publie la couleur du lendemain vers 11 h</div>` : `<div class="p">HC ${euro(TEMPO_PRIX[c].hc)} · HP ${euro(TEMPO_PRIX[c].hp)}</div>`}${big && now && now.prix ? `<div class="now">Maintenant <b>${euro(now.prix)}</b> /kWh · ${now.hc ? "heures creuses" : "heures pleines"} jusqu'à ${now.until}</div>` : ""}</div>`; };
-  // jours suivants : seul demain est publié ; au-delà, inconnu
-  const next = [2, 3, 4].map((k) => { const iso = isoAdd(p.iso, k), dt = new Date(iso + "T12:00:00Z"), sun = dt.getUTCDay() === 0; // le dimanche est toujours bleu
-    return `<div style="flex:1;text-align:center;padding:10px 4px;border-radius:14px;background:${sun ? TCOL.bleu : "var(--chip)"};color:${sun ? "#fff" : "inherit"}"><div class="small" style="font-weight:700;color:inherit">${JOURS[dt.getUTCDay()].slice(0, 3)}. ${dt.getUTCDate()}</div><div style="font-size:${sun ? 15 : 22}px;font-weight:800;color:${sun ? "#fff" : "var(--dim)"};line-height:1.6">${sun ? "Bleu" : "?"}</div></div>`; }).join("");
-  const tarifs = `<table class="ttab"><tr><th>COULEUR</th><th>HEURES CREUSES<br><span style="font-weight:600">22 h – 6 h</span></th><th>HEURES PLEINES<br><span style="font-weight:600">6 h – 22 h</span></th></tr>${["bleu", "blanc", "rouge"].map((c) => `<tr><td><span class="tdot" style="background:${TCOL[c]}"></span>${TLAB[c]}</td><td class="${now && now.col === c && now.hc ? "on" : ""}">${euro(TEMPO_PRIX[c].hc)}</td><td class="${now && now.col === c && !now.hc ? "on" : ""}">${euro(TEMPO_PRIX[c].hp)}</td></tr>`).join("")}</table><div class="small" style="margin-top:4px">Prix TTC du kWh, tarif réglementé EDF en vigueur depuis le ${TEMPO_PRIX.depuis}.</div>`;
-  const C3 = (d.saison && d.saison.compteurs) || {};
-  const cnt = ["bleu", "blanc", "rouge"].map((c) => { const o = C3[c] || {}, q = o.quota || 0, t = o.tombes || 0, r = o.restants ?? q - t; return `<div class="r"><span style="display:flex;align-items:center;gap:8px"><span class="tdot" style="background:${TCOL[c]}"></span>${TLAB[c]}</span><span class="bar"><i style="width:${q ? (t / q) * 100 : 0}%;background:${c === "blanc" ? "#c9ced9" : TCOL[c]}"></i></span><span class="n"><b>${r}</b> restants / ${q}</span></div>`; }).join("");
-  // calendrier du mois
+  const day = (lbl, o) => { const c = o && o.code && TCOL[o.code] ? o.code : "inconnu", dt = o && o.date ? new Date(o.date + "T12:00:00Z") : null;
+    return `<div class="tday t-${c}"><span class="ic">${ic("bolt")}</span><div class="k">${lbl}${dt ? " · " + JOURS[dt.getUTCDay()].slice(0, 3).toUpperCase() + ". " + dt.getUTCDate() : ""}</div><div class="c">${c === "inconnu" ? "Pas encore connue" : TLAB[c]}</div><div class="p">${c === "inconnu" ? "publiée vers 11 h" : `HC ${euro(TEMPO_PRIX[c].hc)} · HP ${euro(TEMPO_PRIX[c].hp)}`}</div></div>`; };
+  const C3 = (d.saison && d.saison.compteurs) || {}, sd = d.saison || {};
+  // les barres se vident au fil de la saison : la partie pleine = jours restants
+  const cnt = ["bleu", "blanc", "rouge"].map((c) => { const o = C3[c] || {}, q = o.quota || 0, t = o.tombes || 0, r = o.restants ?? q - t; return `<div class="r"><span style="display:flex;align-items:center;gap:8px"><span class="tdot" style="background:${TCOL[c]}"></span>${TLAB[c]}</span><span class="bar"><i style="width:${q ? (r / q) * 100 : 0}%;background:${c === "blanc" ? "#c9ced9" : TCOL[c]}"></i></span><span class="n"><b>${r}</b> / ${q}</span></div>`; }).join("");
   if (!TP.mon) TP.mon = p.iso.slice(0, 7);
   const [Y, M] = TP.mon.split("-").map(Number), first = new Date(Date.UTC(Y, M - 1, 1)), nd = new Date(Date.UTC(Y, M, 0)).getUTCDate(), lead = (first.getUTCDay() + 6) % 7;
   let grid = ["L", "M", "M", "J", "V", "S", "D"].map((x) => `<div class="h">${x}</div>`).join("") + `<div class="d out"></div>`.repeat(lead);
   for (let i = 1; i <= nd; i++) { const iso = `${TP.mon}-${String(i).padStart(2, "0")}`, c = cal[iso]; grid += `<div class="d ${c && TCOL[c] ? c : ""}${iso === p.iso ? " today" : ""}${iso > p.iso && c ? " next" : ""}">${i}</div>`; }
-  const sd = d.saison || {}, canPrev = !sd.debut || `${TP.mon}-01` > sd.debut, canNext = TP.mon < p.iso.slice(0, 7);
-  el.innerHTML = `<div style="display:flex;flex-direction:column;gap:16px">${day("AUJOURD'HUI", d.aujourdhui, true)}${day("DEMAIN", d.demain, false)}<div class="card"><div class="small" style="font-weight:800;letter-spacing:.06em;margin-bottom:8px">ENSUITE</div><div style="display:flex;gap:8px">${next}</div><div class="small" style="margin-top:8px">Les couleurs ne sont connues que la veille (le dimanche est toujours bleu, jamais de rouge le week-end).</div></div></div>
-    <div style="display:flex;flex-direction:column;gap:16px"><div class="card">${tarifs}</div><div class="card tcnt"><div class="small" style="font-weight:800;letter-spacing:.06em">SAISON ${esc(sd.periode || "")} · JOURS RESTANTS</div>${cnt}</div>
-    <div class="card"><div class="tnav"><button class="chip" data-tm="-1" ${canPrev ? "" : "disabled style=\"opacity:.3\""}>${ic("chev", "transform:rotate(180deg)")}</button><b>${MOIS[M - 1]} ${Y}</b><button class="chip" data-tm="1" ${canNext ? "" : "disabled style=\"opacity:.3\""}>${ic("chev")}</button></div><div class="tcal">${grid}</div></div></div>
-    <div class="small" style="grid-column:1/-1;padding:0 6px 6px">Source : RTE, jeu de données « Tempo Like Supply Contract », via Jour Tempo.</div>`;
+  const canPrev = !sd.debut || `${TP.mon}-01` > sd.debut, canNext = TP.mon < p.iso.slice(0, 7);
+  el.innerHTML = `<div class="tduo">${day("AUJOURD'HUI", d.aujourdhui)}${day("DEMAIN", d.demain)}</div>
+    <div class="card tcnt"><div class="small" style="font-weight:800;letter-spacing:.06em">JOURS RESTANTS · SAISON ${esc(sd.periode || "")}</div>${cnt}</div>
+    <div class="card" style="display:flex;flex-direction:column"><div class="small" style="font-weight:800;letter-spacing:.06em">PRIX DU KWH TTC · DEPUIS LE ${TEMPO_PRIX.depuis.toUpperCase()}</div>${tempoChart(now)}</div>
+    <div class="card"><div class="tnav"><button class="chip" data-tm="-1" ${canPrev ? "" : "disabled style=\"opacity:.3\""}>${ic("chev", "transform:rotate(180deg)")}</button><b>${MOIS[M - 1]} ${Y}</b><button class="chip" data-tm="1" ${canNext ? "" : "disabled style=\"opacity:.3\""}>${ic("chev")}</button></div><div class="tcal">${grid}</div></div>
+    <div class="card" style="grid-column:1/-1;padding:14px 22px 10px"><div class="small" style="font-weight:800;letter-spacing:.06em;margin-bottom:8px;display:flex;justify-content:space-between"><span>AUJOURD'HUI, DE MINUIT À MINUIT</span><span style="font-weight:600;letter-spacing:0">Source : RTE (Tempo Like Supply Contract), via Jour Tempo</span></div>${tempoDayBar(false)}</div>`;
   requestAnimationFrame(roundAll);
 }
 document.addEventListener("click", (e) => { const b = e.target.closest("[data-tm]"); if (!b || b.disabled) return; const [Y, M] = TP.mon.split("-").map(Number), t = new Date(Date.UTC(Y, M - 1 + +b.dataset.tm, 1)); TP.mon = t.toISOString().slice(0, 7); renderElec(); });
@@ -2165,12 +2291,15 @@ function renderReglages() {
   $("#rg-ver").textContent = VERSION;
   const seg = (k, opts) => `<div class="seg">${opts.map(([v, l]) => `<button data-set="${k}" data-val="${v}" class="${C[k] === v ? "on" : ""}">${l}</button>`).join("")}</div>`;
   $("#rg-body").innerHTML = `
-  <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:110px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:110px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
-  <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:90px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
+  <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:96px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:96px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
+  <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:96px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
   ${MAISON_ON ? `<div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>` : `<div class="card set"><label>Maison</label><div class="small">En pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. Les scènes reviendront avec Home Assistant. Le bouton lune de la barre lance la séquence Bonne nuit (écran seulement).</div></div>`}
-  <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1">de</span><input class="field" style="width:110px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:110px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
+  <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1;font-weight:600">De</span><input class="field" style="width:96px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:96px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
   <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="coucher">${ic("moon")}Coucher (sans raccourci)</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:330px">${[[3, "Express"], [2, "Pervenche"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 3) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
+  // deux colonnes indépendantes : chaque carte se cale sous la précédente, sans trou
+  const body = $("#rg-body"), cards = [...body.children], H = cards.map((c) => c.offsetHeight || 200), cols = [0, 1].map(() => { const d = document.createElement("div"); d.className = "rgcol"; return d; }), acc = [0, 0];
+  cards.forEach((c, i) => { const k = acc[0] <= acc[1] ? 0 : 1; cols[k].appendChild(c); acc[k] += H[i] + 16; }); body.append(...cols);
 }
 $("#rg-body").addEventListener("click", (e) => {
   const iv = e.target.closest("[data-introv]"); if (iv) { C.introV = +iv.dataset.introv; save(); iv.parentNode.querySelectorAll("button").forEach((b) => b.classList.toggle("on", b === iv)); return; }
@@ -2594,7 +2723,7 @@ document.addEventListener("pointerdown", () => { if (!AC) { try { AC = new (wind
 applyTheme(); document.querySelectorAll("img[data-logo]").forEach(setLogo);
 go(location.hash.slice(1) || "accueil");
 { const was = store.get("ver", ""); if (was && was !== VERSION) setTimeout(() => modal(`<div style="display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;padding:10px 6px"><div style="width:72px;height:72px;border-radius:24px;background:var(--acc);color:#fff;display:grid;place-items:center;font-size:38px">${ic("check")}</div><div class="h1" style="font-size:30px">Mise à jour ${esc(VERSION.split(" · ")[0])} effectuée</div>${NOTES.length ? `<ul style="text-align:left;margin:4px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:6px;font-size:16px">${NOTES.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}<button class="btn pri" data-close style="margin-top:6px">Super</button></div>`, 12000), 1500); store.set("ver", VERSION); }
-loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000); loadTempo(); setInterval(loadTempo, 30 * 60000);
+loadNet(); loadWx(); loadActu(); loadArtLib(); loadMenu(); setInterval(loadMenu, 60 * 60000); loadTempo(); setInterval(loadTempo, 30 * 60000); setInterval(() => { if (VIEW === "elec") renderElec(); }, 60000);
 if (!store.get("scenes3", false)) { store.set("scenes3", true); C.scenes = DEF.scenes; C.sleepSc = "Sleep"; delete C.clim; save(); render(VIEW); }
 seqTick();
 if (!store.get("introExpress", false)) { store.set("introExpress", true); C.introV = 3; C.intro = true; save(); }
