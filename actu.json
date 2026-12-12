@@ -1,23 +1,77 @@
 {
- "at": "2026-12-12T03:27:55.214975+00:00",
+ "at": "2026-12-12T05:27:59.958897+00:00",
  "items": [
   {
+   "t": "PSG-Paris FC : Lassine Sinayoko, la révélation tardive décidée à faire tomber le club de son enfance",
+   "d": "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15).",
+   "u": "https://www.franceinfo.fr/sports/foot/psg/psg-paris-fc-lassine-sinayoko-la-revelation-tardive-decidee-a-faire-tomber-le-club-de-son-enfance_8325525.html#xtor=RSS-3-%5Bsports%5D",
+   "src": "franceinfo Sport",
+   "cat": "Sport",
+   "at": "2026-12-12T05:00:02+00:00",
+   "img": "https://www.franceinfo.fr/pictures/CDvSlnFYhuRSZiFByPKcK0oK0OI/0x0:3348x1883/432x243/filters:format(jpg)/2026/12/11/6b1c1fc648e41029975259.jpg"
+  },
+  {
+   "t": "Boston s’adjuge la NBA Cup face aux Spurs, nouveau revers en finale pour Victor Wembanyama",
+   "d": "Malgré une nouvelle performance de haut niveau, le joueur tricolore de 22 ans s’est heurté à l’implacable défense de Boston, qui s’est imposé, vendredi soir, à Indianapolis.",
+   "u": "https://www.lemonde.fr/sport/article/2026/12/12/boston-s-adjuge-la-nba-cup-face-aux-spurs-nouveau-revers-en-finale-pour-victor-wembanyama_6821109_3242.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:52:03+00:00",
+   "img": "https://img.lemde.fr/2026/12/12/317/0/6876/3438/644/322/60/0/b343655_ftp-1-ctgawlpwev5a-403cd417b1d2404d88c0439e9c68f26d-0-ddd93588138548b2a35f39aee37eff14.jpg"
+  },
+  {
+   "t": "Le déclin du nombre d’insectes volants se poursuit, selon le projet de sciences participatives Bug Matters",
+   "d": "Les derniers résultats, publiés jeudi, montrent que depuis le début de l’enquête en 2021, le nombre d’insectes relevés sur les plaques d’immatriculation a chuté en moyenne de 18 % par an outre-Manche.",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/12/le-declin-du-nombre-d-insectes-volants-se-poursuit-selon-le-projet-de-sciences-participatives-bug-matters_6821107_3244.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:30:25+00:00",
+   "img": "https://img.lemde.fr/2026/12/11/404/0/4855/2427/644/322/60/0/457e7b3_ftp-1-8nkbimzj5epr-2026-12-11t100101z-850722404-rc2azoahhdxr-rtrmadp-3-chile-weather-bees.JPG"
+  },
+  {
+   "t": "Meurtre de Valentin à Nîmes : comment l’extrême droite tente de récupérer l’émotion causée par le drame",
+   "d": "En accord avec le père de la victime, le député Rassemblement national de la circonscription, Yoann Gillet, a pris la parole lors de la marche blanche qui s’est tenue vendredi 11 décembre. Un autre rassemblement, appelé par des comptes d’extrême droite sur les réseaux sociaux, a été interdit par la préfecture.",
+   "u": "https://www.lemonde.fr/societe/article/2026/12/12/meurtre-de-valentin-a-nimes-comment-l-extreme-droite-tente-de-recuperer-l-emotion-causee-par-le-drame_6821071_3224.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:15:10+00:00",
+   "img": "https://img.lemde.fr/2026/12/11/467/0/3733/1866/644/322/60/0/c2f3d75_upload-1-a6jztwph5bpl-lewisjoly-lemonde-marche-blanche-valentin-038.JPG"
+  },
+  {
+   "t": "Donald Trump se félicite du « merveilleux cadeau » de Vladimir Poutine : une trêve de quelques jours en Ukraine aux contours incertains",
+   "d": "Après un échange téléphonique avec son homologue russe, le président américain a annoncé, vendredi, deux cessez-le-feu entre Moscou et Kiev.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/12/donald-trump-se-felicite-du-merveilleux-cadeau-de-vladimir-poutine-une-treve-de-quelques-jours-en-ukraine-aux-contours-incertains_6821041_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:00:33+00:00",
+   "img": "https://img.lemde.fr/2026/12/11/648/0/3888/1944/644/322/60/0/fc8265d_ftp-1-klpsptnaggdi-2026-12-11t015310z-1039002952-rc2c5patxi46-rtrmadp-3-usa-trump.JPG"
+  },
+  {
+   "t": "Sur les pentes du Garlaban, la Provence chante Pagnol",
+   "d": "Chaque mercredi et samedi, jusqu’au 2 janvier, découvrez notre sélection de dix voyages, en France et en Europe. Aujourd’hui, le nᵒ 7. Ce massif surplombant Aubagne offre balades dans la garrigue et points de vue sur la Méditerranée. Il inspira l’enfant du pays, qui en fit le décor de plusieurs films et récits.",
+   "u": "https://www.lemonde.fr/m-styles/article/2026/12/12/sur-les-pentes-du-garlaban-la-provence-chante-pagnol_6821039_4497319.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:00:18+00:00",
+   "img": "https://img.lemde.fr/2026/11/06/1169/0/7000/3500/644/322/60/0/a9aa4d0_upload-1-ajcinvxckly7-sstitre-08.jpeg"
+  },
+  {
+   "t": "Budget 2027 : Sébastien Lecornu évite la censure et continue son pas de deux avec le RN",
+   "d": "Les deux motions déposées à l’Assemblée nationale par les oppositions de gauche ont échoué, vendredi, à faire chuter le gouvernement. Mardi, le premier ministre avait déclenché l’article 49.3 de la Constitution sur le premier volet du projet de loi de financement de la Sécurité sociale.",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-sebastien-lecornu-evite-la-censure-et-continue-son-pas-de-deux-avec-le-rn_6821038_823448.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-12T04:00:10+00:00",
+   "img": "https://img.lemde.fr/2026/12/11/0/0/8000/4000/644/322/60/0/d0691b8_upload-1-ct2eukxvvlei-jmug261211077.jpg"
+  },
+  {
    "t": "Aux Etats-Unis, le shutdown évité de justesse avant Noël avec l’adoption au Sénat d’un budget provisoire",
-   "d": "Le texte, adopté par 82 voix contre 14, vendredi, doit à présent être promulgué par Donald Trump dans la soirée, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.",
+   "d": "Le texte, adopté par 82 voix contre 14, vendredi, doit encore être promulgué par Donald Trump, pour officiellement écarter le spectre d’une paralysie budgétaire à l’approche des fêtes de fin d’année.",
    "u": "https://www.lemonde.fr/international/article/2026/12/12/aux-etats-unis-le-shutdown-evite-de-justesse-avant-noel-avec-l-adoption-au-senat-d-un-budget-provisoire_6820972_3210.html",
    "src": "Le Monde",
    "cat": "France",
    "at": "2026-12-12T02:43:12+00:00",
    "img": "https://img.lemde.fr/2026/12/11/1246/0/7837/3918/644/322/60/0/fe2af92_ftp-1-6ijldla5ciaj-2026-12-11t222159z-1921312447-rc2x5paxdsrw-rtrmadp-3-usa-congress-shutdown.JPG"
-  },
-  {
-   "t": "Les Etats-Unis durcissent les règles d’exportation sur l’informatique quantique pour protéger la sécurité nationale",
-   "d": "Les nouvelles restrictions s’appliqueront notamment à certains outils de refroidissement à grande échelle, qui permettent d’accroître la vitesse de calcul des ordinateurs quantiques.",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/12/les-etats-unis-durcissent-les-regles-d-exportation-sur-l-informatique-quantique-pour-proteger-la-securite-nationale_6820939_3234.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-12T02:03:44+00:00",
-   "img": "https://img.lemde.fr/2026/12/10/98/0/8060/4030/644/322/60/0/fa18ae3_ftp-1-1xxwyj77novw-0b110bb43a2b43138839cbe1c45db71b-0-18837dee8dc1435ca812a10895a85708.jpg"
   },
   {
    "t": "L’ambassadeur d’Israël aux Etats-Unis démissionne après l’arrivée du nouveau premier ministre Gadi Eisenkot",
@@ -54,6 +108,15 @@
    "cat": "France",
    "at": "2026-12-11T23:11:29+00:00",
    "img": "https://www.franceinfo.fr/pictures/L2ksZmUpgKC4mrNI6I2OgTr7pjY/0x62:1200x737/432x243/filters:format(jpg)/2026/12/11/6b1c7970088f6072941441.jpg"
+  },
+  {
+   "t": "\"On estime à 20 ou 25 millions les munitions restant à neutraliser\" : dans l'Est et le Nord de la France, les démineurs traquent les vestiges des guerres mondiales",
+   "d": "500 tonnes de munitions de guerre sont enlevées chaque année des sols français par les démineurs de la Sécurité civile, dont plus de la moitié dans le Nord et l'Est, théâtres principaux des deux guerres mondiales.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/on-estime-a-20-ou-25-millions-les-munitions-restant-a-neutraliser-dans-l-est-et-le-nord-de-la-france-les-demineurs-traquent-les-vestiges-des-guerres-mondiales-3462626.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-11T23:04:28+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/PzM6l8ngv64_HvCNaINI1MAL4JU/930x620/filters:format(webp)/regions/2026/12/08/6b17d87647b24473540517.jpg"
   },
   {
    "t": "L'entraîneur des avants William Servat \"écarté\" du staff du XV de France deux semaines après le sacre en Championnat des nations",
@@ -155,24 +218,6 @@
    "img": "https://www.franceinfo.fr/pictures/Zw6ywk0s2rElwPFAXga-Q0NxP9A/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/11/6b1c189d37a0b059016849.jpg"
   },
   {
-   "t": "A Kiev, un attentat à la voiture piégée tue quatre militaires ukrainiens en plein centre-ville",
-   "d": "Un général de brigade et deux officiers d’active figurent parmi les quatre morts de l’attentat commis vendredi 11 décembre. Le service de sécurité d’Ukraine attribue cet attentat à la Russie.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/11/a-kiev-un-attentat-a-la-voiture-piegee-tue-quatre-militaires-ukrainiens-en-plein-centre-ville_6820765_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-11T18:32:34+00:00",
-   "img": "https://img.lemde.fr/2026/12/11/1358/0/8640/4320/644/322/60/0/fa185ff_ftp-1-71aiqmnexehj-691f24f3e1f74fff8420b3436d22e293-0-b9d2a64e0bec4724a7111338536aae1a.jpg"
-  },
-  {
-   "t": "La Poste : les maires opposés à la réduction des services postaux, les négociations sont au point mort",
-   "d": "Affectée par les coupes budgétaires, l’entreprise veut moduler la subvention des agences communales en fonction de la fréquentation et réduire le droit de veto des maires. Les élus refusent de conclure la négociation en 2026 comme il était prévu.",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/11/la-poste-les-maires-opposes-a-la-reduction-des-services-postaux-les-negociations-sont-au-point-mort_6820761_3234.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-11T18:04:55+00:00",
-   "img": "https://img.lemde.fr/2026/12/11/28/0/6720/3360/644/322/60/0/93416ec_upload-1-jurqy7vovrng-vn20251114-lecornu-departements-albi-011.jpg"
-  },
-  {
    "t": "Face à la Chine, l’Europe peine à faire entendre ses doléances, malgré ses efforts diplomatiques",
    "d": "En une semaine, le premier ministre polonais, Donald Tusk, et les chefs de la diplomatie allemand et français se sont rendus à Pékin pour plaider la cause européenne au sujet de la menace russe et de la pression des exportations chinoises sur l’industrie du Vieux Continent. Ils préparent aussi des mesures de protection pour limiter la déferlante de produits chinois.",
    "u": "https://www.lemonde.fr/international/article/2026/12/11/face-a-la-chine-l-europe-peine-a-faire-entendre-ses-doleances-malgre-ses-efforts-diplomatiques_6820753_3210.html",
@@ -218,15 +263,6 @@
    "img": ""
   },
   {
-   "t": "Un apéro avec Sheila O’Connor, de « La Boum » : « Quand tu es une fille de la rue, tu ne fais confiance à personne sauf à toi-même »",
-   "d": "Chaque semaine, « L’Epoque » paie son coup. La « Poulidor du cinoche », qui incarnait la meilleure amie de Vic, incarnée par Sophie Marceau, dans le film de Claude Pinoteau, en 1980, revient sur sa drôle de vie dans la pièce de théâtre qu’elle a écrite, et dans laquelle elle joue son propre rôle.",
-   "u": "https://www.lemonde.fr/m-perso/article/2026/12/11/un-apero-avec-sheila-o-connor-de-la-boum-quand-tu-es-une-fille-de-la-rue-tu-ne-fais-confiance-a-personne-sauf-a-toi-meme_6820746_4497916.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-11T17:30:06+00:00",
-   "img": "https://img.lemde.fr/2026/11/25/288/0/5369/2684/644/322/60/0/7662fd8_upload-1-7hd2bbrpjscn-lie0002.jpg"
-  },
-  {
    "t": "Tirs de mortiers dans l'enceinte du collège Pasteur à Strasbourg : trois jeunes collégiens interpellés",
    "d": "Le collège Pasteur de Strasbourg (Bas-Rhin) porte plainte contre trois collégiens qui ont tiré des mortiers dans l'enceinte de l'établissement. Ils ont été pris sur le fait vendredi 11 décembre, alors que cela fait plus d'un mois que des événements similaires se produisaient de manière répétée. Une procédure disciplinaire est engagée par l'établissement.",
    "u": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/tirs-de-mortiers-dans-l-enceinte-du-college-pasteur-a-strasbourg-trois-jeunes-collegiens-interpelles-3464858.html",
@@ -234,15 +270,6 @@
    "cat": "Reims",
    "at": "2026-12-11T17:21:16+00:00",
    "img": "https://france3-regions.franceinfo.fr/image/fT5oRaBpl4m2aYStYo1HUqMTRGg/930x620/filters:format(webp)/regions/2026/12/11/6b1c1a4a4f12d647495093.jpg"
-  },
-  {
-   "t": "Succession d’Antonio Guterres à la tête de l’ONU : Emmanuel Macron, en soutenant discrètement Lana Nusseibeh, la candidate émiratie, irrite le Quai d’Orsay",
-   "d": "Lors d’un vote informel du Conseil de sécurité, le 30 novembre, Paris a cessé de s’opposer à la candidate émiratie au secrétariat général de l’ONU. Emmanuel Macron l’a depuis reçue discrètement à l’Elysée. Un mauvais signal pour les diplomates français, Abou Dhabi étant accusé d’armer une milice soupçonnée de génocide au Soudan.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/11/succession-d-antonio-guterres-a-la-tete-de-l-onu-emmanuel-macron-en-soutenant-discretement-lana-nusseibeh-la-candidate-emiratie-irrite-le-quai-d-orsay_6820744_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-11T17:20:39+00:00",
-   "img": "https://img.lemde.fr/2026/12/11/688/0/8256/4128/644/322/60/0/0a73fb3_upload-1-4cpzsiwxkytg-afp-20260922-c92w9fp-v3-highres-speechesbyheadsofstateandgovernmentatungenerala.jpg"
   },
   {
    "t": "À 26 milliards de km, la Nasa sauve Voyager 1 en ressortant de vieilles archives de 1981",
@@ -308,15 +335,6 @@
    "img": "https://france3-regions.franceinfo.fr/image/kWK-bmrTd2kap0fahw6iKu3TcSY/930x620/filters:format(webp)/regions/2026/12/11/6b1c27abbe21d003812929.png"
   },
   {
-   "t": "\"C'est un métier très stressant et très lourd sur le plan mental\" : le syndicat des entraîneurs de football surveille désormais leur santé mentale",
-   "d": "Entraîner l'élite du football français n'est pas de tout repos. Rennes, Lens, Le Havre, Lyon, Strasbourg... Plus d'un tiers des clubs de Ligue 1 ont changé de coach depuis le début de la saison. Une précarité et une pression que les entraîneurs ont parfois du mal à encaisser.",
-   "u": "https://www.franceinfo.fr/sports/foot/c-est-un-metier-tres-stressant-et-tres-lourd-sur-le-plan-mental-le-syndicat-des-entraineurs-de-football-surveille-desormais-leur-sante-mentale_8324913.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-11T16:53:31+00:00",
-   "img": "https://www.franceinfo.fr/pictures/D9bCNAQ-c5Pwp94M8BMHI69EjzM/0x387:7421x4561/432x243/filters:format(jpg)/2026/12/11/6b1bd043515c0348732090.jpg"
-  },
-  {
    "t": "L’enceinte-réveil connectée Amazon Echo Spot est à 44,99 €, son prix le plus bas sur Amazon",
    "d": "[Deal du jour] L’Echo Spot d’Amazon est une enceinte Bluetooth, mais aussi un assistant du quotidien avec Alexa. Le dernier modèle en date est actuellement à son prix le plus bas sur Amazon.",
    "u": "https://www.numerama.com/tech/2399155-lenceinte-reveil-connectee-amazon-echo-spot-est-a-4499-e-son-prix-le-plus-bas-sur-amazon.html",
@@ -342,24 +360,6 @@
    "cat": "Sport",
    "at": "2026-12-11T16:35:03+00:00",
    "img": "https://www.franceinfo.fr/pictures/TGhjT_pNlcjooIZKygFtaDe5YY8/0x0:3625x2039/432x243/filters:format(jpg)/2026/12/11/6b1c260f76807609269453.jpg"
-  },
-  {
-   "t": "« Le macronisme est un champ de ruines dont tous les héritiers essayent de s’échapper »",
-   "d": "L’éclatement du macronisme et la montée du populisme placent les prétendants à l’Elysée face à un dilemme : redevenir hégémonique dans leur camp, comme Edouard Philippe et Raphaël Glucksmann, ou jouer la carte du recentrage, tel François Hollande, analyse Matthieu Goar, l’un des chefs du service politique du « Monde ».",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/11/le-macronisme-est-un-champ-de-ruines-dont-tous-les-heritiers-essayent-de-s-echapper_6820732_823448.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-11T16:32:38+00:00",
-   "img": "https://img.lemde.fr/2026/12/11/1028/0/5000/2500/644/322/60/0/d6d05cc_upload-1-nbxwwgvbn3mh-kzihnioglu-elysee-macron-13062025-1.jpg"
-  },
-  {
-   "t": "Quel est le calendrier budgétaire, avec de nouvelles motions de censure débattues la semaine prochaine ?",
-   "d": "L'examen du budget de la Sécurité sociale et de celui de l'Etat va se poursuivre à l'Assemblée nationale dès lundi. Le gouvernement devrait à nouveau recourir à plusieurs reprises à l'article 49.3 de la Constitution.",
-   "u": "https://www.franceinfo.fr/economie/budget/quel-est-le-calendrier-budgetaire-avec-de-nouvelles-motions-de-censure-debattues-la-semaine-prochaine_8324955.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-11T16:21:45+00:00",
-   "img": "https://www.franceinfo.fr/pictures/HYTSbiSREC7bXyaL407d58FlPo4/0x125:1200x800/432x243/filters:format(jpg)/2026/12/11/6b1c0a616404f282196093.jpg"
   }
  ]
 }
