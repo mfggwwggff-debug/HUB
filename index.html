@@ -684,6 +684,40 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
   .pg{grid-template-columns:minmax(0,1fr)!important}
   .tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+/* ===== maison : plan 3D, clim, Home Assistant ===== */
+#v-maison{grid-template-rows:auto minmax(0,1fr) auto}
+.mai-main{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:16px;min-height:0}
+.mai-side{display:flex;flex-direction:column;gap:16px;min-height:0;overflow:auto}
+#mai-tiles{grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:84px}
+#mai-tiles .tile{flex-direction:row;align-items:center;justify-content:flex-start;gap:12px;padding:12px 16px}
+.p3card{position:relative;padding:0;overflow:hidden;touch-action:none;display:flex}
+.p3{position:relative;flex:1;perspective:1600px;perspective-origin:50% 30%;overflow:hidden}
+.p3s{position:absolute;left:50%;top:55%;transform-style:preserve-3d}
+.p3room{position:absolute;border-radius:4px;background:color-mix(in srgb,var(--panel) 70%,var(--chip2));box-shadow:inset 0 0 0 1px var(--pbd);transform-style:preserve-3d}
+.p3room.lit{background:color-mix(in srgb,#ffd98a 30%,var(--panel))}
+.p3wall{position:absolute;transform-origin:0 0;background:linear-gradient(color-mix(in srgb,var(--ink) 16%,transparent),color-mix(in srgb,var(--ink) 6%,transparent));border-top:2px solid color-mix(in srgb,var(--ink) 35%,transparent);backface-visibility:visible}
+.p3lbl,.p3lamp{position:absolute;transform-style:preserve-3d;pointer-events:none}
+.p3lbl span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:13px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:var(--dim)}
+.p3glow{position:absolute;border-radius:50%;pointer-events:none;opacity:0;transition:opacity .35s}
+.p3glow.on{opacity:1}
+.p3lamp button{pointer-events:auto;position:absolute;transform:translate(-50%,-100%);display:flex;flex-direction:column;align-items:center;gap:4px;border:0;background:none;padding:0;color:var(--ink)}
+.p3lamp i{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-size:22px;background:var(--panel);border:1px solid var(--pbd);box-shadow:0 6px 16px rgba(0,0,0,.18);transition:background .25s,box-shadow .25s,color .25s;font-style:normal}
+.p3lamp button.on i{background:var(--lc,#ffcf66);color:#3a2a00;box-shadow:0 0 0 6px color-mix(in srgb,var(--lc,#ffcf66) 35%,transparent),0 0 28px var(--lc,#ffcf66)}
+.p3lamp button.sel i{outline:3px solid var(--acc);outline-offset:3px}
+.p3lamp button.na i{opacity:.4}
+.p3lamp b{font-size:12px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--panel);border:1px solid var(--pbd);white-space:nowrap}
+.p3tag{position:absolute;left:16px;top:14px;display:flex;gap:8px;z-index:2}
+.p3act{position:absolute;right:14px;bottom:14px;display:flex;gap:8px;z-index:2}
+.clim .tin{font-size:64px;font-weight:var(--numw);line-height:1}
+.clim .tin small{font-size:22px;color:var(--dim);margin-left:4px}
+.clim .ext{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600}
+.clim .setp{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px}
+.clim .setp b{font-size:30px;font-weight:700}
+.clim .seg{margin-top:12px}
+.clim .seg button{min-height:40px;font-size:14px}
+.tpill{display:flex;align-items:center;gap:10px;margin-top:12px;padding:10px 12px;border-radius:16px;background:var(--chip);font-size:14px;font-weight:600;line-height:1.25}
+.tpill .dot{width:14px;height:14px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1.5px rgba(0,0,0,.15)}
+.lgt input[type=range]{width:100%;accent-color:var(--acc);height:34px}
 </style>
 </head>
 <body>
@@ -752,8 +786,12 @@ html[data-theme=givre] #modal .box{background:var(--bg)}
     </section>
 
     <section class="view" id="v-maison" data-v="maison">
-      <div class="head"><h1 class="h1">Maison</h1><span class="small" style="margin-left:auto">Scènes et appareils via Raccourcis · état réel avec Home Assistant (phase 2)</span></div>
-      <div class="tiles scroll" id="mai-tiles"></div>
+      <div class="head"><h1 class="h1">Maison</h1><span class="small" id="mai-state" style="margin-left:auto"></span></div>
+      <div class="mai-main">
+        <div class="card p3card" id="mai-plancard"><div class="p3" id="mai-plan"><div class="p3s" id="mai-stage"></div></div><div class="p3act"><button class="btn" data-mai="off"><svg class="i"><use href="#i-bulboff"/></svg>Tout éteindre</button></div></div>
+        <div class="mai-side"><div class="card clim" id="mai-clim"></div><div class="card lgt" id="mai-lgt"></div></div>
+      </div>
+      <div class="tiles" id="mai-tiles"></div>
     </section>
 
     <section class="view" id="v-transports" data-v="transports">
@@ -868,7 +906,7 @@ const ic = (n, st = "") => `<svg class="i" ${st ? `style="${st}"` : ""} aria-hid
 const norm = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").trim();
 const store = { get(k, d) { try { const v = JSON.parse(localStorage.getItem("hub:" + k)); return v ?? d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem("hub:" + k, JSON.stringify(v)); } catch (e) {} } };
 const VERSION = "V3.2 · 11 déc. 2026";
-const NOTES = ["Accueil : widgets à la carte en 5 tailles, comme sur iPhone (appui long, puis « + Widget »)", "Électricité sur une seule page : graphique des prix, barre de la journée avec l'heure actuelle", "Réglages mieux alignés", "Nouvel onglet Électricité : jours Tempo EDF, tarifs, jours restants et calendrier", "Actu mises à jour toutes les 2 heures", "Resto U : nouvelle source pour les menus", "Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
+const NOTES = ["Maison : plan 3D de l'appartement avec les lumières à toucher, clim avec la température extérieure et le rythme Tempo (dès que Home Assistant est branché, aperçu dans Réglages)", "Accueil : widgets à la carte en 5 tailles, comme sur iPhone (appui long, puis « + Widget »)", "Électricité sur une seule page : graphique des prix, barre de la journée avec l'heure actuelle", "Réglages mieux alignés", "Nouvel onglet Électricité : jours Tempo EDF, tarifs, jours restants et calendrier", "Actu mises à jour toutes les 2 heures", "Resto U : nouvelle source pour les menus", "Veille « Plan du réseau » redessinée façon plan de métro, avec les bus et trams en temps réel qui glissent", "Maison en pause jusqu'à Home Assistant (les raccourcis ne marchent pas en Accès guidé)", "Bouton lune dans la barre : séquence Bonne nuit (écran seulement)", "Bouton Bonne nuit (raccourci Sleep) : « Bonne nuit », lune 10 s, heure rouge 2 min, puis écran noir jusqu'à 6 h 30", "Scènes : Bonjour !, Chill, Bonsoir !, Tout éteindre et Sleep", "Clim retirée en attendant Home Assistant", "Intro « Express » : 12 s, coupes rapides et formes à ressort (les autres restent au choix dans Réglages)", "Mode Art : « Lancer maintenant » ne se ferme plus tout seul", "Resto U : les trois chaînes Self, Brasserie et Express", "Nouvel onglet Resto U : le menu du Moulin de la Housse", "Accueil : la ligne du bus aux couleurs de la ligne, avec les arrêts", "Plus de bande noire en bas ni d'ombres noires sur les cartes"];
 const JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"], MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
 const _fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Paris", year: "numeric", month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
 const SIMU = (() => { const m = location.search.match(/[?&]simu=([\dT:-]+)/); return m ? Date.parse(m[1] + ":00+01:00") - Date.now() : 0; })();
@@ -894,6 +932,7 @@ const DEF = {
   cam: false, dark: "nuit", idle: 10, presenceHome: true, nightFrom: "23:00", nightTo: "06:30", nightOn: true,
   art: ["oeuvres", "coteaux", "reseau"], artCats: [], artMin: 10,
   feeds: "",
+  haUrl: "", haTok: "", haClim: "", haExt: "", plan: "", haDemo: false,
 };
 let C = Object.assign({}, DEF, store.get("cfg", {}));
 const save = () => store.set("cfg", C);
@@ -984,8 +1023,10 @@ const MODS = {
   rotation: { n: "Rotation", i: "rot", d: "Défilement et capteurs" },
   reglages: { n: "Réglages", i: "sliders", d: "Apparence, arrêt, scènes" },
 };
-// Maison en pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. À remettre à true avec Home Assistant.
-const MAISON_ON = false;
+// Maison : active dès que Home Assistant est configuré (Réglages › Home Assistant), ou en aperçu.
+// Sans lui, elle reste en pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé.
+const MAISON_ON = !!((C.haUrl && C.haTok) || C.haDemo);
+if (MAISON_ON) MODS.maison.d = "Plan, lumières et clim";
 if (!MAISON_ON) { delete MODS.maison; MODS.accueil.d = "Heure, bus, météo"; MODS.reglages.d = "Apparence, arrêt, rappels"; document.body.classList.add("nomaison"); }
 let VIEW = "accueil";
 function renderRail() {
@@ -1155,6 +1196,8 @@ const SCN_IC = { soleil: "sun", canape: "sofa", lampe: "bulb", eteint: "bulboff"
 const guessIc = (l) => { const q = norm(l); return /\boff\b|etein/.test(q) ? "bulboff" : /cine|film|tv|tele/.test(q) ? "tv" : /nuit|dodo|couch/.test(q) ? "moon" : /depart|pars|sortie/.test(q) ? "door" : /cuisin|repas/.test(q) ? "cook" : /clim|froid/.test(q) ? "flake" : /chaud/.test(q) ? "flame" : /arret/.test(q) ? "power" : /\bon\b|allum|lumiere|lampe/.test(q) ? "bulb" : /salon|sejour/.test(q) ? "sofa" : "home"; };
 const parseList = (txt) => String(txt || "").split("\n").map((l) => l.split("|").map((s) => s.trim())).filter((p) => p[0] && p[1]).map(([label, sc, i]) => ({ label, sc, icon: SCN_IC[norm(i || "")] || guessIc(label + " " + sc) }));
 function runShortcut(name, label) {
+  // scène ou script Home Assistant (ex. scene.bonsoir) : appelé directement, compatible Accès guidé
+  const ha = String(name).match(/^(scene|script)\.\w+$/); if (ha) { toast(label || name, "play"); chime(); haCall(ha[1], "turn_on", name); return; }
   toast(label || name, "play"); chime();
   const back = encodeURIComponent(location.href.split("#")[0]);
   location.href = `shortcuts://x-callback-url/run-shortcut?name=${encodeURIComponent(name)}&x-success=${back}&x-cancel=${back}&x-error=${back}`;
@@ -1519,8 +1562,193 @@ function tcol(t) {
 /* ================= maison ================= */
 function renderMaison() {
   const S = parseList(C.scenes);
-  $("#mai-tiles").innerHTML = S.map((s, i) => `<button class="tile" data-scene="${i}"><span class="ico">${ic(s.icon)}</span><span>${esc(s.label)}</span></button>`).join("");
+  const t = S.map((s, i) => `<button class="tile" data-scene="${i}"><span class="ico">${ic(s.icon)}</span><span>${esc(s.label)}</span></button>`).join("");
+  if ($("#mai-tiles").dataset.sig !== t) { $("#mai-tiles").innerHTML = t; $("#mai-tiles").dataset.sig = t; }
+  renderMaisonHA();
 }
+/* ================= maison : Home Assistant, plan 3D, clim ================= */
+// Connexion directe en WebSocket (pas de réglage CORS côté Home Assistant). L'adresse et le jeton restent dans le navigateur de l'iPad.
+const HA = { ws: null, ok: false, err: "", st: {}, n: 1, cb: {}, demo: false, stop: false, raf: 0 };
+const haOn = () => HA.ok || HA.demo;
+function haConnect() {
+  if (HA.ws || HA.demo) return;
+  if (!C.haUrl || !C.haTok) { if (C.haDemo) haDemoInit(); return; }
+  let ws; try { ws = new WebSocket(C.haUrl.trim().replace(/\/+$/, "").replace(/^http/i, "ws") + "/api/websocket"); } catch (e) { HA.err = "Adresse invalide"; return; }
+  HA.ws = ws; HA.stop = false;
+  ws.onmessage = (m) => {
+    let d; try { d = JSON.parse(m.data); } catch (e) { return; }
+    if (d.type === "auth_required") ws.send(JSON.stringify({ type: "auth", access_token: C.haTok }));
+    else if (d.type === "auth_invalid") { HA.err = "Jeton refusé par Home Assistant"; HA.stop = true; ws.close(); }
+    else if (d.type === "auth_ok") {
+      HA.ok = true; HA.err = "";
+      haSend({ type: "get_states" }, (r) => { HA.st = {}; (r || []).forEach((s) => (HA.st[s.entity_id] = s)); haChanged(); });
+      haSend({ type: "subscribe_events", event_type: "state_changed" });
+    } else if (d.type === "result" && HA.cb[d.id]) { const f = HA.cb[d.id]; delete HA.cb[d.id]; f(d.success ? d.result : null, d.error); }
+    else if (d.type === "event" && d.event && d.event.data) { const e = d.event.data; if (e.new_state) HA.st[e.entity_id] = e.new_state; else delete HA.st[e.entity_id]; haChanged(); }
+  };
+  ws.onerror = () => { if (!HA.ok) HA.err = "Home Assistant injoignable"; };
+  ws.onclose = () => { HA.ws = null; HA.ok = false; haChanged(); if (!HA.stop) setTimeout(haConnect, 15000); };
+}
+function haSend(msg, cb) { if (!HA.ws || HA.ws.readyState !== 1) return false; msg.id = HA.n++; if (cb) HA.cb[msg.id] = cb; HA.ws.send(JSON.stringify(msg)); return true; }
+function haCall(domain, service, entity, data = {}) {
+  if (HA.demo) return haDemoCall(domain, service, entity, data);
+  const ok = haSend({ type: "call_service", domain, service, service_data: data, target: { entity_id: entity } }, (r, err) => { if (err) toast("Home Assistant : " + (err.message || "refusé"), "x"); });
+  if (!ok) toast("Home Assistant n'est pas connecté", "wifioff");
+}
+function haChanged() { if (HA.raf) return; HA.raf = requestAnimationFrame(() => { HA.raf = 0; if (VIEW === "maison") renderMaison(); }); }
+document.addEventListener("visibilitychange", () => { if (!document.hidden && MAISON_ON && !HA.ws) haConnect(); });
+
+// ---- aperçu sans Home Assistant (Réglages › Home Assistant › Aperçu) ----
+function haDemoInit() {
+  HA.demo = true; const st = {}, mk = (id, state, a) => (st[id] = { entity_id: id, state, attributes: a });
+  planData().lumieres.forEach(([n, e], i) => mk(e, i % 3 ? "off" : "on", { friendly_name: n, brightness: 190, supported_color_modes: ["color_temp"], color_temp_kelvin: 2700 }));
+  mk("climate.clim", "heat", { friendly_name: "Clim", current_temperature: 19.5, temperature: 20, hvac_modes: ["off", "heat", "cool", "dry", "fan_only"], min_temp: 16, max_temp: 30, target_temp_step: 0.5 });
+  mk("sensor.clim_outdoor_temperature", "4.5", { friendly_name: "Clim Outdoor temperature", device_class: "temperature", unit_of_measurement: "°C" });
+  mk("input_boolean.tempo_clim_auto", "on", { friendly_name: "Clim suit Tempo" });
+  HA.st = st;
+}
+function haDemoCall(domain, service, entity, data) {
+  [].concat(entity).forEach((id) => {
+    const s = HA.st[id]; if (!s) return;
+    if (service === "toggle") s.state = s.state === "on" ? "off" : "on"; else if (service === "turn_on" && domain !== "scene" && domain !== "script") s.state = "on"; else if (service === "turn_off") s.state = "off";
+    if (data.brightness_pct != null) s.attributes.brightness = Math.round(data.brightness_pct * 2.55);
+    if (data.hvac_mode) s.state = data.hvac_mode;
+    if (data.temperature != null) s.attributes.temperature = data.temperature;
+  });
+  haChanged();
+}
+
+// ---- plan : pièces [nom, x, y, largeur, profondeur] et lumières [nom, entité, x, y], en mètres depuis le coin en haut à gauche ----
+const PLAN_DEF = {
+  w: 8, h: 7.5,
+  pieces: [["Séjour", 0, 0, 5, 4], ["Cuisine", 5, 0, 3, 2.6], ["Entrée", 5, 2.6, 3, 1.4], ["Chambre", 0, 4, 4.4, 3.5], ["Salle de bain", 4.4, 4, 2.2, 2], ["WC", 6.6, 4, 1.4, 2], ["Dégagement", 4.4, 6, 3.6, 1.5]],
+  lumieres: [["Plafonnier", "light.sejour", 2.5, 2], ["Lampe canapé", "light.lampe_canape", 0.6, 3.3], ["Cuisine", "light.cuisine", 6.5, 1.3], ["Entrée", "light.entree", 6.5, 3.3], ["Chambre", "light.chambre", 2.2, 5.6], ["Chevet", "light.chevet", 0.5, 7], ["Salle de bain", "light.salle_de_bain", 5.5, 5]],
+};
+function planData() { try { const p = JSON.parse(C.plan || ""); if (p && Array.isArray(p.pieces) && Array.isArray(p.lumieres) && p.w > 0 && p.h > 0) return p; } catch (e) {} return PLAN_DEF; }
+const P3 = { built: "", sel: null, tilt: 52, busy: false, tset: null, tt: 0 };
+const lampCol = (a) => a.rgb_color ? `rgb(${a.rgb_color.join(",")})` : a.color_temp_kelvin ? (a.color_temp_kelvin < 3000 ? "#ffc46b" : a.color_temp_kelvin < 4200 ? "#ffe0a8" : "#fff3dc") : "#ffcf66";
+function planBuild() {
+  const P = planData(), host = $("#mai-plan"), W = host.clientWidth, H = host.clientHeight;
+  if (!W || !H) { requestAnimationFrame(() => VIEW === "maison" && planBuild() !== false && planUpdate()); return false; }
+  const sig = JSON.stringify(P) + W + "x" + H; if (P3.built === sig) return; P3.built = sig;
+  const t = P3.tilt * Math.PI / 180, diag = Math.hypot(P.w, P.h), wh = 0.55;
+  const r = (C.planRz ?? -28) * Math.PI / 180, bw = P.w * Math.abs(Math.cos(r)) + P.h * Math.abs(Math.sin(r)), bh = P.w * Math.abs(Math.sin(r)) + P.h * Math.abs(Math.cos(r));
+  const s = Math.min(W * 0.97 / bw, H * 0.98 / (bh * Math.cos(t) + wh * Math.sin(t) + 0.5)), px = (v) => (v * s).toFixed(1) + "px";
+  const st = $("#mai-stage"); st.style.width = px(P.w); st.style.height = px(P.h); st.style.marginLeft = px(-P.w / 2); st.style.marginTop = px(-P.h / 2 + 0.35);
+  st.style.setProperty("--tilt", P3.tilt + "deg"); st.style.setProperty("--rz", (C.planRz ?? -28) + "deg");
+  st.style.transform = "rotateX(var(--tilt)) rotateZ(var(--rz))";
+  const face = "rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--tilt) * -1))", seen = new Set(); let h = "";
+  P.pieces.forEach(([n, x, y, w, d], i) => { h += `<div class="p3room" data-room="${i}" style="left:${px(x)};top:${px(y)};width:${px(w)};height:${px(d)}"></div>`; });
+  P.pieces.forEach(([n, x, y, w, d]) => [[x, y, x + w, y], [x + w, y, x + w, y + d], [x + w, y + d, x, y + d], [x, y + d, x, y]].forEach(([a, b, c, e]) => {
+    const k = [Math.min(a, c), Math.min(b, e), Math.max(a, c), Math.max(b, e)].map((v) => v.toFixed(2)).join(","); if (seen.has(k)) return; seen.add(k);
+    h += `<div class="p3wall" style="left:${px(a)};top:${px(b)};width:${px(Math.hypot(c - a, e - b))};height:${px(wh)};transform:rotateZ(${Math.atan2(e - b, c - a)}rad) rotateX(90deg)"></div>`;
+  }));
+  P.pieces.forEach(([n, x, y, w, d]) => { if (w * d >= 2.5) h += `<div class="p3lbl" style="left:${px(x + w / 2)};top:${px(y + d - 0.4)};transform:translateZ(2px) ${face}"><span>${esc(n)}</span></div>`; });
+  P.lumieres.forEach(([n, e, x, y], i) => { h += `<div class="p3glow" data-glow="${i}" style="left:${px(x - 1.7)};top:${px(y - 1.7)};width:${px(3.4)};height:${px(3.4)};transform:translateZ(1px)"></div>`; });
+  P.lumieres.forEach(([n, e, x, y], i) => { h += `<div class="p3lamp" style="left:${px(x)};top:${px(y)};transform:translateZ(${px(wh * 0.5)}) ${face}"><button data-lamp="${i}" aria-label="${esc(n)}"><i>${ic("bulb")}</i><b>${esc(n)}</b></button></div>`; });
+  st.innerHTML = h;
+}
+const inRoom = ([, , x, y], [, px, py, w, d]) => x >= px && x <= px + w && y >= py && y <= py + d;
+function planUpdate() {
+  const P = planData(), lit = new Set();
+  P.lumieres.forEach((L, i) => {
+    const s = HA.st[L[1]], on = !!s && s.state === "on", a = (s && s.attributes) || {}, col = lampCol(a), b = $(`[data-lamp="${i}"]`), g = $(`[data-glow="${i}"]`); if (!b) return;
+    b.classList.toggle("on", on); b.classList.toggle("na", !s); b.classList.toggle("sel", P3.sel === i); b.style.setProperty("--lc", col);
+    g.classList.toggle("on", on); g.style.background = `radial-gradient(circle,color-mix(in srgb,${col} 75%,transparent) 0,transparent 68%)`; g.style.opacity = on ? (0.35 + 0.65 * (a.brightness ?? 255) / 255).toFixed(2) : "";
+    if (on) P.pieces.forEach((r, k) => inRoom(L, r) && lit.add(k));
+  });
+  document.querySelectorAll(".p3room").forEach((r) => r.classList.toggle("lit", lit.has(+r.dataset.room)));
+}
+// glisser pour tourner le plan ; toucher une lampe pour l'allumer ou l'éteindre
+(() => {
+  let d = null;
+  document.addEventListener("pointerdown", (e) => { const c = e.target.closest("#mai-plancard"); if (!c || e.target.closest(".p3act")) return; d = { x: e.clientX, rz: C.planRz ?? -28, moved: false, lamp: e.target.closest("[data-lamp]") }; P3.busy = true; });
+  window.addEventListener("pointermove", (e) => { if (!d) return; const dx = e.clientX - d.x; if (Math.abs(dx) > 8) d.moved = true; if (d.moved) { C.planRz = Math.round(d.rz + dx * 0.35); $("#mai-stage").style.setProperty("--rz", C.planRz + "deg"); } });
+  window.addEventListener("pointerup", () => { if (!d) return; const x = d; d = null; P3.busy = false;
+    if (x.moved) { save(); P3.built = ""; return; }
+    if (x.lamp) { const i = +x.lamp.dataset.lamp, L = planData().lumieres[i]; P3.sel = i; if (L && HA.st[L[1]]) haCall("light", "toggle", L[1]); else toast(`${L ? L[0] : "Lumière"} : entité introuvable dans Home Assistant`, "x"); planUpdate(); renderLgt(); }
+  });
+  window.addEventListener("pointercancel", () => { d = null; P3.busy = false; });
+})();
+
+// ---- clim ----
+function climEnt() { if (C.haClim && HA.st[C.haClim]) return HA.st[C.haClim]; return Object.values(HA.st).find((s) => s.entity_id.startsWith("climate.")) || null; }
+// capteur de l'unité extérieure de la Midea : réglable, sinon cherché d'après le nom (outdoor / extérieur)
+function extEnt(cl) {
+  if (C.haExt && HA.st[C.haExt]) return HA.st[C.haExt];
+  const pre = cl ? cl.entity_id.split(".")[1] : "", re = /outdoor|exterieur|exterior|outside/;
+  const L = Object.values(HA.st).filter((s) => s.entity_id.startsWith("sensor.") && re.test(norm(s.entity_id + " " + (s.attributes.friendly_name || ""))) && (s.attributes.device_class === "temperature" || /°/.test(s.attributes.unit_of_measurement || "")));
+  return L.find((s) => pre && s.entity_id.includes(pre)) || L[0] || null;
+}
+const HVAC = { off: "Arrêt", heat: "Chaud", cool: "Froid", auto: "Auto", heat_cool: "Auto", dry: "Sec", fan_only: "Ventil." };
+function tempoRythme() {
+  const s = HA.st["sensor.tempo_clim_consigne"];
+  if (s && s.attributes.rythme) return { txt: String(s.attributes.rythme).trim(), col: s.attributes.couleur };
+  const n = tempoNow(); if (!n) return null;
+  return { col: n.col, local: true, txt: n.hc ? "Heures creuses : confort jusqu'à 6 h" : n.col === "rouge" ? "Jour rouge : réduit jusqu'à 22 h" : n.col === "blanc" ? "Jour blanc : éco jusqu'à 22 h" : n.col === "bleu" ? "Jour bleu : confort" : "Couleur du jour pas encore connue" };
+}
+const num1 = (v) => (Math.round(v * 10) / 10).toLocaleString("fr-FR");
+function renderClim() {
+  const el = $("#mai-clim"), cl = climEnt();
+  if (!cl) { el.innerHTML = `<div class="small" style="font-weight:800;letter-spacing:.06em">CLIM</div><div class="dim" style="margin-top:8px">${haOn() ? "Aucune clim trouvée dans Home Assistant (Réglages › Home Assistant)." : "En attente de Home Assistant."}</div>`; return; }
+  const a = cl.attributes, ex = extEnt(cl), tr = tempoRythme(), auto = HA.st["input_boolean.tempo_clim_auto"];
+  const tset = P3.tset ?? a.temperature, modes = (a.hvac_modes || []).filter((m) => HVAC[m]).slice(0, 5);
+  el.innerHTML = `<div class="small" style="font-weight:800;letter-spacing:.06em;display:flex;justify-content:space-between"><span>${esc((a.friendly_name || "Clim").toUpperCase())}</span><span>${cl.state === "off" ? "ARRÊTÉE" : esc((HVAC[cl.state] || cl.state).toUpperCase())}</span></div>
+    <div class="tin" style="margin-top:6px">${a.current_temperature != null ? num1(a.current_temperature) + "°" : "—"}<small>dedans</small></div>
+    <div class="ext" style="margin-top:6px">${ic("therm")}${ex && !isNaN(+ex.state) ? `${num1(+ex.state)}° dehors <span class="small">(capteur de la clim)</span>` : "dehors : —"}</div>
+    ${cl.state !== "off" && tset != null ? `<div class="setp"><button class="ib" data-cl="-" aria-label="Moins">${ic("minus")}</button><div style="text-align:center"><b>${num1(tset)}°</b><div class="small">consigne</div></div><button class="ib" data-cl="+" aria-label="Plus">${ic("plus")}</button></div>` : ""}
+    ${modes.length ? `<div class="seg">${modes.map((m) => `<button data-hvac="${m}" class="${cl.state === m ? "on" : ""}">${HVAC[m]}</button>`).join("")}</div>` : ""}
+    ${tr ? `<div class="tpill"><span class="dot" style="background:${TCOL[tr.col] || "var(--chip2)"}"></span><span style="flex:1">${esc(tr.txt)}${tr.local && !HA.demo ? `<br><span class="small">Automatisation Tempo pas encore installée</span>` : ""}</span>${auto ? `<button class="sw${auto.state === "on" ? " on" : ""}" data-tauto aria-label="La clim suit Tempo"></button>` : ""}</div>` : ""}`;
+}
+function renderLgt() {
+  const el = $("#mai-lgt"); if (!el || (P3.busy && document.activeElement && document.activeElement.type === "range")) return;
+  const P = planData(), L = P3.sel != null ? P.lumieres[P3.sel] : null, s = L && HA.st[L[1]], on = P.lumieres.filter((l) => HA.st[l[1]] && HA.st[l[1]].state === "on").length;
+  if (!s) { el.innerHTML = `<div class="small" style="font-weight:800;letter-spacing:.06em">LUMIÈRES</div><div style="font-size:22px;font-weight:700;margin-top:6px">${on ? `${on} allumée${on > 1 ? "s" : ""}` : "Tout est éteint"}</div><div class="small" style="margin-top:6px">Touchez une lampe du plan pour l'allumer ou l'éteindre. Glissez pour tourner le plan.</div>`; return; }
+  const a = s.attributes, dim = (a.supported_color_modes || []).some((m) => m !== "onoff"), pct = Math.round((a.brightness ?? 255) / 2.55);
+  el.innerHTML = `<div class="small" style="font-weight:800;letter-spacing:.06em;display:flex;justify-content:space-between"><span>${esc(L[0].toUpperCase())}</span><span>${s.state === "on" ? (dim ? pct + " %" : "ALLUMÉE") : "ÉTEINTE"}</span></div>
+    <div class="row" style="display:flex;align-items:center;gap:12px;margin-top:10px"><span style="flex:1;font-weight:600">Allumée</span><button class="sw${s.state === "on" ? " on" : ""}" data-lgt="sw" aria-label="Allumer"></button></div>
+    ${dim ? `<input type="range" min="1" max="100" value="${s.state === "on" ? pct : 1}" data-lgt="bri" aria-label="Intensité">` : ""}`;
+}
+function renderMaisonHA() {
+  if (!HA.ws && !HA.demo) haConnect();
+  const n = Object.keys(HA.st).length;
+  $("#mai-state").innerHTML = HA.demo ? "Aperçu : Home Assistant pas encore branché" : HA.ok ? `Home Assistant connecté · ${n} entités` : esc(HA.err || "Connexion à Home Assistant…");
+  if (planBuild() !== false) planUpdate();
+  renderClim(); renderLgt();
+}
+document.addEventListener("click", (e) => {
+  const cl = climEnt(); if (!e.target.closest("#v-maison")) return;
+  const pm = e.target.closest("[data-cl]");
+  if (pm && cl) { const a = cl.attributes, st = a.target_temp_step || 0.5; P3.tset = Math.min(a.max_temp ?? 30, Math.max(a.min_temp ?? 16, (P3.tset ?? a.temperature ?? 20) + (pm.dataset.cl === "+" ? st : -st))); renderClim(); clearTimeout(P3.tt); P3.tt = setTimeout(() => { haCall("climate", "set_temperature", cl.entity_id, { temperature: P3.tset }); P3.tset = null; }, 900); return; }
+  const hv = e.target.closest("[data-hvac]"); if (hv && cl) { haCall("climate", "set_hvac_mode", cl.entity_id, { hvac_mode: hv.dataset.hvac }); return; }
+  if (e.target.closest("[data-tauto]")) { haCall("input_boolean", "toggle", "input_boolean.tempo_clim_auto"); return; }
+  if (e.target.closest("[data-mai=off]")) { const ids = planData().lumieres.map((l) => l[1]).filter((id) => HA.st[id] && HA.st[id].state === "on"); if (ids.length) haCall("light", "turn_off", ids); toast("Tout éteint", "bulboff"); return; }
+  const lg = e.target.closest("[data-lgt=sw]"); if (lg && P3.sel != null) { haCall("light", "toggle", planData().lumieres[P3.sel][1]); return; }
+});
+document.addEventListener("change", (e) => { const r = e.target.closest("[data-lgt=bri]"); if (r && P3.sel != null) haCall("light", "turn_on", planData().lumieres[P3.sel][1], { brightness_pct: +r.value }); });
+window.addEventListener("resize", () => { if (VIEW === "maison") renderMaison(); });
+
+// ---- réglages ----
+function haCard() {
+  const cl = climEnt(), ex = extEnt(cl);
+  return `<div class="card set"><label>Home Assistant</label>
+  <div class="small">${HA.demo ? "Aperçu en cours (données fictives)." : HA.ok ? `Connecté · ${Object.keys(HA.st).length} entités${cl ? " · clim : " + esc(cl.entity_id) : ""}${ex ? " · dehors : " + esc(ex.entity_id) : ""}` : esc(HA.err || (C.haUrl ? "Pas connecté" : "Pas encore configuré"))}</div>
+  <label for="rg-haurl">Adresse (en https, par ex. https://xxxx.ui.nabu.casa)</label><input class="field" id="rg-haurl" data-in="haUrl" placeholder="https://…" value="${esc(C.haUrl)}" autocapitalize="off" spellcheck="false">
+  <label for="rg-hatok">Jeton d'accès longue durée (profil Home Assistant › Sécurité)</label><input class="field" id="rg-hatok" type="password" data-in="haTok" value="${esc(C.haTok)}" autocomplete="off">
+  <div class="row"><label for="rg-hacl" style="flex:1">Clim (laisser vide : trouvée seule)</label><input class="field" id="rg-hacl" style="width:250px" data-in="haClim" placeholder="climate.clim" value="${esc(C.haClim)}"></div>
+  <div class="row"><label for="rg-haex" style="flex:1">Température extérieure de la Midea</label><input class="field" id="rg-haex" style="width:250px" data-in="haExt" placeholder="trouvée seule" value="${esc(C.haExt)}"></div>
+  <label for="rg-plan">Plan de l'appartement (pièces : nom, x, y, largeur, profondeur ; lumières : nom, entité, x, y ; en mètres)</label><textarea class="field" id="rg-plan" data-in="plan" style="min-height:120px;font-family:ui-monospace,monospace;font-size:13px" placeholder="${esc(JSON.stringify(PLAN_DEF))}">${esc(C.plan)}</textarea>
+  <div class="row"><label style="flex:1">Aperçu sans Home Assistant (données fictives)</label><button class="sw${C.haDemo ? " on" : ""}" data-hademo aria-label="Aperçu"></button></div></div>`;
+}
+$("#rg-body").addEventListener("change", (e) => {
+  const k = e.target.dataset.in;
+  if (k === "plan") { if (C.plan.trim()) { try { const p = JSON.parse(C.plan); if (!p.pieces || !p.lumieres) throw 0; toast("Plan enregistré", "check"); } catch (x) { toast("Plan illisible : le plan provisoire reste affiché", "x"); } } P3.built = ""; if (HA.demo) { HA.demo = false; haConnect(); } }
+  if (k === "haUrl" || k === "haTok") setTimeout(() => location.reload(), 300);
+  if (k === "haClim" || k === "haExt") haChanged();
+});
+$("#rg-body").addEventListener("click", (e) => { if (!e.target.closest("[data-hademo]")) return; C.haDemo = !C.haDemo; save(); setTimeout(() => location.reload(), 300); });
+if (MAISON_ON) setTimeout(haConnect, 400);
+
 
 /* ================= transports ================= */
 let TR = null;
@@ -2293,8 +2521,8 @@ function renderReglages() {
   $("#rg-body").innerHTML = `
   <div class="card set"><label>Thème</label>${seg("theme", [["givre", "Verre givré"], ["studio", "Studio"]])}<label>Fond (Verre givré)</label><div class="bgsw">${[["defaut", "Brume", "linear-gradient(160deg,#eef4fa,#cddcec 55%,#e3def3)"], ["aube", "Aube", BGS.aube], ["lagune", "Lagune", BGS.lagune], ["lavande", "Lavande", BGS.lavande], ["photo", "Photo", store.get("bgimg", "") ? `center/cover url("${store.get("bgimg", "")}")` : "var(--chip2)"]].map(([v, l, bg]) => `<button data-bg="${v}" class="${(C.bg || "defaut") === v ? "on" : ""}" style="background:${bg}">${l}</button>`).join("")}</div><label class="btn" style="align-self:flex-start">${ic("plus")}Choisir une photo<input type="file" accept="image/*" id="rg-bgfile" hidden></label><label>Clair ou sombre</label>${seg("mode", [["light", "Clair"], ["dark", "Sombre"], ["auto", "Selon l'heure"], ["ipad", "Comme l'iPad"]])}<div class="row"><label style="flex:1">Sombre de</label><input class="field" style="width:96px" data-in="darkFrom" value="${esc(C.darkFrom)}"><span>à</span><input class="field" style="width:96px" data-in="darkTo" value="${esc(C.darkTo)}"></div></div>
   <div class="card set"><label>Mon bus (accueil)</label><div class="row">${lineBadge(C.line, 32)}<b>${esc(C.head)}</b><span class="dim">depuis ${esc(C.stop)}</span></div><div class="small">À changer dans Transports avec « Mettre à l'accueil ».</div><div class="row"><label style="flex:1">Minutes à pied jusqu'à l'arrêt</label><input class="field" style="width:96px" type="number" min="0" max="30" data-in="walk" value="${C.walk}"></div><div class="row"><label style="flex:1">Alerte « partez maintenant »</label><input class="field" style="width:96px" data-in="departFrom" value="${esc(C.departFrom)}"><span>à</span><input class="field" style="width:96px" data-in="departTo" value="${esc(C.departTo)}"></div></div>
-  ${MAISON_ON ? `<div class="card set"><label for="rg-sc">Scènes : Libellé | nom exact du raccourci | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>` : `<div class="card set"><label>Maison</label><div class="small">En pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. Les scènes reviendront avec Home Assistant. Le bouton lune de la barre lance la séquence Bonne nuit (écran seulement).</div></div>`}
-  <div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1;font-weight:600">De</span><input class="field" style="width:96px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:96px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
+  ${MAISON_ON ? `<div class="card set"><label for="rg-sc">Scènes : Libellé | raccourci, ou scène Home Assistant (scene.xxx) | icône</label><textarea class="field" id="rg-sc" data-in="scenes">${esc(C.scenes)}</textarea><div class="small">Icônes : soleil, canape, lampe, eteint, tv, nuit, depart, cuisine, maison</div><div class="row"><label for="rg-sl" style="flex:1">Raccourci du coucher (bonne nuit, lune, heure rouge 2 min, puis noir jusqu'à la fin du mode nuit)</label><input class="field" id="rg-sl" style="width:150px" data-in="sleepSc" value="${esc(C.sleepSc || "")}"></div></div>` : `<div class="card set"><label>Maison</label><div class="small">En pause : les raccourcis Apple ne peuvent pas s'ouvrir en Accès guidé. Les scènes reviendront avec Home Assistant. Le bouton lune de la barre lance la séquence Bonne nuit (écran seulement).</div></div>`}
+  ${haCard()}<div class="card set"><label for="rg-rem">Rappels : HH:MM | jours (1-5 lun-ven, 0-6 tous) | message</label><textarea class="field" id="rg-rem" data-in="rem" style="min-height:80px">${esc(C.rem)}</textarea><label>Mode nuit</label><div class="row"><span style="flex:1;font-weight:600">De</span><input class="field" style="width:96px" data-in="nightFrom" value="${esc(C.nightFrom)}"><span>à</span><input class="field" style="width:96px" data-in="nightTo" value="${esc(C.nightTo)}"></div><div class="small">Style de l'heure, images et infos de la veille : écran Mode Art.</div></div>
   <div class="card set"><label>Tests</label><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="son">${ic("vol")}Bip</button><button class="btn" data-act="veille">${ic("art")}Veille</button><button class="btn" data-act="nuit">${ic("moon")}Nuit</button><button class="btn" data-act="coucher">${ic("moon")}Coucher (sans raccourci)</button><button class="btn" data-act="alerte">${ic("bell")}Alerte</button><button class="btn" data-act="intro">${ic("play")}Intro</button></div><div class="row"><label style="flex:1">Style de l'intro</label><div class="seg" style="width:330px">${[[3, "Express"], [2, "Pervenche"], [1, "Première"]].map(([v, l]) => `<button data-introv="${v}" class="${(C.introV || 3) === v ? "on" : ""}">${l}</button>`).join("")}</div></div><div class="row"><label style="flex:1">Vidéo d'intro au lancement</label><button class="sw${C.intro !== false ? " on" : ""}" data-introsw aria-label="Vidéo d'intro"></button></div></div>
   <div class="card set"><label for="rg-app">Adresse de l'appli horaires</label><input class="field" id="rg-app" data-in="app" placeholder="${esc(APP())}" value="${esc(C.app)}"><div class="row" style="flex-wrap:wrap"><button class="btn" data-act="reload">${ic("rot")}Recharger</button><button class="btn" data-act="reset">${ic("x")}Réglages d'origine</button></div><div class="small">${net ? `Horaires du ${esc(net.D.feed.start)} au ${esc(net.D.feed.end)} · ${RT.ok ? RT.n + " courses en temps réel" : "temps réel indisponible"}` : esc(NETERR || "Horaires en chargement")}</div></div>`;
   // deux colonnes indépendantes : chaque carte se cale sous la précédente, sans trou

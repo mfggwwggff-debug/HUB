@@ -1,0 +1,208 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Paquet Home Assistant : la clim (Midea PortaSplit) suit l'option Tempo EDF
+# ─────────────────────────────────────────────────────────────────────────────
+#  Installation
+#   1. Copier ce fichier dans /config/packages/tempo_clim.yaml
+#   2. Dans /config/configuration.yaml, ajouter (une seule fois) :
+#        homeassistant:
+#          packages: !include_dir_named packages
+#   3. Si la clim ne s'appelle pas climate.clim dans Home Assistant,
+#      remplacer « climate.clim » partout dans ce fichier (4 endroits).
+#   4. Outils de développement → YAML → « Vérifier la configuration »,
+#      puis redémarrer Home Assistant.
+#
+#  Source des couleurs : jourtempo.fr (la même que l'onglet Électricité du hub).
+#  Journée Tempo : de 6 h à 6 h le lendemain. Heures creuses : 22 h – 6 h.
+#
+#  Rythme appliqué (réglable dans l'appli Home Assistant, carte « Clim Tempo ») :
+#   Chauffage                         Climatisation
+#   - jour bleu       : confort       - jour bleu       : confort été
+#   - blanc, HP       : éco           - blanc, HP       : confort été + 1 °C
+#   - rouge, HP       : réduit ou arrêt - rouge, HP     : confort été + 3 °C ou arrêt
+#   - heures creuses  : confort       - heures creuses  : confort été
+#   - 4 h – 6 h avant un jour rouge : préchauffage (confort + 1 °C)
+#  Si on touche la clim à la main, elle garde ce réglage jusqu'au prochain
+#  changement de période (6 h, 22 h, ou 4 h avant un jour rouge).
+# ─────────────────────────────────────────────────────────────────────────────
+
+input_boolean:
+  tempo_clim_auto:
+    name: Clim suit Tempo
+    icon: mdi:flash-auto
+
+input_number:
+  tempo_clim_confort:
+    name: Consigne confort (chauffage)
+    min: 16
+    max: 25
+    step: 0.5
+    unit_of_measurement: °C
+    icon: mdi:sofa
+  tempo_clim_eco:
+    name: Consigne éco (jour blanc, heures pleines)
+    min: 16
+    max: 25
+    step: 0.5
+    unit_of_measurement: °C
+    icon: mdi:leaf
+  tempo_clim_reduit:
+    name: Consigne réduite (jour rouge, heures pleines)
+    min: 16
+    max: 25
+    step: 0.5
+    unit_of_measurement: °C
+    icon: mdi:flash-alert
+  tempo_clim_ete:
+    name: Consigne confort (climatisation)
+    min: 18
+    max: 30
+    step: 0.5
+    unit_of_measurement: °C
+    icon: mdi:snowflake
+
+input_select:
+  tempo_clim_rouge_hp:
+    name: Jour rouge en heures pleines
+    options:
+      - Baisser la consigne
+      - Arrêter la clim
+    icon: mdi:flash-alert
+
+input_text:
+  # mémorise le mode (heat / cool) quand Tempo arrête la clim, pour la relancer à 22 h
+  tempo_clim_mode_avant:
+    name: Mode de la clim avant l'arrêt Tempo
+    max: 20
+
+rest:
+  - resource: https://jourtempo.fr/api/v1/tempo.json
+    scan_interval: 1800
+    sensor:
+      - name: Tempo source
+        unique_id: tempo_source
+        value_template: "{{ value_json.aujourdhui.code | default('inconnu') }}"
+        json_attributes:
+          - aujourdhui
+          - demain
+          - calendrier
+
+template:
+  - binary_sensor:
+      - name: Tempo heures creuses
+        unique_id: tempo_heures_creuses
+        icon: mdi:clock-time-ten-outline
+        state: "{{ now().hour >= 22 or now().hour < 6 }}"
+
+  - sensor:
+      # couleur de la journée Tempo en cours (6 h → 6 h)
+      - name: Tempo couleur
+        unique_id: tempo_couleur
+        icon: mdi:palette
+        state: >
+          {% set iso = (now() - timedelta(hours=6)).strftime('%Y-%m-%d') %}
+          {% set cal = state_attr('sensor.tempo_source', 'calendrier') or {} %}
+          {% set auj = state_attr('sensor.tempo_source', 'aujourdhui') or {} %}
+          {{ cal.get(iso) or (auj.code if auj.date == iso else 'inconnu') }}
+      # couleur de la prochaine journée Tempo (celle qui commence au prochain 6 h)
+      - name: Tempo couleur suivante
+        unique_id: tempo_couleur_suivante
+        icon: mdi:palette-outline
+        state: >
+          {% set iso = (now() + timedelta(hours=18)).strftime('%Y-%m-%d') %}
+          {% set cal = state_attr('sensor.tempo_source', 'calendrier') or {} %}
+          {% set dem = state_attr('sensor.tempo_source', 'demain') or {} %}
+          {% set auj = state_attr('sensor.tempo_source', 'aujourdhui') or {} %}
+          {{ cal.get(iso) or (dem.code if dem.date == iso else (auj.code if auj.date == iso else 'inconnu')) }}
+      # consigne voulue par Tempo : un nombre, ou « off »
+      - name: Tempo clim consigne
+        unique_id: tempo_clim_consigne
+        icon: mdi:thermostat-auto
+        state: >
+          {% set col = states('sensor.tempo_couleur') %}
+          {% set nxt = states('sensor.tempo_couleur_suivante') %}
+          {% set hc = is_state('binary_sensor.tempo_heures_creuses', 'on') %}
+          {% set mode = states('climate.clim') %}
+          {% if mode == 'off' %}{% set mode = states('input_text.tempo_clim_mode_avant') %}{% endif %}
+          {% set arret = is_state('input_select.tempo_clim_rouge_hp', 'Arrêter la clim') %}
+          {% if mode == 'cool' %}
+            {% set t = states('input_number.tempo_clim_ete') | float(26) %}
+            {% if hc %}{{ t }}
+            {% elif col == 'rouge' %}{{ 'off' if arret else t + 3 }}
+            {% elif col == 'blanc' %}{{ t + 1 }}
+            {% else %}{{ t }}{% endif %}
+          {% else %}
+            {% set t = states('input_number.tempo_clim_confort') | float(20) %}
+            {% if hc and nxt == 'rouge' and now().hour >= 4 and now().hour < 6 %}{{ t + 1 }}
+            {% elif hc %}{{ t }}
+            {% elif col == 'rouge' %}{{ 'off' if arret else states('input_number.tempo_clim_reduit') | float(17) }}
+            {% elif col == 'blanc' %}{{ states('input_number.tempo_clim_eco') | float(19) }}
+            {% else %}{{ t }}{% endif %}
+          {% endif %}
+        attributes:
+          # texte affiché par le hub
+          rythme: >
+            {% set col = states('sensor.tempo_couleur') %}
+            {% set nxt = states('sensor.tempo_couleur_suivante') %}
+            {% set hc = is_state('binary_sensor.tempo_heures_creuses', 'on') %}
+            {% if hc and nxt == 'rouge' and now().hour >= 4 and now().hour < 6 and states('climate.clim') != 'cool' %}Préchauffage avant le jour rouge
+            {% elif hc %}Heures creuses : confort
+            {% elif col == 'rouge' %}Jour rouge : {{ 'arrêt' if is_state('input_select.tempo_clim_rouge_hp', 'Arrêter la clim') else 'réduit' }} jusqu'à 22 h
+            {% elif col == 'blanc' %}Jour blanc : éco jusqu'à 22 h
+            {% elif col == 'bleu' %}Jour bleu : confort
+            {% else %}Couleur inconnue : confort{% endif %}
+          couleur: "{{ states('sensor.tempo_couleur') }}"
+          heures_creuses: "{{ is_state('binary_sensor.tempo_heures_creuses', 'on') }}"
+
+automation:
+  - id: tempo_clim_appliquer
+    alias: Clim suit Tempo
+    description: Ajuste la consigne de la clim selon la couleur Tempo et l'heure (paquet tempo_clim).
+    mode: restart
+    trigger:
+      - platform: state
+        entity_id: sensor.tempo_clim_consigne
+        not_to: [unknown, unavailable]
+      - platform: state
+        entity_id: input_boolean.tempo_clim_auto
+        to: "on"
+    condition:
+      - condition: state
+        entity_id: input_boolean.tempo_clim_auto
+        state: "on"
+      - condition: not
+        conditions:
+          - condition: state
+            entity_id: climate.clim
+            state: unavailable
+    action:
+      - variables:
+          cible: "{{ states('sensor.tempo_clim_consigne') }}"
+          etat: "{{ states('climate.clim') }}"
+          avant: "{{ states('input_text.tempo_clim_mode_avant') }}"
+      - choose:
+          # Tempo demande l'arrêt : on note le mode en cours puis on éteint
+          - conditions: "{{ cible == 'off' and etat not in ['off', 'unknown'] }}"
+            sequence:
+              - service: input_text.set_value
+                target: { entity_id: input_text.tempo_clim_mode_avant }
+                data: { value: "{{ etat }}" }
+              - service: climate.turn_off
+                target: { entity_id: climate.clim }
+          # la clim avait été arrêtée par Tempo : on la relance dans son mode
+          - conditions: "{{ cible != 'off' and etat == 'off' and avant in ['heat', 'cool'] }}"
+            sequence:
+              - service: climate.set_temperature
+                target: { entity_id: climate.clim }
+                data:
+                  hvac_mode: "{{ avant }}"
+                  temperature: "{{ cible | float }}"
+              - service: input_text.set_value
+                target: { entity_id: input_text.tempo_clim_mode_avant }
+                data: { value: "" }
+          # clim allumée en chauffage ou climatisation : on ajuste la consigne
+          - conditions: "{{ cible != 'off' and etat in ['heat', 'cool'] }}"
+            sequence:
+              - service: climate.set_temperature
+                target: { entity_id: climate.clim }
+                data:
+                  temperature: "{{ cible | float }}"

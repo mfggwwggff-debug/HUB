@@ -14,7 +14,8 @@ Tableau de bord mural pour iPad (testé pour un iPad 7e génération en paysage,
 | Temps réel | Flux GTFS-RT du réseau (transport.data.gouv.fr), relu toutes les 30 s |
 | Météo | Open-Meteo |
 | Actu | `actu.json`, relevé toutes les 30 min par la tâche GitHub *Actu (flux RSS)* à partir de `feeds.json` |
-| Scènes | Raccourcis Apple (`shortcuts://`), qui pilotent HomeKit |
+| Scènes | Raccourcis Apple (`shortcuts://`), ou scènes Home Assistant |
+| Maison (lumières, clim, Tempo) | Home Assistant (WebSocket) |
 
 Les réglages et les photos de veille restent dans le navigateur de l'iPad.
 
@@ -25,9 +26,16 @@ Les réglages et les photos de veille restent dans le navigateur de l'iPad.
 3. Réglages de l'iPad : **Luminosité et affichage → Verrouillage auto → Jamais**, et **Accessibilité → Accès guidé** pour bloquer l'iPad sur le hub.
 4. Dans **Rotation et capteurs**, activer la caméra frontale si on veut la détection de présence et de lumière.
 
-## Maison (en pause)
+## Maison (Home Assistant)
 
-L'écran Maison et les scènes de l'accueil sont désactivés (`MAISON_ON = false` dans `index.html`) : en Accès guidé, l'iPad ne peut pas ouvrir l'app Raccourcis, donc les tuiles ne faisaient rien. Ils reviendront avec Home Assistant, qui se pilote directement depuis la page. En attendant, le bouton lune de la barre lance la séquence Bonne nuit, écran seulement.
+L'écran Maison s'active dès que Home Assistant est renseigné dans **Réglages › Home Assistant** (adresse en https et jeton d'accès longue durée, gardés seulement dans le navigateur de l'iPad). Tant que ce n'est pas fait, il reste en pause : en Accès guidé, l'iPad ne peut pas ouvrir l'app Raccourcis. L'interrupteur **Aperçu** du même réglage montre l'écran avec des données fictives.
+
+- **Plan 3D** : les pièces et les lumières viennent du réglage *Plan* (JSON, en mètres depuis le coin en haut à gauche) : `{"w":8,"h":7.5,"pieces":[["Séjour",0,0,5,4]],"lumieres":[["Plafonnier","light.sejour",2.5,2]]}`. Toucher une lampe l'allume ou l'éteint, glisser tourne le plan. Sans plan, une disposition provisoire s'affiche.
+- **Clim** : la première entité `climate.*` (ou celle du réglage), sa consigne et son mode. La température extérieure vient du capteur de l'unité extérieure de la Midea, trouvé d'après son nom (*outdoor* / *extérieur*) ; il faut parfois l'activer dans Home Assistant (capteur masqué par défaut).
+- **Tempo** : le paquet [`ha/tempo_clim.yaml`](ha/tempo_clim.yaml) fait suivre Tempo à la clim (consigne éco les jours blancs, réduite ou arrêt les jours rouges en heures pleines, préchauffage de 4 h à 6 h avant un jour rouge). Le hub affiche le rythme en cours et un interrupteur « Clim suit Tempo ».
+- **Scènes** : dans le réglage *Scènes*, mettre une scène Home Assistant (`scene.bonsoir`) à la place du nom de raccourci. Elle est lancée directement, compatible Accès guidé.
+
+La connexion passe par le WebSocket de Home Assistant : aucun réglage CORS n'est nécessaire.
 
 ## Raccourcis (quand la maison sera réactivée)
 
@@ -35,7 +43,6 @@ Un raccourci par ligne du réglage *Scènes*, avec **exactement** le même nom. 
 
 **Coucher** : la scène dont le raccourci porte le nom du réglage *Raccourci du coucher* (`Sleep` par défaut) lance la séquence de nuit : « Bonne nuit » à voix haute, le raccourci, une lune animée 10 s, l'heure en rouge 2 min, puis écran noir jusqu'à la fin du mode nuit (6 h 30). Les capteurs et les rappels ne réveillent pas l'écran pendant ce temps ; un toucher l'annule. Au matin, le hub revient sur l'heure rouge.
 
-La clim (PortaSplit) reviendra avec Home Assistant.
 
 ## Tester sur un ordinateur
 
