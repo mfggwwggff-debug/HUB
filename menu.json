@@ -1,5 +1,5 @@
 {
- "at": "2026-12-14T07:44:39+00:00",
+ "at": "2026-12-15T19:29:27+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -7,6 +7,137 @@
   "addr": "4 chemin des Rouliers, 51100 Reims"
  },
  "days": [
+  {
+   "date": "2026-12-15",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Potage",
+        "Farfalle au thon",
+        "Betteraves en salade"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Boulette butternut sauce tomate",
+        "Coeur de merlu sauce basquaise",
+        "Escalope de dinde viennoise",
+        "Pâtes",
+        "Poêlée de légumes"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Potage",
+        "Farfalle au thon",
+        "Betteraves en salade"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Compote de pommes",
+        "Moelleux au chocolat",
+        "Fruits"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Pâtes sauce pesto",
+        "Pâtes sauce basquaise"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Compote de pommes",
+        "Moelleux au chocolat",
+        "Fruits"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-12-16",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [
+      {
+       "t": "Chaine express",
+       "items": [],
+       "closed": true
+      },
+      {
+       "t": "Entrées Self",
+       "items": [
+        "Toast mousse de canard",
+        "Gaufre au saumon fumé",
+        "Salade mélangée"
+       ]
+      },
+      {
+       "t": "Plat Self",
+       "items": [
+        "Pavé de colin sauce beurre blanc",
+        "Poulet farci aux cèpes sauce champignons",
+        "Pommes dauphine",
+        "Haricots verts"
+       ]
+      },
+      {
+       "t": "Entrées Brasserie",
+       "items": [
+        "Toast mousse de canard",
+        "Gaufre au saumon fumé",
+        "Salade mélangée"
+       ]
+      },
+      {
+       "t": "Desserts Self",
+       "items": [
+        "Brie de Meaux",
+        "Mousse au chocolat",
+        "Buche aux fruits rouges",
+        "Clémentines"
+       ]
+      },
+      {
+       "t": "Plats Brasserie",
+       "items": [
+        "Pavé de colin sauce beurre blanc",
+        "Poulet farci aux cèpes sauce champignons",
+        "Pommes dauphine",
+        "Haricots verts"
+       ]
+      },
+      {
+       "t": "Desserts Brasserie",
+       "items": [
+        "Brie de Meaux",
+        "Mousse au chocolat",
+        "Buche aux fruits rouges",
+        "Clémentines"
+       ]
+      }
+     ]
+    }
+   ]
+  },
   {
    "date": "2026-12-21",
    "meals": [
@@ -53,7 +184,17 @@
     {
      "meal": "midi",
      "sections": [],
-     "msg": "Fermeture www.crous-reims.fr 14 décembre 2026"
+     "msg": "Fermeture"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [],
+     "msg": "Fermeture www.crous-reims.fr 15 décembre 2026"
     }
    ]
   }
