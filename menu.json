@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T11:11:48+00:00",
+ "at": "2026-12-16T13:11:55+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -20,8 +20,7 @@
         "Gaufre au saumon fumé",
         "Pavé de colin sauce beurre blanc",
         "Pavé de saumon sauce beurre blanc",
-        "Poulet farci aux cèpes sauce champignons",
-        "Pommes dauphine",
+        "Purée mousseline",
         "Haricots verts",
         "Brie de Meaux",
         "Buche aux fruits rouges",
@@ -40,9 +39,8 @@
        "items": [
         "Pavé de colin sauce beurre blanc",
         "Pavé de saumon sauce beurre blanc",
-        "Poulet farci aux cèpes sauce champignons",
         "Galette orge chèvre",
-        "Pommes dauphine",
+        "Purée mousseline",
         "Haricots verts"
        ]
       },
@@ -66,8 +64,7 @@
        "items": [
         "Pavé de colin sauce beurre blanc",
         "Pavé de saumon sauce beurre blanc",
-        "Poulet farci aux cèpes sauce champignons",
-        "Pommes dauphine",
+        "Purée mousseline",
         "Haricots verts"
        ]
       },
