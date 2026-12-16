@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T09:11:42+00:00",
+ "at": "2026-12-16T11:11:48+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -15,22 +15,33 @@
      "sections": [
       {
        "t": "Chaine express",
-       "items": [],
-       "closed": true
+       "items": [
+        "Toast mousse de canard",
+        "Gaufre au saumon fumé",
+        "Pavé de colin sauce beurre blanc",
+        "Pavé de saumon sauce beurre blanc",
+        "Poulet farci aux cèpes sauce champignons",
+        "Pommes dauphine",
+        "Haricots verts",
+        "Brie de Meaux",
+        "Buche aux fruits rouges",
+        "Clémentines"
+       ]
       },
       {
        "t": "Entrées Self",
        "items": [
         "Toast mousse de canard",
-        "Gaufre au saumon fumé",
-        "Salade mélangée"
+        "Gaufre au saumon fumé"
        ]
       },
       {
        "t": "Plat Self",
        "items": [
         "Pavé de colin sauce beurre blanc",
+        "Pavé de saumon sauce beurre blanc",
         "Poulet farci aux cèpes sauce champignons",
+        "Galette orge chèvre",
         "Pommes dauphine",
         "Haricots verts"
        ]
@@ -39,15 +50,13 @@
        "t": "Entrées Brasserie",
        "items": [
         "Toast mousse de canard",
-        "Gaufre au saumon fumé",
-        "Salade mélangée"
+        "Gaufre au saumon fumé"
        ]
       },
       {
        "t": "Desserts Self",
        "items": [
         "Brie de Meaux",
-        "Mousse au chocolat",
         "Buche aux fruits rouges",
         "Clémentines"
        ]
@@ -56,6 +65,7 @@
        "t": "Plats Brasserie",
        "items": [
         "Pavé de colin sauce beurre blanc",
+        "Pavé de saumon sauce beurre blanc",
         "Poulet farci aux cèpes sauce champignons",
         "Pommes dauphine",
         "Haricots verts"
@@ -65,7 +75,6 @@
        "t": "Desserts Brasserie",
        "items": [
         "Brie de Meaux",
-        "Mousse au chocolat",
         "Buche aux fruits rouges",
         "Clémentines"
        ]

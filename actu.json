@@ -1,8 +1,233 @@
 {
- "at": "2026-12-16T09:11:40.049450+00:00",
+ "at": "2026-12-16T11:11:46.113240+00:00",
  "items": [
   {
-   "t": "Alex Karp, patron de Palantir et grand pourfendeur de l’Europe, se fait bâtir une villa de luxe au Liechtenstein",
+   "t": "Amazon retire 150 € à la Galaxy Watch 9, la montre connectée présentée cet été par Samsung",
+   "d": "[Deal du jour] Amazon fait passer la Samsung Galaxy Watch9 de 409,99 € à 259 €. La montre connectée présentée cet été perd ainsi plus de 150 €.",
+   "u": "https://www.numerama.com/tech/2402733-amazon-retire-150-e-a-la-galaxy-watch-9-la-montre-connectee-presentee-cet-ete-par-samsung.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T11:10:26+00:00",
+   "img": ""
+  },
+  {
+   "t": "Ça y est, l’Europe se décide à investir dans le vol habité. Mais pour aller où ?",
+   "d": "Réunis à Rome le 15 décembre 2026, les États membres de l’Agence spatiale européenne (ESA) se sont mis d’accord pour développer un vaisseau européen capable d’emmener les astronautes jusque dans l’espace. Une décision qui n’efface pas la domination des autres nations dans le secteur.",
+   "u": "https://www.numerama.com/sciences/2402681-ca-y-est-leurope-se-decide-a-investir-dans-le-vol-habite-mais-pour-aller-ou.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T11:05:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Guerre en Ukraine : Volodymyr Zelensky à l'Elysée pour évoquer le projet de défense antibalistique",
+   "d": "Cette \"coalition antibalistique\" travaille sur le projet \"Freyja\", initié par Kiev, et vise à mettre au point un système de défense antibalistique alternatif au Patriot américain.",
+   "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T11:03:56+00:00",
+   "img": "https://www.franceinfo.fr/pictures/N2qORqAysg_UMQTr3UX97Kmn_9M/0x279:6144x3735/432x243/filters:format(jpg)/2026/12/16/6b226cb07913d863525008.jpg"
+  },
+  {
+   "t": "Treize millions d'euros en moins pour les trains entre Paris et Mulhouse : le Grand Est menace de rendre la ligne à l'État",
+   "d": "Le projet de loi de finances 2027 prévoit la suppression de 13 millions d'euros de compensation de l'État pour exploiter la ligne Paris-Troyes-Belfort-Mulhouse. Le Grand Est, qui gère ces TER depuis 2018, envisage un recours en justice.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/mulhouse/13-millions-d-euros-en-moins-pour-les-trains-entre-paris-et-mulhouse-le-grand-est-menace-de-rendre-la-ligne-a-l-etat-3467048.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-16T11:02:49+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/usSoCGHksBSaymzC_AUAIrdo9Wc/930x620/filters:format(webp)/regions/2026/12/16/6b2258cfbbcca964372800.jpg"
+  },
+  {
+   "t": "Dune 3 : on a vu l’ultime adieu de Denis Villeneuve à l’univers de Herbert (avis sans spoiler)",
+   "d": "On l’attendait comme le sommet cinéma de cette fin d’année, et Denis Villeneuve n’a pas tremblé. Alors que les premiers avis internationaux saluent une conclusion plus sombre, politique et déroutante, notre verdict est sans appel sur Dune 3 : ce troisième chapitre est une claque monumentale, portée par une direction artistique irréprochable, un casting habité et un souffle épique rare.",
+   "u": "https://www.numerama.com/pop-culture/2396817-dune-3-on-a-vu-lultime-adieu-de-denis-villeneuve-a-lunivers-de-herbert-avis-sans-spoiler.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T10:55:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Vol à main armée dans un magasin Carrefour : un jeune homme condamné à six ans de prison",
+   "d": "Un jeune homme de 22 ans a été condamné à six ans de prison mardi 15 décembre suite à un vol à main armée dans un magasin Carrefour Express de Charleville-Mézières (Ardennes), fin octobre. Il avait donné trois coups de couteau à un client qui tentait de s'interposer.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/ardennes/charleville-mezieres/vol-a-main-armee-dans-un-magasin-carrefour-un-jeune-homme-condamne-a-six-ans-de-prison-3467084.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-16T10:51:07+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/J3ApmaJTFU8RH8heJOGEWyFRcuw/930x620/filters:format(webp)/regions/2026/12/16/6b2261e87af4b662663643.jpg"
+  },
+  {
+   "t": "Le Premier ministre israélien Gadi Eisenkot promet de réprimer les violences racistes contre les citoyens arabes",
+   "d": "Il a précisé que le nouveau ministre de la Sécurité nationale, Yaïr Golan, avait ordonné à la police d'arrêter les émeutiers et de faire preuve d'une \"main de fer\" pour prévenir de nouvelles violences.",
+   "u": "https://www.franceinfo.fr/monde/israel/le-premier-ministre-israelien-gadi-eisenkot-promet-de-reprimer-les-violences-racistes-contre-les-citoyens-arabes_8331507.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T10:39:45+00:00",
+   "img": "https://www.franceinfo.fr/pictures/dDW53y4qWaqVIQtmmXj7Pbj6VFc/0x0:3519x1979/432x243/filters:format(jpg)/2026/12/16/6b226a0fe1050393174508.jpg"
+  },
+  {
+   "t": "Deux plaintes déposées par des manifestants blessés en octobre et visant Laurent Nuñez ont été classées sans suite",
+   "d": "Les plaintes avaient été déposées par un jeune qui a perdu une main, le 17 octobre à Saint-Etienne, et un manifestant de 20 ans, dont deux doigts ont été arrachés à Toulouse le 24 octobre.",
+   "u": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/deux-plaintes-deposees-par-des-manifestants-blesses-en-octobre-et-visant-laurent-nunez-ont-ete-classees-sans-suite_8331630.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T10:30:13+00:00",
+   "img": "https://www.franceinfo.fr/pictures/iXVuxPy45FOauUi1xohRFOil6NQ/0x0:5613x3157/432x243/filters:format(jpg)/2026/12/16/6b22658b5611a820492322.jpg"
+  },
+  {
+   "t": "\"Minotaure\", le candidat de la France, en lice pour l'Oscar du meilleur film international",
+   "d": "Le film d'Andreï Zviaguintsev, Grand Prix du Festival de Cannes, choisi par la France pour la représenter, a décroché sa place dans la présélection.",
+   "u": "https://www.franceinfo.fr/culture/cinema/oscars/minotaure-en-lice-pour-l-oscar-du-meilleur-film-international_8331525.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T10:26:43+00:00",
+   "img": "https://www.franceinfo.fr/pictures/B8fJ8qMIOScp_RG-782WdlLyW5Y/0x0:4732x2661/432x243/filters:format(jpg)/2026/12/16/6b22616ad2871119225566.jpg"
+  },
+  {
+   "t": "Que signifient les scènes post-générique d’Avengers: Doomsday ?",
+   "d": "Comme tous les films Marvel, Avengers: Doomsday comporte des scènes post-générique. L'une d'entre elles est proposée avant le générique, l'autre à la toute fin. Que signifient-elles ?",
+   "u": "https://www.numerama.com/pop-culture/2402649-que-signifient-les-scenes-post-generique-davengers-doomsday.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T10:22:49+00:00",
+   "img": ""
+  },
+  {
+   "t": "Donald Trump justifie son soutien à Jensen Huang, alors que l'action Nvidia a perdu 50% de sa valeur depuis son plus haut en octobre",
+   "d": "Le président des Etats-Unis a voulu protéger le marché boursier, comparant les turbulences du fabricant de puces à la crise financière de 2008 et à la faillite de la banque Lehman Brothers.",
+   "u": "https://www.franceinfo.fr/internet/nvidia/donald-trump-justifie-son-soutien-a-jensen-huang-alors-que-l-action-nvidia-a-perdu-50-de-sa-valeur-depuis-son-plus-haut-en-octobre_8331303.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T10:16:55+00:00",
+   "img": "https://www.franceinfo.fr/pictures/MbCA273-P6g4aJS8Dy63m-dHZiE/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b225c45a1a76711394703.jpg"
+  },
+  {
+   "t": "Deux ans après son titre olympique et la polémique sur son genre, la boxeuse Imane Khelif s'impose pour ses débuts professionnels",
+   "d": "Pour son premier combat à Paris, mardi, l'Algérienne s'est imposée sur arrêt de l'arbitre.",
+   "u": "https://www.franceinfo.fr/sports/boxe/deux-ans-apres-son-titre-olympique-et-la-polemique-sur-son-genre-la-boxeuse-imane-khelif-s-impose-pour-ses-debuts-professionnels_8331579.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T10:12:51+00:00",
+   "img": "https://www.franceinfo.fr/pictures/4FCp8_AvvQqOOuUu1vBdROQmWSs/0x0:5315x2989/432x243/filters:format(jpg)/2026/12/16/6b225d53a7773645715407.jpg"
+  },
+  {
+   "t": "Vignette routière belge : les pays frontaliers contestent sa mise en place et redoutent des reports de trafic",
+   "d": "La mise en place d'une vignette en Belgique pour emprunter les autoroutes et routes nationales du pays suscite des réactions de tous les pays frontaliers, à l'exception de la France. Le Luxembourg, les Pays-Bas et l'Allemagne contestent le dispositif et demandent des aménagements et exemptions.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/vignette-routiere-belge-les-pays-frontaliers-contestent-sa-mise-en-place-et-redoutent-des-reports-de-trafic-3466904.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-16T10:06:58+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/WScr5A8cO5PeiJVVoC0jm24Q5ok/930x620/filters:format(webp)/regions/2026/12/16/6b2232db6a961970700383.jpg"
+  },
+  {
+   "t": "« Ne mentionnez pas la Russie » : piégés par un logiciel espion conçu avec Claude, des étrangers venus refaire leur vie à Moscou étaient poussés vers le front",
+   "d": "Anthropic, OpenAI et Meta ont révélé le 15 décembre 2026 avoir démantelé un réseau qui utilisait leurs services pour attirer des demandeurs d'emploi étrangers vers le front ukrainien. Le collectif INPACT, qui enquêtait sur ces recruteurs depuis février, a découvert que leur application, codée à l'aide de Claude et Codex, permettait de lire les messages des candidats, d'activer leur micro et de suivre leurs déplacements.",
+   "u": "https://www.numerama.com/cyberguerre/2402631-ne-mentionnez-pas-la-russie-pieges-par-un-logiciel-espion-concu-avec-claude-des-etrangers-venus-refaire-leur-vie-a-moscou-etaient-envoyes-au-front.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T10:05:43+00:00",
+   "img": ""
+  },
+  {
+   "t": "Hommage national à Ginette Kolinka : le RN, parti de l’outrage à la mémoire",
+   "d": "Le parti de Marine Le Pen, fondé par d’anciens membres de la Waffen-SS, s’obstine à rejeter la demande de la famille Kolinka que ses représentants ne soient pas présents à la cérémonie aux Invalides, jeudi.",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/16/hommage-national-a-ginette-kolinka-le-rn-parti-de-la-memoire-outragee_6822175_3232.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-16T09:45:04+00:00",
+   "img": "https://img.lemde.fr/2026/12/10/462/0/5541/2770/644/322/60/0/c788bf7_ftp-1-zite5jkcuswa-afp-e24h7f2.jpg"
+  },
+  {
+   "t": "Moins 850 € sur le Pixel 11 Pro XL avec une enceinte Bang & Olufsen en prime",
+   "d": "[Deal du jour] Noël approche et Google rembourse 200 € sur l'achat d'un Pixel 11 Pro XL. Chez Boulanger, le pack qui associe le smartphone à l'enceinte B&O Explore revient ainsi à 799 € au lieu de 1 649 €, soit la moitié de son prix de base.",
+   "u": "https://www.numerama.com/tech/2402647-moins-850-e-sur-le-pixel-11-pro-xl-avec-une-enceinte-bang-olufsen-en-prime.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T09:44:32+00:00",
+   "img": ""
+  },
+  {
+   "t": "Starship vol 16 : la FAA donne son feu vert pour un lancement ce dimanche",
+   "d": "La FAA, l'autorité américaine qui encadre les vols spatiaux commerciaux, a autorisé le 16e vol de Starship, prévu ce dimanche 20 décembre 2026 à partir de 22 heures (heure de Paris). SpaceX va tenter pour la première fois de rattraper les deux étages de sa fusée avec sa tour de lancement.",
+   "u": "https://www.numerama.com/sciences/2402651-starship-vol-16-la-faa-donne-son-feu-vert-pour-un-lancement-ce-dimanche.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T09:43:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Marine Le Pen peut-elle être écartée de la présidentielle 2027 ? Les scénarios qui attendent la candidate après la décision de la Cour de cassation",
+   "d": "La Cour de cassation a annoncé la date du 4 mars 2027, qui sera retenue si aucune question prioritaire de constitutionnalité (QPC) n'est jugée \"nouvelle ou sérieuse\", à l'issue de l'audience dédiée mercredi. Ce qui permet de revenir sur les scénarios qui se présentent pour Marine Le Pen.",
+   "u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T09:39:29+00:00",
+   "img": "https://www.franceinfo.fr/pictures/jIVTk4qrAGT2BwyM2xeJt-re_zU/0x14:1200x689/432x243/filters:format(jpg)/2026/12/11/6b1c0a9fb495c564197177.jpg"
+  },
+  {
+   "t": "Les émissions de carbone liées aux incendies au plus bas dans le monde depuis le début des relevés, selon Copernicus",
+   "d": "Une baisse enregistrée en Afrique et des émissions inférieures à la moyenne en Amérique du Sud ont plus que compensé des valeurs élevées, liées au phénomène El Niño, à d'autres endroits du monde.",
+   "u": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/incendies-et-feux-de-foret/les-emissions-de-carbone-liees-aux-incendies-au-plus-bas-dans-le-monde-depuis-le-debut-des-releves-selon-copernicus_8331282.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-16T09:39:27+00:00",
+   "img": "https://www.franceinfo.fr/pictures/20pMI4CbaZl4cwAqVH02a_as-dE/0x232:6000x3607/432x243/filters:format(jpg)/2026/12/16/6b224f33cb925076428476.jpg"
+  },
+  {
+   "t": "Votre pouce vous trahit : GPT-6.3 Astra, la nouvelle IA d’OpenAI, a deviné le code de déverrouillage d’un iPhone sans voir son écran",
+   "d": "Une webcam de MacBook et quelques mouvements de pouce ont suffi à GPT-6.3 Astra pour deviner le code de déverrouillage d’un iPhone, sans jamais voir son écran.",
+   "u": "https://www.numerama.com/tech/2402629-votre-pouce-vous-trahit-gpt-6-3-astra-la-nouvelle-ia-dopenai-a-devine-le-code-de-deverrouillage-dun-iphone-sans-voir-son-ecran.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T09:39:11+00:00",
+   "img": ""
+  },
+  {
+   "t": "Avengers Doomsday est le Avengers le moins bien noté, le film se fait descendre par les critiques",
+   "d": "Le retour des frères Russo et de Robert Downey Jr. devait offrir à Marvel un triomphe assuré avant les fêtes. Les premières critiques, publiées dans la nuit du mardi 15 au mercredi 16 décembre (heure française), sont sévères : Avengers: Doomsday affiche sur Rotten Tomatoes le plus mauvais score de la saga Avengers, très loin d’Infinity War et d’Endgame.",
+   "u": "https://www.numerama.com/pop-culture/2402653-avengers-doomsday-est-le-avengers-le-moins-bien-note-le-film-se-fait-descendre-par-les-critiques.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T09:36:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Affaire Patrick Bruel : la cour d’appel de Versailles demande l’instruction des faits de viol remontant à 2000",
+   "d": "La justice estime que les juges « n’ont pas procédé à toutes les vérifications, ni commencé à instruire sur les autres faits, ce qui pourrait amener à découvrir, éventuellement, des éléments interruptifs de prescription ».",
+   "u": "https://www.lemonde.fr/societe/article/2026/12/16/affaire-patrick-bruel-la-cour-d-appel-de-versailles-demande-l-instruction-des-faits-de-viol-remontant-a-2000_6822173_3224.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-16T09:31:34+00:00",
+   "img": "https://img.lemde.fr/2026/09/10/396/0/4755/2377/644/322/60/0/c76b0e9_ftp-1-lnaa8vrh51mn-5046160-01-06.jpg"
+  },
+  {
+   "t": "Meilleurs jeux Switch et Switch 2 : 24 jeux à offrir ou à découvrir, de Zelda à Hades",
+   "d": "Des incontournables de la première Switch aux exclusivités de la Switch 2, la rédaction de Numerama a sélectionné les 24 jeux qui méritent une place dans votre ludothèque. Grande aventure en solo, parties à deux ou soirées en famille : de quoi trouver votre prochain jeu, ou celui à offrir.",
+   "u": "https://www.numerama.com/pop-culture/344888-nintendo-switch-jeux-accessoires-bien-demarrer.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-16T09:30:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "EN DIRECT, présidentielle 2027 : des motions de censure visant Lecornu examinées à l’Assemblée ; Marine Le Pen huée à La Réunion",
+   "d": "Au dernier jour de sa visite à La Réunion, la candidate d’extrême droite a été chahutée par une quarantaine d’opposants lors de sa visite devant un monument en mémoire de l’abolition de l’esclavage.",
+   "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-les-deputes-commencent-l-examen-de-deux-motions-de-censure-visant-sebastien-lecornu-deposees-par-les-groupes-de-gauche_6821351_823448.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-16T09:18:20+00:00",
+   "img": "https://img.lemde.fr/2026/12/16/673/0/8073/4036/644/322/60/0/5628d95_ftp-1-jovbbqngglkr-afp-e2n99dd.jpg"
+  },
+  {
+   "t": "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n’a pas décidé si elle défilera",
+   "d": "Très viral sur les réseaux sociaux, l’appel à manifester samedi 19 décembre n’est pas partagé par tous les syndicats, la CFDT et FO restent en retrait.",
+   "u": "https://www.lemonde.fr/societe/article/2026/12/16/manifestation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-entre-la-place-de-la-republique-et-de-la-nation_6822171_3224.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-16T09:15:24+00:00",
+   "img": "https://img.lemde.fr/2026/12/01/413/0/4964/2482/644/322/60/0/52a22fd_ftp-1-riejmy9ftr3w-2026-12-01t144023z-682052827-rc22zoarbbec-rtrmadp-3-france-protest.JPG"
+  },
+  {
+   "t": "Alex Karp, le fondateur de Palentir qui méprise l’Europe pour mieux s’y réfugier",
    "d": "Dans la petite principauté alpine, le milliardaire américain bénéficie de dérogations foncières et d’un régime fiscal particulièrement avantageux. Un traitement de faveur qui suscite une inhabituelle fronde politique.",
    "u": "https://www.lemonde.fr/economie/article/2026/12/16/le-patron-de-palantir-alex-karp-grand-pourfendeur-de-l-europe-se-fait-batir-une-villa-de-luxe-au-liechtenstein_6822169_3234.html",
    "src": "Le Monde",
@@ -11,13 +236,22 @@
    "img": "https://img.lemde.fr/2026/12/14/179/0/7885/3942/644/322/60/0/665c8b5_upload-1-fo5ddvyuhj49-afp-20260929-c9q67pw-v1-highres-776570600.jpg"
   },
   {
-   "t": "EN DIRECT, guerre en Ukraine : Steve Witkoff et Jared Kushner attendus en Biélorussie à l’occasion d’un échange de prisonniers entre Moscou et Kiev",
-   "d": "« Nous partons à nouveau ce soir pour la Biélorussie afin d’obtenir la libération de 3 400 prisonniers de guerre », a déclaré le gendre et envoyé spécial du président Donald Trump, interrogé par CNN avant son départ.",
+   "t": "Le « gender gap » ou cette propension des femmes à voter plus à gauche que les hommes, particulièrement marqué chez les jeunes",
+   "d": "Dans de nombreuses démocraties, les jeunes hommes sont davantage séduits par les offres politiques à la droite de l’échiquier, tandis que les femmes du même âge sont plus progressistes. Il faut cependant relativiser le rôle que ce phénomène jouera lors de l’élection présidentielle de 2027.",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/16/le-gender-gap-ou-cette-propension-des-femmes-a-voter-plus-a-gauche-que-les-hommes-particulierement-marque-chez-les-jeunes_6822168_3232.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-16T09:00:06+00:00",
+   "img": "https://img.lemde.fr/2026/12/05/900/0/5485/2742/644/322/60/0/6dc2ffc_ftp-1-kgyiqloo43fi-2026-12-05t164123z-71651106-rc2s1pax1zxu-rtrmadp-3-france-politics.JPG"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : « Freyja », le projet de système anti-missile, sera au centre des discussions de la « coalition antibalistique » entre Emmanuel Macron et Volodymyr Zelensky",
+   "d": "Le président ukrainien doit assister mercredi, à 10 heures à l’Elysée, à cette réunion autour de ce projet, initié par Kiev.",
    "u": "https://www.lemonde.fr/international/live/2026/12/16/en-direct-guerre-en-ukraine-steve-witkoff-et-jared-kushner-attendus-en-bielorussie-a-l-occasion-d-un-echange-de-prisonniers-entre-moscou-et-kiev_6821338_3210.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-16T08:57:46+00:00",
-   "img": "https://img.lemde.fr/2026/12/15/443/0/2953/1476/644/322/60/0/d716e61_upload-1-wapjc6p3a3bg-2026-12-15-heg-ukraine-0750.JPG"
+   "at": "2026-12-16T08:57:45+00:00",
+   "img": "https://img.lemde.fr/2026/12/15/406/0/4863/2431/644/322/60/0/24e1dee_ftp-1-xakoqpicotu5-2026-12-15t191709z-350275658-rc2g8pa3zs1p-rtrmadp-3-ukraine-crisis-zelenskiy.JPG"
   },
   {
    "t": "La robotique industrielle est en pleine évolution et cherche à séduire les jeunes",
@@ -29,15 +263,6 @@
    "img": "https://france3-regions.franceinfo.fr/image/NbSppPhAnRaJ2PCM_N2HmEc7DXU/930x620/filters:format(webp)/regions/2026/12/15/6b2163495fceb488464032.jpg"
   },
   {
-   "t": "Dix-huit disciplines en balance pour l'édition 2032 des Jeux olympiques à Brisbane, l'équitation menacée",
-   "d": "Le Comité international olympique a annoncé, mardi, que plusieurs disciplines \"feront l'objet d'une évaluation plus approfondie\".",
-   "u": "https://www.franceinfo.fr/les-jeux-olympiques/brisbane-2032/18-disciplines-en-balance-pour-l-edition-2032-des-jeux-olympiques-a-brisbane-l-equitation-menacee_8331513.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T08:49:49+00:00",
-   "img": "https://www.franceinfo.fr/pictures/MZ91fYzM4BlbSZVC1uH3zE9VZvU/0x0:6549x3683/432x243/filters:format(jpg)/2026/12/16/6b2250108bcaa817739492.jpg"
-  },
-  {
    "t": "18 disciplines en balance pour l'édition 2032 des Jeux olympiques à Brisbane, l'équitation menacée",
    "d": "Le Comité international olympique a annoncé, mardi, que plusieurs disciplines \"feront l'objet d'une évaluation plus approfondie\".",
    "u": "https://www.franceinfo.fr/les-jeux-olympiques/brisbane-2032/18-disciplines-en-balance-pour-l-edition-2032-des-jeux-olympiques-a-brisbane-l-equitation-menacee_8331513.html#xtor=RSS-3-%5Bsports%5D",
@@ -45,15 +270,6 @@
    "cat": "Sport",
    "at": "2026-12-16T08:49:49+00:00",
    "img": "https://www.franceinfo.fr/pictures/MZ91fYzM4BlbSZVC1uH3zE9VZvU/0x0:6549x3683/432x243/filters:format(jpg)/2026/12/16/6b2250108bcaa817739492.jpg"
-  },
-  {
-   "t": "\"On est sinistrés ici, à République\" : des commerçants parisiens appréhendent un nouveau samedi de mobilisation à quelques jours de Noël",
-   "d": "Les commerçants sont sur le qui-vive à quelques jours d'une nouvelle manifestation contre la vie chère. Alors que les appels à se mobiliser massivement partout en France se multiplient sur les réseaux sociaux, beaucoup craignent de revivre un nouveau 17 octobre à quelques jours de Noël.",
-   "u": "https://www.franceinfo.fr/societe/on-est-sinistres-ici-a-republique-des-commercants-parisiens-apprehendent-un-nouveau-samedi-de-mobilisation-a-quelques-jours-de-noel_8331522.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T08:43:41+00:00",
-   "img": "https://www.franceinfo.fr/pictures/iqebYgfjc38e21QRmzL55JBuCXc/60x0:1212x648/432x243/filters:format(jpg)/2026/12/16/6b224e171613f950424600.jpg"
   },
   {
    "t": "La cour d'appel de Versailles demande aux juges de réexaminer une plainte visant Patrick Bruel pour des viols datant de mai 2000",
@@ -92,33 +308,6 @@
    "img": ""
   },
   {
-   "t": "La Région Centre-Val-de-Loire suspend ses relations avec la Saxe-Anhalt après l’arrivée au pouvoir de l’extrême droite",
-   "d": "Dénonçant un projet xénophobe et populiste, François Bonneau, président socialiste de la région Centre-Val de Loire, a suspendu, vendredi 11 décembre, la coopération avec le Land gouverné depuis le 8 décembre par le parti d’extrême droite AfD.",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/16/la-region-centre-val-de-loire-suspend-ses-relations-avec-la-saxe-anhalt-apres-l-arrivee-au-pouvoir-de-l-extreme-droite_6822162_823448.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-16T08:09:59+00:00",
-   "img": "https://img.lemde.fr/2026/12/15/136/0/5568/2784/644/322/60/0/ac88447_upload-1-5maealirucjq-afp-20251215-886y263-v3-highres-franceeconomylabouremployment.jpg"
-  },
-  {
-   "t": "CD Projekt Red ne sait pas s’il pourra sortir The Witcher 4 sur Switch 2",
-   "d": "CD Projekt Red s'est exprimé sur une éventuelle version Nintendo Switch 2 pour The Witcher 4, RPG pour le moment confirmé sur PS5, Xbox Series S, Xbox Series X et PC. Pour son directeur financier, il est trop tôt pour se prononcer.",
-   "u": "https://www.numerama.com/pop-culture/2402585-cd-projekt-red-ne-sait-pas-sil-pourra-sortir-the-witcher-4-sur-switch-2.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-16T08:08:55+00:00",
-   "img": ""
-  },
-  {
-   "t": "Hommage à Ginette Kolinka : \"Monsieur Macron devrait surtout réfléchir à sa responsabilité directe dans le retour de l'antisémitisme\", répond Jean-Philippe Tanguy",
-   "d": "Alors que le Rassemblement national maintient sa présence à l'hommage national dédié à la rescapée de la Shoah, malgré les réticences de la famille, Emmanuel Macron a appelé le parti d'extrême droite à la \"décence\". \"Il devrait se l'appliquer à lui-même, ce qui consisterait à se taire\", répond mercredi 16 décembre, dans les \"4 Vérités\", le député RN de la Somme Jean-Philippe Tanguy.",
-   "u": "https://www.franceinfo.fr/politique/hommage-a-ginette-kolinka-monsieur-macron-devrait-surtout-reflechir-a-sa-responsabilite-directe-dans-le-retour-de-l-antisemitisme-repond-jean-philippe-tanguy-au-president_8331462.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T08:03:27+00:00",
-   "img": "https://www.franceinfo.fr/pictures/WXClJaDYDYeLJbr_VtjN2CG8vRo/0x11:1085x622/432x243/filters:format(jpg)/2026/12/16/6b224592ed50f815115100.jpg"
-  },
-  {
    "t": "Olivier Sisti, l’homme qui déjoue la « malamorte » du banditisme corse, survit à un énième guet-apens",
    "d": "Le quinquagénaire, soupçonné d’être lié à la mafia insulaire, sans que la justice n’ait pu l’attester, a été blessé par balle, ainsi que sa compagne, lundi 14 décembre. Depuis 2010, il a réchappé à huit tentatives d’assassinat, si l’on compte aussi les faits déclarés, cinq si l’on relève ceux où il a été blessé.",
    "u": "https://www.lemonde.fr/societe/article/2026/12/16/olivier-sisti-l-homme-qui-dejoue-la-malamorte-du-banditisme-corse-survit-a-un-enieme-guet-apens_6822161_3224.html",
@@ -128,8 +317,8 @@
    "img": "https://img.lemde.fr/2026/09/07/366/0/3000/1500/644/322/60/0/ba1083f_upload-1-9iex3evhy2nl-frame-1276-1.jpg"
   },
   {
-   "t": "L’un des plus gros narcotrafiquants français relâché à la suite d’une erreur, la Chancellerie ordonne une enquête",
-   "d": "Mouez Kattoursi, considéré comme un importateur de cocaïne qui irrigue la région parisienne, a été remis en liberté le 10 décembre. La justice a dépassé de deux jours le délai légal pour se prononcer sur sa demande de remise en liberté, « un dysfonctionnement », reconnaît l’entourage du ministre de la justice.",
+   "t": "L’un des plus gros narcotrafiquants français relâché à la suite d’une erreur des juges, la chancellerie ordonne une enquête",
+   "d": "Mouez Kattoursi, considéré comme un importateur de cocaïne qui irrigue la région parisienne, a été remis en liberté le 10 décembre. La justice a dépassé de deux jours le délai légal pour se prononcer sur sa demande de remise en liberté. « Un dysfonctionnement », reconnaît l’entourage du ministre de la justice.",
    "u": "https://www.lemonde.fr/societe/article/2026/12/16/un-narcotraficant-de-premier-plan-relache-a-la-suite-d-une-erreur-de-delai-judiciaire_6822160_3224.html",
    "src": "Le Monde",
    "cat": "France",
@@ -146,15 +335,6 @@
    "img": "https://img.lemde.fr/2026/12/15/448/0/5392/2696/644/322/60/0/96f254a_ftp-1-titw8h26vk58-afp-e2mb6re.jpg"
   },
   {
-   "t": "Hogwarts Legacy 2 : Warner Bros. vient-il de montrer les premières images du jeu ?",
-   "d": "Le compte français de Warner Bros. Games vient de publier plusieurs images de Hogwarts Legacy, accompagnées d'un mystérieux « IT'S TIMEEEE ». De quoi faire naître de nombreux espoirs chez les fans, qui attendent désespérément des nouvelles de la suite. Mais, il y a un mais.",
-   "u": "https://www.numerama.com/pop-culture/2402575-hogwarts-legacy-2-warner-bros-vient-il-de-montrer-les-premieres-images-du-jeu.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-16T07:45:16+00:00",
-   "img": ""
-  },
-  {
    "t": "Taxi subventionné pour les femmes la nuit : l'Allemagne a officiellement mis en place le dispositif",
    "d": "La ville de Sarrebruck (Sarre) a mis en place lundi 14 décembre 2026 une subvention pour 10 trajets de nuit par an pour les femmes seules. Des bons de 9 euros sont disponibles en mairie pour toutes les femmes à partir de 14 ans qui pourront emprunter des taxis spécialement identifiés. Le dispositif, expérimental, est en place pour un an.",
    "u": "https://france3-regions.franceinfo.fr/grand-est/moselle/metz/taxi-subventionne-pour-les-femmes-la-nuit-l-allemagne-a-officiellement-mis-en-place-le-dispositif-3466589.html",
@@ -164,58 +344,13 @@
    "img": "https://france3-regions.franceinfo.fr/image/pzs5GJQ831R5T_Pn8NF42bPbYOI/930x620/filters:format(webp)/regions/2026/12/15/6b2124466de51487855255.jpg"
   },
   {
-   "t": "Si vous n’allez pas voir Avengers: Doomsday en Infinity Vision, alors vous ne verrez pas tout",
-   "d": "Disney a confirmé une mauvaise nouvelle pour Avengers: Doomsday. La scène post-générique du film est réservée aux séances en Infinity Vision.",
-   "u": "https://www.numerama.com/pop-culture/2402571-si-vous-nallez-pas-voir-avengers-doomsday-en-infinity-vision-alors-vous-ne-verrez-pas-tout.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-16T07:21:14+00:00",
-   "img": ""
-  },
-  {
-   "t": "Papillomavirus : \"On est un très mauvais élève dans le pays de Pasteur\", regrette le président d'Unicancer, qui plaide pour une vaccination obligatoire",
-   "d": "Selon Jean-Yves Blay, invité de franceinfo mercredi, la vaccination ne progresse pas assez en France, alors qu'environ 7 000 nouveaux cas de cancers liés au papillomavirus sont recensés chaque année.",
-   "u": "https://www.franceinfo.fr/sante/papillomavirus-on-est-un-tres-mauvais-eleve-dans-le-pays-de-pasteur-regrette-le-president-d-unicancer-qui-plaide-pour-une-vaccination-obligatoire_8331453.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T07:17:32+00:00",
-   "img": "https://www.franceinfo.fr/pictures/E4w939k0HIW2Hae1mRrBvvaW6aQ/0x592:6000x3967/432x243/filters:format(jpg)/2026/12/16/6b2239ee3cfa0553241744.jpg"
-  },
-  {
-   "t": "Si l'examen du pourvoi en cassation de Marine Le Pen se tient le 4 mars 2027, que peut-il se passer pour la candidate du RN à la présidentielle ?",
-   "d": "La Cour de cassation a annoncé cette date, qui sera retenue si aucune question prioritaire de constitutionnalité (QPC) n'est jugée \"nouvelle ou sérieuse\", à l'issue de l'audience dédiée mercredi. Ce qui permet de revenir sur les scénarios qui se présentent pour Marine Le Pen.",
-   "u": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T07:03:05+00:00",
-   "img": "https://www.franceinfo.fr/pictures/jIVTk4qrAGT2BwyM2xeJt-re_zU/0x14:1200x689/432x243/filters:format(jpg)/2026/12/11/6b1c0a9fb495c564197177.jpg"
-  },
-  {
-   "t": "Guerre en Ukraine : des frappes russes font sept morts à Kiev, quelques heures avant une visite de Volodymyr Zelensky à Paris",
-   "d": "Une autre personne a été tuée dans une frappe distincte sur la ville de Dnipro.",
-   "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/direct-guerre-en-ukraine-des-frappes-russes-font-sept-morts-a-kiev-quelques-heures-avant-une-visite-de-volodymyr-zelensky-a-paris_8331276.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T06:44:33+00:00",
-   "img": "https://www.franceinfo.fr/pictures/jLaWZuxWtHlt_vTI7DLw1LTGJps/0x0:1280x720/432x243/filters:format(jpg)/2026/12/16/6b2225efad12e052721500.jpg"
-  },
-  {
-   "t": "Budget 2027 : le Premier ministre Sébastien Lecornu fait face à quatre nouvelles motions de censure mercredi",
+   "t": "Budget 2027 : le Premier ministre Sébastien Lecornu fait face à quatre nouvelles motions de censure",
    "d": "Comme les précédentes, ces motions n'ont que peu de chances d'être approuvées, puisqu'elles ne devraient pas avoir le soutien du Rassemblement national.",
    "u": "https://www.franceinfo.fr/economie/budget/direct-budget-2027-le-premier-ministre-sebastien-lecornu-fait-face-a-quatre-nouvelles-motions-de-censure-mercredi_8331321.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
    "at": "2026-12-16T06:33:59+00:00",
    "img": "https://www.franceinfo.fr/pictures/KGTlm9HXiV6nCg-3DFobGtwfH6I/0x0:5276x2967/432x243/filters:format(jpg)/2026/12/16/6b22239c1bed9647341781.jpg"
-  },
-  {
-   "t": "Au G20, Donald Trump rejette \"catégoriquement\" toute forme de régulation mondiale de l'IA",
-   "d": "Le président américain a ensuite assuré qu'il serait prêt à soutenir l'idée de \"garde-fous\", si la Chine en faisait de même.",
-   "u": "https://www.franceinfo.fr/internet/intelligence-artificielle/au-g20-donald-trump-rejette-categoriquement-toute-forme-de-regulation-mondiale-de-l-ia_8331312.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T06:30:04+00:00",
-   "img": "https://www.franceinfo.fr/pictures/HP-JFpHL6t_qkjbbABkkxYIy8oM/0x415:7986x4908/432x243/filters:format(jpg)/2026/12/16/6b222fbab5adc748186959.jpg"
   },
   {
    "t": "La Ligue 3 de football change sa programmation pour \"favoriser la fréquentation des stades\"",
@@ -225,141 +360,6 @@
    "cat": "Sport",
    "at": "2026-12-16T06:27:00+00:00",
    "img": "https://www.franceinfo.fr/pictures/uH6xzP4VORfjPbbtV8g5x4nTko4/0x428:5953x3777/432x243/filters:format(jpg)/2026/12/16/6b222eb936ee1301263843.jpg"
-  },
-  {
-   "t": "OL Lyonnes déjà qualifiées pour les quarts, le PSG et le PFC ont leur sort en main... Les enjeux de la dernière journée de Ligue des champions féminine",
-   "d": "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir.",
-   "u": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/ol-lyonnes-deja-qualifiees-pour-les-quarts-le-psg-et-le-pfc-ont-leur-sort-en-main-les-enjeux-de-la-derniere-journee-de-ligue-des-champions-feminine_8330139.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-16T05:15:02+00:00",
-   "img": "https://www.franceinfo.fr/pictures/viyb0W7TYFPcV5PoIijkJkjf2RM/0x0:2321x1305/432x243/filters:format(jpg)/2026/12/15/6b21211502d6d695022528.jpg"
-  },
-  {
-   "t": "EN DIRECT, présidentielle 2027 : les députés commencent l’examen de deux motions de censure visant Sébastien Lecornu déposées par les groupes de gauche",
-   "d": "Elles concernent la partie dépenses du PLFSS. Deux autres motions de censure porteront sur la partie dépenses du budget de l’Etat 2027. Comme lundi, elles ont peu de chances de passer sans les voix du RN.",
-   "u": "https://www.lemonde.fr/politique/live/2026/12/16/en-direct-presidentielle-2027-premiere-audience-pour-marine-le-pen-devant-la-cour-de-cassation-apres-sa-condamnation_6821351_823448.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-16T05:13:29+00:00",
-   "img": "https://img.lemde.fr/2026/12/16/458/0/5504/2752/644/322/60/0/7b5fff8_ftp-1-63iixduzzwzt-afp-e2mv2q7.jpg"
-  },
-  {
-   "t": "\"Elle rassure Hollywood\" : le parcours sans faute de Zendaya, de \"Spider-Man\" à \"Dune\" en passant par \"L'Odyssée\"",
-   "d": "L'actrice de 30 ans est désormais la plus grande star de sa génération, grâce à une filmographie triée sur le volet et une carrière remarquablement maîtrisée sur tous les aspects.",
-   "u": "https://www.franceinfo.fr/culture/cinema/elle-rassure-hollywood-le-parcours-sans-faute-de-zendaya-de-spider-man-a-dune-en-passant-par-l-odyssee_8297742.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T05:02:11+00:00",
-   "img": "https://www.franceinfo.fr/pictures/17OD8spJionXEFQGzfY4tnbUISM/0x0:1920x1080/432x243/filters:format(jpg)/2026/11/25/6b06e2706849c505341317.jpg"
-  },
-  {
-   "t": "\"Il a perdu la main\" : pourquoi Gabriel Attal entend aller \"jusqu'au bout\" malgré une campagne présidentielle plombée",
-   "d": "Le candidat de Renaissance assure qu'il ne se sent plus lié à un quelconque accord avec Edouard Philippe, alors que son idée de primaire n'a jamais vu le jour. L'ancien Premier ministre veut maintenir sa candidature, qui a pourtant atteint les tréfonds dans les sondages.",
-   "u": "https://www.franceinfo.fr/elections/il-a-perdu-la-main-pourquoi-gabriel-attal-entend-aller-jusqu-au-bout-malgre-une-campagne-presidentielle-plombee_8330211.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-16T05:01:42+00:00",
-   "img": "https://www.franceinfo.fr/pictures/Z_QaVZgg04tvu1FUKVTcaVZQU94/0x701:8192x5309/432x243/filters:format(jpg)/2026/12/15/6b21491cbe3d8978558842.jpg"
-  },
-  {
-   "t": "Hommage à Ginette Kolinka : l’insistance du RN provoque l’indignation et le malaise",
-   "d": "En dépit de l’opposition de la famille de la rescapée d’Auschwitz-Birkenau et de l’aversion qu’éprouvait la défunte pour l’extrême droite, le Rassemblement national persiste à vouloir être représenté lors de la cérémonie.",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/16/l-insistance-du-rn-a-se-rendre-a-l-hommage-a-ginette-kolinka-suscite-l-indignation-et-le-malaise-nier-les-valeurs-vehiculees-par-ce-parti-c-est-insulter-l-histoire-insulter-les-morts_6822141_823448.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-16T05:00:15+00:00",
-   "img": "https://img.lemde.fr/2026/12/10/185/0/6000/3000/644/322/60/0/66fed81_ftp-1-0vfa5ecyylxi-afp-e24h7fd.jpg"
-  },
-  {
-   "t": "Propriété du milliardaire Patrice Motsepe, maillots inspirés de la sélection brésilienne.. Qui sont les Mamelodi Sundowns, adversaires du PSG en finale de la Coupe intercontinentale ?",
-   "d": "Vainqueurs l'an passé du trophée qui voit le champion d'Europe affronter l'un des cinq autres champions continentaux, les Parisiens sont attendus ce mercredi au Qatar pour défier un club sud-africain en pleine progression.",
-   "u": "https://www.franceinfo.fr/sports/foot/propriete-du-milliardaire-patrice-motsepe-maillots-inspires-de-la-selection-bresilienne-qui-sont-les-mamelodi-sundowns-adversaires-du-psg-en-finale-de-la-coupe-intercontinentale_8328804.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-16T05:00:06+00:00",
-   "img": "https://www.franceinfo.fr/pictures/efqAttgtf_wbk4DIUPPzzuc8KlI/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/14/6b1ff2a26262c073935882.jpg"
-  },
-  {
-   "t": "Gianni Infantino espérait lancer son projet de société commerciale sans approbation du conseil et du congrès de la FIFA",
-   "d": "Selon les informations du « Monde », le président de la Fédération internationale de football ne s’est laissé convaincre qu’à l’été, par sa garde rapprochée, d’inclure clairement une clause imposant le vote des deux entités.",
-   "u": "https://www.lemonde.fr/sport/article/2026/12/16/gianni-infantino-esperait-lancer-son-projet-de-societe-commerciale-sans-approbation-du-conseil-et-du-congres-de-la-fifa_6822140_3242.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-16T05:00:04+00:00",
-   "img": "https://img.lemde.fr/2026/12/11/296/0/3550/1775/644/322/60/0/cfa62a3_ftp-1-ytqkgqjz017b-afp-e29y28n.jpg"
-  },
-  {
-   "t": "Argent liquide et « trousse d’urgence » : le Canada recommande à ses citoyens de se préparer en cas de cyberattaques et coupures de communications",
-   "d": "En plus d’une liste de conseils à suivre, le gouvernement a publié un nouveau « plan d’action pour renforcer la cyberrésilience du Canada », qui regroupe d’autres initiatives destinées à protéger le pays des attaques informatiques.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/16/argent-liquide-et-plan-familial-face-aux-risques-de-cyberattaques-le-canada-recommande-a-ses-citoyens-de-se-preparer_6822131_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-16T04:10:17+00:00",
-   "img": "https://img.lemde.fr/2026/01/22/250/0/3000/1500/644/322/60/0/b319776_upload-1-9c9iqytzxxzi-fond-12.jpg"
-  },
-  {
-   "t": "On a vu Avengers Doomsday : le meilleur Marvel depuis Endgame est quand même un désastre (critique sans spoilers)",
-   "d": "Comme le laissaient présager les bandes-annonces et les commentaires des uns et des autres, Avengers: Doomsday est un immense naufrage. Il est la preuve ultime que le Marvel Cinematic Universe n'a jamais su rebondir après Avengers: Endgame.",
-   "u": "https://www.numerama.com/pop-culture/2402539-on-a-vu-avengers-doomsday-le-meilleur-marvel-depuis-endgame-est-quand-meme-un-desastre-critique-sans-spoilers.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-15T23:01:00+00:00",
-   "img": ""
-  },
-  {
-   "t": "« Avengers : Doomsday », embouteillage de super-héros dans l’univers Marvel",
-   "d": "Le cinquième épisode de la saga voit les personnages des autres films venir prêter main-forte pour vaincre le projet d’un docteur-sorcier mégalomaniaque.",
-   "u": "https://www.lemonde.fr/culture/article/2026/12/16/avengers-doomsday-embouteillage-de-super-heros-dans-l-univers-marvel_6821919_3246.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-15T23:00:03+00:00",
-   "img": "https://img.lemde.fr/2026/12/10/22/0/4096/2048/644/322/60/0/986d5fa_upload-1-5hlyeczczvo7-xft2760-comp-ilm-v0008-1027.jpeg"
-  },
-  {
-   "t": "\"Nous sommes bien moins chers que d'autres magasins\", ces éleveurs préparent vos volailles locales pour Noël",
-   "d": "A Spechbach-le-Bas, les Pflieger sont éleveurs de volailles depuis cinq générations. Avant les fêtes, la famille est à pied d'œuvre pour permettre à ses clients de mettre sur la table chapons, poulardes ou encore pintades, 100% bio.",
-   "u": "https://france3-regions.franceinfo.fr/grand-est/haut-rhin/nous-sommes-bien-moins-chers-que-d-autres-magasins-ces-eleveurs-preparent-vos-volailles-locales-pour-noel-3466352.html",
-   "src": "France 3 Grand Est",
-   "cat": "Reims",
-   "at": "2026-12-15T22:17:02+00:00",
-   "img": "https://france3-regions.franceinfo.fr/image/Kw7SrCN7Mv5Fdbfg-ZBQ_tfaCzk/930x620/filters:format(webp)/regions/2026/12/15/6b21b5d39aa0b409984696.jpg"
-  },
-  {
-   "t": "Conduite assistée : l'Union européenne autorise Tesla à poursuivre son projet de voiture du futur",
-   "d": "L'Union européenne autorise, depuis ce mardi 15 décembre, le système de conduite assistée de Tesla. Avec celui-ci, le véhicule gère seul la trajectoire et la vitesse et serait, selon l'entreprise, sept fois plus fiable qu'un humain.",
-   "u": "https://www.franceinfo.fr/societe/securite-routiere/conduite-assistee-l-union-europeenne-autorise-tesla-a-poursuivre-son-projet-de-voiture-du-futur_8330946.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-15T21:47:57+00:00",
-   "img": "https://www.franceinfo.fr/pictures/fxcWsXeozyYWlPzDeOXkZyfXTD0/0x30:1508x878/432x243/filters:format(jpg)/2026/12/15/6b21b0fae9039123930765.jpg"
-  },
-  {
-   "t": "Face à la grogne des habitants, l'Ultra-Trail du Mont-Blanc va délocaliser certaines de ses courses hors de Chamonix",
-   "d": "L'afflux de visiteurs chaque fin d'été irritait une partie des 9 000 habitants de la station savoyarde, qui vont pouvoir \"se réapproprier cette course\", selon le maire de la ville.",
-   "u": "https://www.franceinfo.fr/sports/ultra-trail/face-a-la-grogne-des-habitants-l-ultra-trail-du-mont-blanc-va-delocaliser-certaines-de-ses-courses-hors-de-chamonix_8330910.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-15T21:11:13+00:00",
-   "img": "https://www.franceinfo.fr/pictures/L3OtnwnhD5zaVi7OlE4-wr2bARk/0x125:1200x800/432x243/filters:format(jpg)/2026/12/15/6b21accd5c1d0696436455.jpg"
-  },
-  {
-   "t": "TEMOIGNAGE FRANCETV. \"Je ne sais pas si ma grossesse pourra aller jusqu'au bout\", confie Julie Martinez, l'élue socialiste violemment agressée à Clichy-la-Garenne",
-   "d": "Enceinte de cinq mois et demi lors de son agression, la conseillère municipale raconte avoir pris \"un coup de vélo\" dans le ventre. \"Aujourd'hui, ma grossesse est à haut risque\", confie-t-elle.",
-   "u": "https://www.franceinfo.fr/faits-divers/temoignage-francetv-je-ne-sais-pas-si-ma-grossesse-pourra-aller-jusqu-au-bout-julie-martinez-l-elue-socialiste-violemment-agressee-a-clichy-la-garenne-se-confie-a-france-2_8330619.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-15T20:06:41+00:00",
-   "img": "https://www.franceinfo.fr/pictures/QD0jCF8BAu-29PGc3NySfD3x3Zc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/15/6b21928c53a22792941126.jpg"
-  },
-  {
-   "t": "Benoît Bastien et Philippe Jeanne, deux cadres de l'arbitrage français, mis à pied à titre conservatoire par la FFF après avoir critiqué des arbitres",
-   "d": "Les deux hommes, dans la tourmente depuis quelques heures, ont été sanctionnés, mardi, par la Fédération française de football (FFF).",
-   "u": "https://www.franceinfo.fr/sports/foot/benoit-bastien-et-philippe-jeanne-deux-cadres-de-l-arbitrage-francais-mis-a-pied-a-titre-conservatoire-par-la-fff-apres-avoir-critique-des-arbitres_8330820.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-15T19:25:33+00:00",
-   "img": "https://www.franceinfo.fr/pictures/jtcoWnvd5WyfYnbNpnc1exVz8Lo/0x0:5211x2931/432x243/filters:format(jpg)/2026/12/15/6b21939e4dd44090673037.jpg"
   }
  ]
 }
