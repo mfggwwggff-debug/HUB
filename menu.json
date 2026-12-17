@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T07:42:48+00:00",
+ "at": "2026-12-17T11:45:20+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -8,72 +8,67 @@
  },
  "days": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "meals": [
     {
      "meal": "midi",
      "sections": [
       {
        "t": "Chaine express",
-       "items": [
-        "Toast mousse de canard",
-        "Gaufre au saumon fumé",
-        "Pavé de colin sauce beurre blanc",
-        "Pavé de saumon sauce beurre blanc",
-        "Purée mousseline",
-        "Haricots verts",
-        "Brie de Meaux",
-        "Buche aux fruits rouges",
-        "Clémentines"
-       ]
+       "items": [],
+       "closed": true
       },
       {
        "t": "Entrées Self",
        "items": [
-        "Toast mousse de canard",
-        "Gaufre au saumon fumé"
+        "Potage courgettes",
+        "Oeuf mayonnaise",
+        "Saumon fumé",
+        "Mousson de canard"
        ]
       },
       {
        "t": "Plat Self",
        "items": [
-        "Pavé de colin sauce beurre blanc",
-        "Pavé de saumon sauce beurre blanc",
-        "Galette orge chèvre",
-        "Purée mousseline",
-        "Haricots verts"
+        "Blé à l'indienne végé",
+        "Cordon bleu",
+        "Escalope viennoise",
+        "Poisson sauce beurre blanc",
+        "Boulgour",
+        "Légumes"
        ]
       },
       {
        "t": "Entrées Brasserie",
        "items": [
-        "Toast mousse de canard",
-        "Gaufre au saumon fumé"
+        "Potage courgettes",
+        "Oeuf mayonnaise",
+        "Saumon fumé",
+        "Mousson de canard"
        ]
       },
       {
        "t": "Desserts Self",
        "items": [
-        "Brie de Meaux",
-        "Buche aux fruits rouges",
-        "Clémentines"
+        "Bûche au chocolat",
+        "Fruits",
+        "Compote"
        ]
       },
       {
        "t": "Plats Brasserie",
        "items": [
-        "Pavé de colin sauce beurre blanc",
-        "Pavé de saumon sauce beurre blanc",
-        "Purée mousseline",
-        "Haricots verts"
+        "Pâtes sauce espagnole",
+        "Pâtes sauce fromage",
+        "Poisson cheddar"
        ]
       },
       {
        "t": "Desserts Brasserie",
        "items": [
-        "Brie de Meaux",
-        "Buche aux fruits rouges",
-        "Clémentines"
+        "Bûche au chocolat",
+        "Fruits",
+        "Compote"
        ]
       }
      ]
@@ -142,6 +137,16 @@
   },
   {
    "date": "2026-12-29",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [],
+     "msg": "Fermeture"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
    "meals": [
     {
      "meal": "midi",
