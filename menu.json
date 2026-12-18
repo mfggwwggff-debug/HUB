@@ -1,5 +1,5 @@
 {
- "at": "2026-12-18T09:09:59+00:00",
+ "at": "2026-12-18T11:26:19+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -8,7 +8,7 @@
  },
  "days": [
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "meals": [
     {
      "meal": "midi",
@@ -16,26 +16,26 @@
       {
        "t": "Chaine express",
        "items": [],
-       "closed": true
+       "nc": true
       },
       {
        "t": "Entrées Self",
        "items": [
-        "Potage courgettes",
+        "POTAGE COURGETTES",
         "Oeuf mayonnaise",
-        "Saumon fumé",
-        "Mousson de canard"
+        "Concombre",
+        "Tomate mozza",
+        "Surimi"
        ]
       },
       {
        "t": "Plat Self",
        "items": [
-        "Blé à l'indienne végé",
-        "Cordon bleu",
-        "Escalope viennoise",
-        "Poisson sauce beurre blanc",
-        "Boulgour",
-        "Légumes"
+        "Croque fromager vege",
+        "Poisson sauce citron",
+        "Tartiflette",
+        "Pâtes",
+        "Brunoise de légumes"
        ]
       },
       {
@@ -43,32 +43,31 @@
        "items": [
         "Potage courgettes",
         "Oeuf mayonnaise",
-        "Saumon fumé",
-        "Mousson de canard"
+        "Concombre",
+        "Tomate mozza",
+        "Surimi"
        ]
       },
       {
        "t": "Desserts Self",
        "items": [
-        "Bûche au chocolat",
-        "Fruits",
-        "Compote"
+        "Crème dessert",
+        "Cocktail de fruits"
        ]
       },
       {
        "t": "Plats Brasserie",
        "items": [
-        "Pâtes sauce espagnole",
+        "Pâtes sauce espagnol",
         "Pâtes sauce fromage",
-        "Poisson cheddar"
+        "Pâtes carbonara"
        ]
       },
       {
        "t": "Desserts Brasserie",
        "items": [
-        "Bûche au chocolat",
-        "Fruits",
-        "Compote"
+        "Crème dessert",
+        "Cocktail de fruits"
        ]
       }
      ]
@@ -147,6 +146,16 @@
   },
   {
    "date": "2026-12-30",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [],
+     "msg": "Fermeture"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "meals": [
     {
      "meal": "midi",
