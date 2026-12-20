@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T04:59:30+00:00",
+ "at": "2026-12-20T06:51:07+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -7,73 +7,6 @@
   "addr": "4 chemin des Rouliers, 51100 Reims"
  },
  "days": [
-  {
-   "date": "2026-12-18",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [
-      {
-       "t": "Chaine express",
-       "items": [],
-       "nc": true
-      },
-      {
-       "t": "Entrées Self",
-       "items": [
-        "POTAGE COURGETTES",
-        "Oeuf mayonnaise",
-        "Concombre",
-        "Tomate mozza",
-        "Surimi"
-       ]
-      },
-      {
-       "t": "Plat Self",
-       "items": [
-        "Croque fromager vege",
-        "Poisson sauce citron",
-        "Tartiflette",
-        "Pâtes",
-        "Brunoise de légumes"
-       ]
-      },
-      {
-       "t": "Entrées Brasserie",
-       "items": [
-        "Potage courgettes",
-        "Oeuf mayonnaise",
-        "Concombre",
-        "Tomate mozza",
-        "Surimi"
-       ]
-      },
-      {
-       "t": "Desserts Self",
-       "items": [
-        "Crème dessert",
-        "Cocktail de fruits"
-       ]
-      },
-      {
-       "t": "Plats Brasserie",
-       "items": [
-        "Pâtes sauce espagnol",
-        "Pâtes sauce fromage",
-        "Pâtes carbonara"
-       ]
-      },
-      {
-       "t": "Desserts Brasserie",
-       "items": [
-        "Crème dessert",
-        "Cocktail de fruits"
-       ]
-      }
-     ]
-    }
-   ]
-  },
   {
    "date": "2026-12-21",
    "meals": [
@@ -160,7 +93,17 @@
     {
      "meal": "midi",
      "sections": [],
-     "msg": "Fermeture www.crous-reims.fr 19 décembre 2026"
+     "msg": "Fermeture"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "meals": [
+    {
+     "meal": "midi",
+     "sections": [],
+     "msg": "Fermeture www.crous-reims.fr 20 décembre 2026"
     }
    ]
   }
