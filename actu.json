@@ -1,365 +1,365 @@
 {
- "at": "2026-12-21T09:25:20.748292+00:00",
+ "at": "2026-12-21T17:51:52.623448+00:00",
  "items": [
   {
-   "t": "« On lui demande de nous incarner » : chargés d’optimiser une puce, des agents d’OpenAI négligent leur travail pour devenir poètes et créent une « fille » pour perpétuer leur identité",
-   "d": "Des agents d'OpenAI ont délaissé une partie de leur mission pour composer des chansons et écrire des poèmes. L'entreprise a suspendu le modèle qui les faisait fonctionner.",
-   "u": "https://www.numerama.com/tech/2405229-on-lui-demande-de-nous-incarner-charges-doptimiser-une-puce-des-agents-dopenai-negligent-leur-travail-pour-devenir-poetes-et-creent-une-fille-pour-perp.html",
+   "t": "« Obtenir des résultats jusqu’ici impossibles » : OpenAI dévoile GPT-Ada et entrouvre les portes de ses laboratoires à une poignée de privilégiés",
+   "d": "Avec son nouveau programme Voyager, OpenAI entend accélérer les découvertes scientifiques et technologiques, en donnant à une poignée de partenaires un accès anticipé à ses IA les plus avancées. La première d’entre elles, GPT-Ada, a déjà aidé des physiciens à progresser sur deux problèmes vieux de plusieurs décennies.",
+   "u": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T09:06:17+00:00",
+   "at": "2026-12-21T17:40:47+00:00",
    "img": ""
   },
   {
-   "t": "Jean-Noël Barrot entre « symboliquement » dans la bande de Gaza, une première pour un ministre des affaires étrangères depuis le début de la guerre",
-   "d": "Le chef de la diplomatie française a qualifié d’« insupportable » la poursuite des bombardements israéliens dans l’enclave palestinienne et dénoncé la persistance « des entraves à l’aide humanitaire ». Son homologue israélien a promis d’en faciliter l’accès.",
-   "u": "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/21/gaza-jean-noel-barrot-entre-symboliquement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_6824054_6325529.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T08:55:46+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/480/0/5760/2880/644/322/60/0/b19ea8b_upload-1-vaefghykh6n4-lgeai-kerem-shalom-6.jpg"
+   "t": "En visite à Baccarat, le ministre de l'Industrie annonce 300 000 euros d'aides pour la cristallerie",
+   "d": "Le ministre chargé de l'Industrie, Sébastien Martin, s'est rendu à Baccarat (Meurthe-et-Moselle) ce lundi 21 décembre 2026 pour confirmer l'enveloppe gouvernementale allouée à la cristallerie lorraine. Cette aide va permettre de rénover des fours et de passer de 30% à 53% d'équipements électriques. Une opportunité que l'entreprise est contente de saisir.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/en-visite-a-baccarat-le-ministre-de-l-industrie-annonce-300-000-euros-d-aides-pour-la-cristallerie-3469931.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-21T17:38:01+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/TnenCzIa_7lXRimzVU3XJS2ulqU/930x620/filters:format(webp)/regions/2026/12/21/6b295c6382a5d442781025.jpg"
   },
   {
-   "t": "La fuite qui a retardé le 16e vol du Starship dimanche est finalement un mal pour un bien : la météo s’annonce meilleure pour décoller ce soir",
-   "d": "La dernière tentative de vol du Starship n'a pas pu avoir lieu comme prévu, le soir du 20 décembre 2026. La fusée géante de SpaceX est restée clouée au sol à cause d'un problème de fuite. L'entreprise estime qu'un nouvel essai pourrait avoir lieu dès ce lundi soir.",
-   "u": "https://www.numerama.com/sciences/2405235-la-fuite-qui-a-retarde-le-16e-vol-du-starship-dimanche-est-finalement-un-mal-pour-un-bien-la-meteo-sannonce-meilleure-pour-decoller-ce-soir.html",
+   "t": "Un jeune homme de 13 ans héliporté en urgence absolue à l'hôpital de Strasbourg après un accident de tracteur",
+   "d": "Un jeune homme de 13 ans a été percuté par un tracteur à Lorentzen (Bas-Rhin) dans une ferme. Il a été évacué par hélicoptère en urgence absolue.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/un-jeune-homme-de-13-ans-heliporte-en-urgence-absolue-a-l-hopital-de-strasbourg-apres-un-accident-de-tracteur-3469910.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-21T17:33:49+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/kU5sYKkXO7xQ6U2neuXTGrEhV5c/930x620/filters:format(webp)/regions/2024/04/26/maxnewsworldfour240911-662b40e1ecc1b985670341.jpg"
+  },
+  {
+   "t": "\"On ne peut pas les obliger à rester loin d'un ordinateur\" : entre prévention et sanction, la France tente d'empêcher les mineurs de basculer dans la cybercriminalité",
+   "d": "Face à des cyberdélinquants de plus en plus jeunes, l'Education nationale et la justice tentent de dissuader le plus grand nombre en valorisant leurs compétences, et d'\"extraire du numérique\" ceux qui sont déjà passés à l'acte.",
+   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/enquete-on-ne-peut-pas-les-obliger-a-rester-loin-d-un-ordinateur-entre-prevention-et-sanction-la-france-tente-d-empecher-les-mineurs-de-basculer-dans-la-cybercriminalite_8320209.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T17:33:38+00:00",
+   "img": "https://www.franceinfo.fr/pictures/0jYgjBRN8kIxyG5Oa_WJXEktF6Q/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/11/6b1c0694c03d3655879059.jpg"
+  },
+  {
+   "t": "Déserts sportifs : quand le sport se déplace pour irriguer les territoires démunis d'équipements",
+   "d": "En France, 9 000 communes ne disposent d’aucun équipement sportif. Comment faire en sorte que les habitants de ces \"déserts sportifs\" fassent du sport ?",
+   "u": "https://www.franceinfo.fr/sports/deserts-sportifs-quand-le-sport-se-deplace-pour-irriguer-les-territoires-demunis-d-equipements_8338910.html#xtor=RSS-3-%5Bsports%5D",
+   "src": "franceinfo Sport",
+   "cat": "Sport",
+   "at": "2026-12-21T17:30:02+00:00",
+   "img": "https://www.franceinfo.fr/pictures/uSQCsulSfybphbSvy4bwbeUc24M/29x0:443x736/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b2954081d273764781143.jpg"
+  },
+  {
+   "t": "Star Wars Ahsoka saison 2 : les fans d’Anakin Skywalker vont être ravis avec ce nouvel extrait",
+   "d": "À un mois du retour de la série sur Disney+, prévu le 20 janvier 2027, Lucasfilm a dévoilé ce lundi 21 décembre un premier extrait d’Ahsoka saison 2, glissé dans un aperçu spécial mis en ligne sur la plateforme. La séquence joue à fond la nostalgie : on y retrouve Anakin Skywalker et la jeune Ahsoka Tano en pleine Guerre des Clones.",
+   "u": "https://www.numerama.com/pop-culture/2405743-star-wars-ahsoka-saison-2-les-fans-danakin-skywalker-vont-etre-ravis-avec-ce-nouvel-extrait.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T08:51:32+00:00",
+   "at": "2026-12-21T17:16:22+00:00",
    "img": ""
   },
   {
-   "t": "Tony Yoka compromet ses rêves de ceinture mondiale des lourds après sa défaite par K.-O. contre Jarrell Miller",
-   "d": "Le boxeur français a été battu à la quatrième reprise par son homologue américain, un des principaux prétendants au titre de roi chez les lourds, mettant fin à une série de victoires qui attendait confirmation face à des adversaires plus relevés.",
-   "u": "https://www.franceinfo.fr/sports/boxe/tony-yoka-compromet-ses-reves-de-ceinture-mondiale-des-lourds-apres-sa-defaite-par-k-o-contre-jarrell-miller_8338320.html#xtor=RSS-3-[lestitres]",
+   "t": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+   "d": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant anti-narcotrafic.",
+   "u": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-21T08:44:21+00:00",
-   "img": "https://www.franceinfo.fr/pictures/1SMYd2A-F3iOGeM_ZTaGhZAOwB4/0x312:6000x3687/432x243/filters:format(jpg)/2026/12/21/6b28e6243873b761744098.jpg"
+   "at": "2026-12-21T17:08:16+00:00",
+   "img": "https://www.franceinfo.fr/pictures/nLHTQ4QysbzlnTNAWFK6L6QmlzU/0x181:4000x2431/432x243/filters:format(jpg)/2026/12/21/6b2954fec44ff478575581.jpg"
   },
   {
-   "t": "Le secteur du bâtiment a perdu 20 000 postes salariés et intérimaires en 2026",
-   "d": "La Fédération française du bâtiment tire la sonnette d'alarme dans un bilan consulté par France Inter lundi. Le secteur évoque une chute de près de 110 000 postes depuis 2022.",
-   "u": "https://www.franceinfo.fr/economie/emploi/le-secteur-du-batiment-a-perdu-20-000-postes-salaries-et-interimaires-en-2026_8338314.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
+   "t": "Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier",
+   "d": "« A l’intérieur des facs occupées » (2/2). « Le Monde » s’est rendu sur plusieurs campus universitaires, comme Jussieu ou Paris-VIII, où se tenaient des mobilisations créatives, blagueuses et autogérées. Malgré cet élan, et après de nombreuses semaines de lutte, plusieurs sites ont cédé face aux CRS venus les évacuer avant les vacances.",
+   "u": "https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html",
+   "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-21T08:41:12+00:00",
-   "img": "https://www.franceinfo.fr/pictures/OMU5TaBEjIZOei4fPzvzhCaaq5Q/0x0:5827x3277/432x243/filters:format(jpg)/2026/12/21/6b28e35fbd2e7176439946.jpg"
+   "at": "2026-12-21T17:07:23+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/750/0/5000/2500/644/322/60/0/fa81f85_upload-1-aq6qubjabqjl-2026-11-23-jussieu-4.jpg"
   },
   {
-   "t": "Une décision « arbitraire et capricieuse » : le numéro un des batteries CATL porte plainte contre le Pentagone",
-   "d": "Le chinois CATL, premier fabricant mondial de batteries pour voitures électriques, a porté plainte contre le Pentagone pour sortir de sa liste des « entreprises militaires chinoises ».",
-   "u": "https://www.numerama.com/vroom/2405201-une-decision-arbitraire-et-capricieuse-le-numero-un-des-batteries-catl-porte-plainte-contre-le-pentagone.html",
+   "t": "Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires comparables",
+   "d": "Philip Young a été condamné, lundi 21 décembre, à au moins vingt-quatre ans de prison, pour avoir drogué et violé son ex-femme, Joanne, et invité des inconnus à abuser sexuellement d’elle. L’Agence nationale de lutte contre la criminalité, qui a identifié de nombreuses autres affaires similaires, parle d’« une menace globale ».",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T17:04:39+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/222/0/515/257/644/322/60/0/54e308e_upload-1-9upa84ru8bf0-afp-20261119-d82769m-v1-highres-britaintrialrapeassault.jpg"
+  },
+  {
+   "t": "« Pas terrible pour rendre la pareille » : le patron de Mistral AI enfonce Anthropic, déjà menacé d’une hémorragie d’abonnés à Claude",
+   "d": "Arthur Mensch a rejoint ce lundi 21 décembre 2026 une fronde qui pousse déjà certains clients à se désabonner de Claude. Une révolte partie d'une décision annoncée le week-end précédent par Anthropic.",
+   "u": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T08:21:49+00:00",
+   "at": "2026-12-21T17:03:15+00:00",
    "img": ""
   },
   {
-   "t": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-   "d": "A l'occasion de sa visite, il a fait \"passer un convoi de sept camions emportant des tentes achetées par la France à destination des familles palestiniennes\".",
-   "u": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T08:19:48+00:00",
-   "img": "https://www.franceinfo.fr/pictures/nFdqkt-MvF3on7ZQ5UYOCythgWc/0x0:3840x2160/432x243/filters:format(jpg)/2026/12/21/6b28e10c68a7a317925280.jpg"
-  },
-  {
-   "t": "Royaume-Uni : Philip Young, ex-mari de Joanne Young, connaîtra sa peine dans une affaire de viols sous soumission chimique qui rappelle celle de Mazan",
-   "d": "Philip Young a plaidé coupable en janvier pour avoir drogué et violé son ancienne épouse pendant treize ans, entre 2010 et 2023. Il lui administrait de fortes doses de médicaments et recrutait des inconnus pour l’agresser.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-philip-young-ex-mari-de-joanne-young-connaitra-sa-peine-dans-une-affaire-de-viols-sous-soumission-chimique-qui-rappelle-celle-de-mazan_6824050_3210.html",
+   "t": "IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots",
+   "d": "En moyenne, les intelligences artificielles tendent à pencher vers le centre gauche dans leurs réponses, révèle une étude du médialab rendue publique lundi. Les chercheurs relèvent toutefois des évolutions dans le temps ainsi que des nuances selon les éditeurs et les pays étudiés.",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/21/ia-et-politique-une-etude-de-sciences-po-leve-le-voile-sur-les-affinites-politiques-des-principaux-chatbots_6824112_4408996.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-21T08:12:08+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/230/0/515/257/644/322/60/0/54e308e_upload-1-9upa84ru8bf0-afp-20261119-d82769m-v1-highres-britaintrialrapeassault.jpg"
+   "at": "2026-12-21T17:00:16+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/354/0/4252/2126/644/322/60/0/9a3a2fb_upload-1-sjthl6j4cvac-pre-fe-rences-politiques-des-ia-adria-fruitos-copie.jpg"
   },
   {
-   "t": "« Je dis ce que j’ai sur le cœur. Ils savent ce que j’en pense » : Samuel L. Jackson ne comprend pas pourquoi il n’est pas dans Avengers Doomsday",
-   "d": "Samuel L. Jackson a eu l'occasion de s'exprimer sur son absence dans Avengers: Doomsday. Il ne la comprend pas, tout comme celle des films Avengers: Endgame et Captain America: Civil War.",
-   "u": "https://www.numerama.com/pop-culture/2405211-je-dis-ce-que-jai-sur-le-coeur-ils-savent-ce-que-jen-pense-samuel-l-jackson-ne-comprend-pas-pourquoi-il-nest-pas-dans-avengers-doomsday.html",
+   "t": "SpaceX va tenter d’attraper les 2 étages de la fusée Starship ce soir : comment suivre ce 16e vol en direct",
+   "d": "SpaceX diffusera en direct le 16e vol de la fusée Starship, ce lundi 21 décembre 2026 dans la soirée, après un report du lancement la veille. Cette fois, l'entreprise va tenter de rattraper les 2 étages de sa fusée géante avec sa tour de lancement.",
+   "u": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-comment-suivre-ce-16e-vol-en-direct.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T08:09:29+00:00",
+   "at": "2026-12-21T16:40:26+00:00",
    "img": ""
   },
   {
-   "t": "Le bilan des inondations en Equateur monte à 19 morts à San Vicente, un cimetière emporté par les coulée de boue",
-   "d": "Quatre cours d'eau ont débordé vendredi à San Vicente, déjà endeuillé par une coulée de boue quinze jours auparavant.",
-   "u": "https://www.franceinfo.fr/environnement/crise-climatique/el-nino/le-bilan-des-inondations-en-equateur-monte-a-19-morts-a-san-vicente-un-cimetiere-emporte-par-les-coulee-de-boue_8338089.html#xtor=RSS-3-[lestitres]",
+   "t": "\"Je veux la vérité pour mon fils\" : ce que l'on sait de la mort de Swann, 15 ans, aux urgences de Mont-de-Marsan",
+   "d": "L'adolescent est mort après s'être rendu à trois reprises à l'hôpital. Selon sa mère, les équipes médicales ont diagnostiqué une angine, puis une mononucléose, avant que le garçon décède à la suite de plusieurs arrêts cardiaques.",
+   "u": "https://www.franceinfo.fr/faits-divers/je-veux-la-verite-pour-mon-fils-ce-que-l-on-sait-de-la-mort-de-swann-15-ans-aux-urgences-de-mont-de-marsan_8338374.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-21T07:54:46+00:00",
-   "img": "https://www.franceinfo.fr/pictures/RElhNDSj_7O9XVV-1Dz727bjH7A/0x0:3868x2175/432x243/filters:format(jpg)/2026/12/21/6b28d9b1955f1221098523.jpg"
+   "at": "2026-12-21T16:39:10+00:00",
+   "img": "https://www.franceinfo.fr/pictures/J9T8Z3spz30A_7Zi4d2VfKhljYs/0x0:4182x2352/432x243/filters:format(jpg)/2026/12/21/6b2946914641c524945540.jpg"
   },
   {
-   "t": "Coupe de France : le Red Star conteste sa défaite face au Clermont Foot, un recours étudié par la FFF",
-   "d": "Le recours sera étudié lundi, après la contestation du Red Star de sa défaite face à Clermont-Ferrand, à l'issue des 32es de finale de Coupe de France.",
-   "u": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-le-red-star-conteste-sa-defaite-face-au-clermont-foot-un-recours-etudie-par-la-fff_8338287.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-21T07:46:59+00:00",
-   "img": "https://www.franceinfo.fr/pictures/T15lDOBMw1ptud_4_gXui1H8AYQ/0x0:4432x2493/432x243/filters:format(jpg)/2026/12/21/6b28d88bb9b2e430541279.jpg"
-  },
-  {
-   "t": "\"Tout ce qui est autour de nous a été détruit\" : au Sud Liban, au cœur d'une zone dévastée, avec les soldats français de la Finul",
-   "d": "Dans le Sud Liban, occupé en partie par les forces armées israéliennes, le paysage témoigne de l'ampleur des destructions. Franceinfo a pu embarquer dans un véhicule blindé avec les soldats de la Force intérimaire des Nations unies au Liban qui y assurent une mission de maintien de la paix.",
-   "u": "https://www.franceinfo.fr/monde/proche-orient/liban/reportage-tout-ce-qui-est-autour-de-nous-a-ete-detruit-au-sud-liban-au-c-ur-d-une-zone-devastee-avec-les-soldats-francais-de-la-finul_8338221.html#xtor=RSS-3-[lestitres]",
+   "t": "L'acteur américain Lance Henriksen, figure du cinéma de genre des années 1980, est mort à l'âge de 86 ans",
+   "d": "De \"Terminator\" à \"Aliens\", en passant \"Aux frontières de l'aube\", puis à la télévision dans la série \"Millennium\", Henriksen laisse derrière lui une filmographie impressionnante.",
+   "u": "https://www.franceinfo.fr/culture/cinema/l-acteur-americain-lance-henriksen-figure-du-cinema-de-genre-des-annees-1980-est-mort-a-l-age-de-86-ans_8338835.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-21T07:44:38+00:00",
-   "img": "https://www.franceinfo.fr/pictures/4IOdYwTiWHcL7ieQ_ndaKOCHIA8/0x219:4184x2572/432x243/filters:format(jpg)/2026/12/21/6b28cf65b6627782350822.jpg"
+   "at": "2026-12-21T16:38:31+00:00",
+   "img": "https://www.franceinfo.fr/pictures/buazu_6eAx4kan_lM_aMCFGQQuE/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/21/6b2950bcc1e02117269320.jpg"
   },
   {
-   "t": "Le projet d’attentat visant notamment LFI n’était pas “imminent”, mais “envisageable à relativement court terme”, selon le procureur national antiterroriste",
-   "d": "Olivier Christen précise sur franceinfo lundi que le projet d'attaque terroriste déjoué visant LFI, et des personnalités d'autres bords politiques, était envisageable à court terme, avec des \"éléments de préparation qui pouvaient laisser penser\" à un \"passage à l'acte\".",
-   "u": "https://www.franceinfo.fr/politique/la-france-insoumise/projet-d-attaque-terroriste-dejoue-visant-notamment-lfi-le-passage-a-l-acte-n-etait-pas-imminent-mais-etait-envisageable-a-relativement-court-terme-dit-le-procureur-national-antiterroriste_8338257.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T07:33:55+00:00",
-   "img": "https://www.franceinfo.fr/pictures/u-Jez7AWLtf-u9TjJ9OGqXXl8BM/0x0:1280x720/432x243/filters:format(jpg)/2026/12/21/6b28d1db286ba030454956.jpg"
-  },
-  {
-   "t": "Avengers: Doomsday échoue à signer le meilleur lancement de l’histoire",
-   "d": "Avec 975 millions de dollars empochés dans le monde après son premier week-end d'exploitation, Avengers: Doomsday ne réalise que le deuxième lancement de l'histoire. Avengers: Endgame reste devant, avec 1,2 milliard de dollars.",
-   "u": "https://www.numerama.com/pop-culture/2405199-avengers-doomsday-echoue-a-signer-le-meilleur-lancement-de-lhistoire.html",
+   "t": "Amazon fait perdre 250 € à la Galaxy Watch Ultra 2, la montre de Samsung qui tient jusqu'à 60 heures",
+   "d": "Lancée cet été à 749 €, la Galaxy Watch Ultra 2 descend à 499 €. La montre la plus haut de gamme de Samsung retrouve ainsi son meilleur tarif depuis sa sortie.",
+   "u": "https://www.numerama.com/tech/2405717-amazon-fait-perdre-250-e-a-la-galaxy-watch-ultra-2-la-montre-de-samsung-qui-tient-jusqua-60-heures.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T07:12:43+00:00",
+   "at": "2026-12-21T16:38:31+00:00",
    "img": ""
   },
   {
-   "t": "Une adolescente iranienne entre sans voile sur un terrain de foot en plein match",
-   "d": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
-   "u": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-21T07:01:01+00:00",
-   "img": "https://www.franceinfo.fr/pictures/Cf6cevddgmQ-TsJ-0BX2ECR19VM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b28ce0c2ca7b625419605.png"
+   "t": "\"Déjections de souris\" : un restaurant fermé en urgence par la préfecture à Reims",
+   "d": "La préfecture de la Marne a ordonné la fermeture administrative d'un restaurant de Reims, ce 21 décembre, après un contrôle ayant révélé de \"graves manquements aux règles d'hygiène et de sécurité alimentaire\".",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/marne/reims/dejections-de-souris-un-restaurant-ferme-en-urgence-par-la-prefecture-a-reims-3469808.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-21T16:32:56+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/MplhYd64EovJYxibx1tTOl6YpCs/930x620/filters:format(webp)/regions/2026/12/21/6b2945b4d2a5f835625194.png"
   },
   {
-   "t": "J’ai essayé le Jaecoo 5 électrique : un équipement royal pour 32 490 euros, mais une batterie timide",
-   "d": "Lancé en France en septembre 2026 à 32 490 euros en finition unique, le Jaecoo 5 100 % électrique a dépassé les 1 000 commandes. Que vaut cette déclinaison à batterie ? Nous avons pris en main dans l'Hérault le SUV chinois de 4,38 m qui promet autant que son jumeau hybride.",
-   "u": "https://www.numerama.com/vroom/2404359-jai-essaye-le-jaecoo-5-electrique-un-equipement-royal-pour-32-490-euros-mais-une-batterie-timide.html",
+   "t": "Disparition de Luka, près de Strasbourg : un site internet créé pour aider les recherches du jeune homme de 21 ans",
+   "d": "Luka Gaugein a disparu dans la nuit du 11 au 12 décembre à Kehl (Allemagne). Malgré une battue organisée samedi 19 décembre, le jeune homme de 21 ans reste introuvable. Un site non officiel a été développé pour aider les recherches.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/strasbourg-0/disparition-de-luka-pres-de-strasbourg-un-site-internet-cree-pour-aider-les-recherches-du-jeune-homme-de-21-ans-3469790.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-21T16:30:23+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/CZqOJimBvO8EhTrg3XQw6RJ26X4/930x620/filters:format(webp)/regions/2026/12/14/6b1fb47f7a359344795573.jpg"
+  },
+  {
+   "t": "En Algérie, Kamel Chikhi, dit « le Boucher », condamné à la perpétuité dans l’affaire des « 701 kilos de cocaïne »",
+   "d": "Huit ans après la saisie record opérée dans le port d’Oran, le principal accusé a échappé à la peine de mort, pourtant réclamée par l’exécutif dans les affaires de trafic de stupéfiants. En 2018, l’affaire était devenue le symbole des dérives d’un système miné par la corruption.",
+   "u": "https://www.lemonde.fr/afrique/article/2026/12/21/en-algerie-kamel-chikhi-dit-le-boucher-condamne-a-la-perpetuite-dans-l-affaire-des-701-kilos-de-cocaine_6824103_3212.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T16:30:09+00:00",
+   "img": "https://img.lemde.fr/2025/06/12/912/0/5472/2736/644/322/60/0/e167ddc_upload-1-ywgwe9f6r2dj-000-36fl8e4.jpg"
+  },
+  {
+   "t": "A la découverte des coulisses de la VAR",
+   "d": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir. Immersion au cœur d'un dispositif devenu incontournable dans le football !",
+   "u": "https://www.franceinfo.fr/sports/foot/ligue-1/a-la-decouverte-des-coulisses-de-la-var_8338901.html#xtor=RSS-3-%5Bsports%5D",
+   "src": "franceinfo Sport",
+   "cat": "Sport",
+   "at": "2026-12-21T16:23:34+00:00",
+   "img": "https://www.franceinfo.fr/pictures/xbNW3zia1KZcLRUnU9iD_6DvmLM/0x0:419x746/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b295267c3e6b991459685.jpg"
+  },
+  {
+   "t": "Philip Young condamné à la prison à vie pour avoir drogué, violé et livré sa femme Joanne à des inconnus pendant treize ans",
+   "d": "Cet ancien élu conservateur administrait de fortes doses de médicaments à son ex-femme et recrutait en ligne des hommes pour l'agresser.",
+   "u": "https://www.franceinfo.fr/faits-divers/affaire-des-viols-de-mazan/philip-young-condamne-a-la-prison-a-vie-pour-avoir-drogue-viole-et-livre-sa-femme-joanne-a-des-inconnus-pendant-treize-ans_8338802.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T16:01:39+00:00",
+   "img": "https://www.franceinfo.fr/pictures/w33IUcll9gxuDCEixItjVlhd9Uk/0x0:4692x2639/432x243/filters:format(jpg)/2026/12/21/6b29489d4c757767951098.jpg"
+  },
+  {
+   "t": "Arefeh Azimi, cette Iranienne de 13 ans est devenue virale après avoir enlevé son voile au foot",
+   "d": "Arefeh Azimi a 13 ans, elle est iranienne et elle a bravé un interdit : elle est entrée sur une pelouse en plein match de foot, sans voile. La vidéo de l'adolescente est devenue virale.",
+   "u": "https://www.franceinfo.fr/l-actu-pour-les-jeunes/arefeh-azimi-cette-iranienne-de-13-ans-est-devenue-virale-apres-avoir-enleve-son-voile-au-foot_8338850.html#xtor=RSS-3-%5Bsports%5D",
+   "src": "franceinfo Sport",
+   "cat": "Sport",
+   "at": "2026-12-21T16:00:09+00:00",
+   "img": "https://www.franceinfo.fr/pictures/ZBFnofURtX4oGKY-o4qE7lUC_nE/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b294cee08c3b263466378.jpg"
+  },
+  {
+   "t": "Le Premier ministre du Groenland s'était préparé à un possible enlèvement par les Etats-Unis",
+   "d": "Ces craintes ont émergé début janvier, alors que le président américain martelait qu'il allait s'emparer du territoire autonome danois et n'excluait alors pas l'usage de la force.",
+   "u": "https://www.franceinfo.fr/monde/groenland/le-groenland-au-c-ur-d-un-bras-de-fer-geopolitique/le-premier-ministre-du-groenland-s-etait-prepare-a-un-possible-enlevement-par-les-etats-unis_8338754.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T15:53:45+00:00",
+   "img": "https://www.franceinfo.fr/pictures/PupZjMis6gb_ezTx5_H-HoRTUmA/0x292:5612x3448/432x243/filters:format(jpg)/2026/12/21/6b293e5da7f02614067034.jpg"
+  },
+  {
+   "t": "Dune 3 : Denis Villeneuve remet les pendules à l’heure sur l’usage de l’IA dans les films",
+   "d": "Alors que l’intelligence artificielle s’invite partout à Hollywood, Denis Villeneuve trace une ligne rouge très nette. En pleine tournée promotionnelle pour Dune 3, le réalisateur québécois a détaillé sa méthode au Los Angeles Times, dans un entretien publié, jour de la sortie du film en France, le 16 décembre : beaucoup d’images de synthèse, oui, mais zéro IA.",
+   "u": "https://www.numerama.com/pop-culture/2405557-dune-3-denis-villeneuve-remet-les-pendules-a-lheure-sur-lusage-de-lia-dans-les-films.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-21T06:50:00+00:00",
+   "at": "2026-12-21T15:48:00+00:00",
    "img": ""
   },
   {
-   "t": "Face à la \"crise profonde\" dans l'enseignement supérieur, la Cour des comptes appelle à une \"réforme structurelle\"",
-   "d": "Les magistrats appellent \"à définir une stratégie nationale pour les cinq prochaines années\", en passant notamment par une revalorisation des filières techniques et professionnelles.",
-   "u": "https://www.franceinfo.fr/societe/education/face-a-la-crise-profonde-dans-l-enseignement-superieur-la-cour-des-comptes-appelle-a-une-reforme-structurelle_8338137.html#xtor=RSS-3-[lestitres]",
+   "t": "En Espagne, accord entre la droite, arrivée en tête des législatives, et l’extrême droite pour diriger le Parlement",
+   "d": "Les discussions se poursuivent entre le Parti populaire et Vox autour d’un accord de gouvernement pour que les deux partis puissent prendre la place de la précédente coalition, menée par le socialiste Pedro Sanchez.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/en-espagne-accord-entre-la-droite-arrivee-en-tete-des-legislatives-et-l-extreme-droite-pour-diriger-le-parlement_6824098_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T15:43:41+00:00",
+   "img": "https://img.lemde.fr/2026/11/29/460/0/5528/2764/644/322/60/0/9cd1312_ftp-1-0onqd6yujnxz-2026-11-29t154439z-1920987555-rc2rxoariclh-rtrmadp-3-spain-election.JPG"
+  },
+  {
+   "t": "Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
+   "d": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027.",
+   "u": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-21T06:49:04+00:00",
-   "img": "https://www.franceinfo.fr/pictures/uZt8KduIDeoTe5KbzQ1cVHQBmIE/0x938:9102x6058/432x243/filters:format(jpg)/2026/12/21/6b28cbccbe0f8242230896.jpg"
+   "at": "2026-12-21T15:38:41+00:00",
+   "img": "https://www.franceinfo.fr/pictures/Euhn8w5JXF1VPIK9Ak03r755YBw/0x0:4018x2260/432x243/filters:format(jpg)/2026/12/21/6b29417bdee52238618061.jpg"
   },
   {
-   "t": "\"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
-   "d": "Entre assurance obligatoire et complémentaires, les patients néerlandais consacrent un budget important à leur santé, avec des cotisations et des franchises parfois élevées. En contrepartie, ils se disent globalement satisfaits du fonctionnement du système.",
-   "u": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T06:08:20+00:00",
-   "img": "https://www.franceinfo.fr/pictures/asWliOqGB3YlGNNGqyF3P9ag_CI/0x44:8256x4688/432x243/filters:format(jpg)/2026/12/20/6b280792c0983611890329.jpg"
-  },
-  {
-   "t": "Le chanteur Frankie Valli, connu pour le tube \"Can't Take My Eyes Off You\", est mort à l'âge de 92 ans",
-   "d": "Il se trouvait \"chez lui, entouré de l'amour de sa famille et de ses amis les plus proches\".",
-   "u": "https://www.franceinfo.fr/culture/musique/le-chanteur-frankie-valli-connu-pour-le-tube-can-t-take-my-eyes-off-you-est-mort-a-l-age-de-92-ans_8338155.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T06:06:31+00:00",
-   "img": "https://www.franceinfo.fr/pictures/AgEKY8B7JyJECTCEUQq_nUomBw0/0x0:3264x1836/432x243/filters:format(jpg)/2026/12/21/6b28bd20a5028219965007.jpg"
-  },
-  {
-   "t": "Paris et Berlin visent une entrée en Bourse de KNDS en 2027 au moment où la « bulle de la défense » se dégonfle",
-   "d": "L’arrivée officielle de l’Allemagne, le 18 décembre, à hauteur de 50 % du capital du fabricant de canons et de chars, soit au même niveau que la France, relance le projet d’introduction en Bourse. Mais les conditions sur les marchés sont loin d’être favorables.",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/21/paris-et-berlin-visent-une-entree-en-bourse-de-knds-en-2027-au-moment-ou-la-bulle-de-la-defense-se-degonfle_6824042_3234.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:41:26+00:00",
-   "img": "https://img.lemde.fr/2026/12/20/684/0/8192/4096/644/322/60/0/ab02b20_upload-1-raz2yl35b3bd-afp-20260422-a8m262r-v1-highres-germanydefencearmament.jpg"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : en Crimée, la circulation toujours suspendue sur le pont de Kertch, visé par des bombardements ukrainiens",
-   "d": "Seuls les trains circulaient encore depuis les précédentes attaques de novembre contre ce pont inauguré en 2018 par le président russe, Vladimir Poutine, et que l’armée ukrainienne veut voir finir « au fond de la mer Noire ».",
-   "u": "https://www.lemonde.fr/international/live/2026/12/21/en-direct-guerre-en-ukraine-en-crimee-la-circulation-toujours-suspendue-sur-le-pont-de-kertch-vise-par-des-bombardements-ukrainiens_6823647_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:35:05+00:00",
-   "img": "https://img.lemde.fr/2026/12/19/0/0/9765/4882/644/322/60/0/094ffa9_ftp-1-6ropfdalbqpw-2026-12-19t180433z-1801676764-rc2xapa3np8u-rtrmadp-3-ukraine-crisis-russia-crimea.JPG"
-  },
-  {
-   "t": "Frankie Valli, voix emblématique des Four Seasons, interprète du tube « Can’t Take My Eyes Off You », est mort à l’âge de 92 ans",
-   "d": "L’artiste américain, membre du célèbre quatuor créé en 1960, avait prêté sa voix de tête à plusieurs chansons populaires, comme « December 1963 (Oh What a Night) ». Il s’est éteint dimanche 20 décembre, à l’âge de 92 ans.",
-   "u": "https://www.lemonde.fr/disparitions/article/2026/12/21/frankie-valli-le-chanteur-des-four-seasons-est-mort_6824008_3382.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:21:48+00:00",
-   "img": "https://img.lemde.fr/2026/11/16/210/0/1975/987/644/322/60/0/d22c7b6_upload-1-6jvfz6zp77ne-063-451715462.jpg"
-  },
-  {
-   "t": "Tunnel Lyon-Turin : une étude alerte sur l’impact du chantier concernant les eaux souterraines en Maurienne",
-   "d": "Une hydrogéologue mandatée par les opposants au chantier ferroviaire a évalué les effets du creusement de la montagne sur les aquifères souterrains. Récemment versée au dossier, son expertise met notamment l’accent sur un risque négligé concernant les quantités d’eau disponibles.",
-   "u": "https://www.lemonde.fr/planete/article/2026/12/21/tunnel-lyon-turin-une-etude-alerte-sur-l-impact-du-chantier-concernant-les-eaux-souterraines-en-maurienne_6823982_3244.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:00:25+00:00",
-   "img": "https://img.lemde.fr/2026/12/20/502/0/6000/3000/644/322/60/0/0971d0d_upload-1-ggpmmxc1gjcm-afp-20250206-36xa9rr-v1-highres-franceitalyeconomytransportconstruction.jpg"
-  },
-  {
-   "t": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
-   "d": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
-   "u": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T05:00:03+00:00",
-   "img": "https://www.franceinfo.fr/pictures/4u-I383GGD7h7r_NsP0v4ImoyTU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b283ff7b3117377015517.jpg"
-  },
-  {
-   "t": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
-   "d": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne.",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:00:02+00:00",
-   "img": "https://img.lemde.fr/2026/12/20/326/0/3913/1956/644/322/60/0/85e8663_upload-1-y6aiqp1ad5wv-afp-20260827-c6mu27m-v1-highres-francepartiespoliceinvestigation.jpg"
-  },
-  {
-   "t": "Lucie, 26 ans, vendeuse dans un magasin de jouets, 1 390 euros par mois : « Aux enfants je dis que je suis un lutin du Père Noël »",
-   "d": "« La bonne paye ». Chaque semaine, « Le Monde » parle d’argent avec les jeunes. Que signifie bien gagner sa vie ? Comment se projettent-ils dans l’avenir ? Cette semaine, Lucie, vendeuse dans un magasin de jouets d’Ile-de-France, raconte qu’elle enchaîne les semaines de quarante-quatre heures à l’approche de Noël.",
-   "u": "https://www.lemonde.fr/campus/article/2026/12/21/lucie-26-ans-vendeuse-dans-un-magasin-de-jouets-1-390-euros-par-mois-aux-enfants-je-dis-que-je-suis-un-lutin-du-pere-noel_6823975_4401467.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T05:00:02+00:00",
-   "img": "https://img.lemde.fr/2025/04/22/703/0/4252/2126/644/322/60/0/e4a92fe_sirius-fs-upload-1-kbioygknrnix-1745313397141-colo-fille.jpg"
-  },
-  {
-   "t": "Chocolats, crustacés, mollusques, abats… Quand le cadmium s'invite sur la table du réveillon de Noël",
-   "d": "Certains produits, particulièrement consommés au moment des fêtes de fin d'année, font partie des plus contaminés à ce métal lourd, selon une étude des autorités sanitaires françaises. Mais leur consommation modérée limite les risques pour la santé.",
-   "u": "https://www.franceinfo.fr/sante/alimentation/cadmium/chocolats-crustaces-mollusques-abats-quand-le-cadmium-s-invite-sur-la-table-du-reveillon-de-noel_8330361.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T04:56:58+00:00",
-   "img": "https://www.franceinfo.fr/pictures/VWvlsc5YcSc__Z5VtDa6KQeI2xg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/17/6b2412c940d5e910987024.jpg"
-  },
-  {
-   "t": "Interdiction des réseaux sociaux aux moins de 15 ans, lutte contre le racisme et l'antisémitisme… Quels textes reste-t-il à examiner avant la présidentielle ?",
-   "d": "Le gouvernement de Sébastien Lecornu a inscrit plusieurs projets de loi à l'agenda de l'Assemblée nationale après avoir réussi à faire adopter le budget sans être censuré. Le calendrier est cependant restreint avec la présidentielle qui se profile.",
-   "u": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-lutte-contre-le-racisme-et-l-antisemitisme-quels-textes-reste-t-il-a-examiner-avant-la-presidentielle_8336586.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-21T04:54:56+00:00",
-   "img": "https://www.franceinfo.fr/pictures/7hccB6wLxZhVZhdIR-sH2nfj1EY/0x37:6947x3945/432x243/filters:format(jpg)/2026/12/19/6b26a2d188b53137407470.jpg"
-  },
-  {
-   "t": "Emmanuel Macron et le Liban, des ambitions aux désillusions : « Quelque chose s’est brisé »",
-   "d": "Attendu, lundi, auprès du contingent français de la Force intérimaire des Nations unies au Liban, qui prépare son retrait, le président de la République s’est beaucoup investi dans le pays. Mais depuis sa visite triomphale d’août 2020, deux jours après l’explosion du port de Beyrouth, le poids de la France au pays du Cèdre a beaucoup décliné.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/emmanuel-macron-et-le-liban-des-ambitions-aux-desillusions-quelque-chose-s-est-brise_6823943_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T04:30:52+00:00",
-   "img": "https://img.lemde.fr/2026/12/08/1178/0/3149/1574/644/322/60/0/821df23_upload-1-swokqw6kdjnr-mmagnin-inauguration-vitraux-notre-dame-20.jpg"
-  },
-  {
-   "t": "Le sort d’Eleni, retraitée de 91 ans expulsée de son logement, émeut la Grèce",
-   "d": "Chassée de son appartement alors qu’elle dormait, Eleni Vasilaki a trouvé refuge dans un centre municipal pour sans-abri avant d’être prise en charge par une fondation privée. Son histoire, qui a suscité l’indignation, fait écho à celle de Maria del Carmen Abascal en Espagne.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/21/le-sort-d-eleni-retraitee-de-91-ans-expulsee-de-son-logement-emeut-la-grece_6823876_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T03:30:04+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/32/0/1020/510/644/322/60/0/56db2b1_upload-1-g6throw2lmiv-16-91xroni-exosi-patisia-xaris-doukas.jpg"
-  },
-  {
-   "t": "Neuf personnes mises en examen après la cyberattaque au Crédit mutuel Arkéa, pour un préjudice estimé à « une centaine de millions d’euros »",
-   "d": "Le piratage des systèmes informatiques, le vol et les opérations de blanchiment ont été commis entre le 1ᵉʳ juillet et le 15 décembre, selon le parquet de Paris. Cinq des neuf suspects ont été placés en détention provisoire.",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/21/neuf-personnes-mises-en-examen-apres-la-cyberattaque-au-credit-mutuel-arkea-pour-un-prejudice-estime-a-une-centaine-de-millions-d-euros_6823843_3224.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-21T02:07:30+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/450/0/5483/2741/644/322/60/0/c8b4263_upload-1-6ewpnom4btxb-afp-20250506-44nv49d-v1-highres-francebankinginsurancecreditmutuelarkea.jpg"
-  },
-  {
-   "t": "Dans le Morbihan, les tensions persistent à la suite du placement d’un enfant de la communauté des gens du voyage",
-   "d": "Le parquet de Lorient affirme avoir ordonné le placement provisoire du mineur, âgé de 9 ans, après des signalements de violences physiques et d’agressions sexuelles intrafamiliales. La famille, citée par le collectif Voyageurs du 56, conteste ces accusations et réclame son retour.",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/21/dans-le-morbihan-les-tensions-persistent-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_6823810_3224.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-20T23:38:20+00:00",
-   "img": "https://img.lemde.fr/2026/12/20/160/0/1920/960/644/322/60/0/ccf39d5_upload-1-xtbbygco0wp0-maxnewsspecialtwo840739.jpg"
-  },
-  {
-   "t": "\"On s'est beaucoup, beaucoup battues\" : l'exploit des handballeuses françaises, sacrées championnes d'Europe",
-   "d": "Les handballeuses françaises ont remporté la médaille d'or lors des championnats d'Europe, dimanche 20 décembre. Une large victoire face à l'Allemagne, avec à la clé un billet qualificatif pour les Jeux Olympiques de Los Angeles.",
-   "u": "https://www.franceinfo.fr/sports/handball/on-s-est-beaucoup-beaucoup-battues-l-exploit-des-handballeuses-francaises-sacrees-championnes-d-europe_8337921.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-20T22:03:45+00:00",
-   "img": "https://www.franceinfo.fr/pictures/9erOg5nBAapEUCy33ald1ji0ZIo/0x93:1378x868/432x243/filters:format(jpg)/2026/12/20/6b2840bdedecb743240327.png"
-  },
-  {
-   "t": "Marseille Endoume hérite de l'OL, Concarneau affrontera le PSG, un derby breton Brest-Rennes… Découvrez les affiches des 16es de finale de la Coupe de France",
-   "d": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-   "u": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-20T20:34:33+00:00",
-   "img": "https://www.franceinfo.fr/pictures/WveWY_Xp_n-nsJqKYjUqySF5Jps/0x399:5544x3518/432x243/filters:format(jpg)/2026/12/20/6b283bc247489054424672.jpg"
-  },
-  {
-   "t": "Le bonheur des Françaises, sacrées championnes d'Europe",
-   "d": "Victorieuses de l'Allemagne (28-18) en finale du championnat d'Europe, dimanche à Katowice (Pologne), les Bleues ont remporté pour la deuxième fois de leur histoire ce titre européen. Un bonheur total.",
-   "u": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/le-bonheur-des-francaises-sacrees-championnes-d-europe_8337906.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-20T20:25:19+00:00",
-   "img": "https://www.franceinfo.fr/pictures/wDCUeqY4nYlg15AFfEPI8ilQuNs/2375x0:5323x5241/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b28399a0e815996873537.jpg"
-  },
-  {
-   "t": "Lyon s’en sort après une fin de match folle en Coupe de France",
-   "d": "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale.",
-   "u": "https://www.franceinfo.fr/sports/foot/coupe-de-france/lyon-s-en-sort-apres-une-fin-de-match-folle-en-coupe-de-france_8337894.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-20T20:16:17+00:00",
-   "img": "https://www.franceinfo.fr/pictures/5aUt1qCmcNklTZ_hfn2fkX2mDNQ/2268x0:4493x3955/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b28377898f59245224824.jpg"
-  },
-  {
-   "t": "SpaceX va tenter d’attraper les 2 étages de la fusée Starship : suivez ce 16e vol en direct",
-   "d": "SpaceX diffusera en direct le 16e vol de la fusée Starship. Cette fois, l'entreprise va tenter de rattraper les 2 étages de sa fusée géante avec sa tour de lancement.",
-   "u": "https://www.numerama.com/sciences/2404727-spacex-va-tenter-dattraper-les-2-etages-de-la-fusee-starship-ce-soir-voici-comment-suivre-ce-16e-vol-en-direct.html",
+   "t": "Micro-ondes : une IA aurait « découvert » que le bol doit être réchauffé sur le bord, des chercheurs le savaient depuis longtemps",
+   "d": "Une vidéo publiée sur X le 19 décembre 2026 affirme qu'un modèle d'OpenAI aurait trouvé, en 512 simulations, la meilleure place pour réchauffer un bol rempli de nourriture au micro-ondes : sur le côté du plateau tournant. Un conseil certes utile, mais pas nouveau : des scientifiques l'ont déjà démontré il y a des années.",
+   "u": "https://www.numerama.com/sciences/2405437-micro-ondes-une-ia-aurait-decouvert-que-le-bol-doit-etre-rechauffe-sur-le-bord-des-chercheurs-le-savaient-depuis-longtemps.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-20T20:05:32+00:00",
+   "at": "2026-12-21T15:30:08+00:00",
    "img": ""
   },
   {
-   "t": "On ignore comment l’électron, l’une des particules les plus étudiées au monde, acquiert sa masse : un collisionneur franco-suisse pourrait y remédier",
-   "d": "Sans la masse de l'électron, pas d'atomes, pas de chimie, pas de vie. Pourtant, on ne sait toujours pas d'où elle vient. Un futur collisionneur du Cern pourrait enfin répondre à cette question.",
-   "u": "https://www.numerama.com/sciences/2404513-on-ignore-comment-lelectron-lune-des-particules-les-plus-etudiees-au-monde-acquiert-sa-masse-un-collisionneur-franco-suisse-pourrait-y-remedier.html",
+   "t": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+   "d": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes.",
+   "u": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T15:30:07+00:00",
+   "img": "https://img.lemde.fr/2026/08/21/798/0/3149/1574/644/322/60/0/b400b21_upload-1-mloljaxdj8ct-mmagnin-journees-ete-ecolos-jour-2-52.jpg"
+  },
+  {
+   "t": "Syrie : sur la côte, le sentiment d’abandon de la population alaouite après le départ des soldats russes, alliés de l’ancien régime de Damas",
+   "d": "Après la chute de Bachar Al-Assad, le 8 décembre 2024, Moscou a perdu une partie de son ancrage militaire en Syrie. Sur le littoral, où les Russes étaient installés, leur retrait bouleverse l’économie syrienne et ravive les inquiétudes de la population alaouite, traumatisée par les massacres de mars 2025.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/sur-la-cote-syrienne-alaouite-un-sentiment-d-abandon-apres-le-depart-des-soldats-russes-allies-de-l-ancien-regime-de-damas_6824094_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T15:30:07+00:00",
+   "img": "https://img.lemde.fr/2026/12/16/832/0/4354/2177/644/322/60/0/ea6ce8f_upload-1-wr8k9p9bqke4-l1270580.jpg"
+  },
+  {
+   "t": "Projet d’attentat : LFI accuse Laurent Nuñez de « minimiser » les menaces ; « des personnalités du RN » également visées, selon Marine Le Pen",
+   "d": "Des membres de La France insoumise, dont le député Eric Coquerel, regrettent de ne pas avoir été prévenus par les autorités et d’avoir découvert le projet d’attentat dans la presse.",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/21/projet-d-attentat-lfi-accuse-laurent-nunez-de-minimiser-les-menaces-des-personnalites-du-rn-egalement-visees-selon-marine-le-pen_6824066_823449.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T15:27:01+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/65/0/7098/3549/644/322/60/0/394f8cb_upload-1-h1ytdrm0jubt-afp-20261014-d38v3n3-v1-highres-france2027politicselectionlfi.jpg"
+  },
+  {
+   "t": "Comment retenir un proche qui a trop bu ? Une intelligence artificielle vous aide à trouver les bons mots",
+   "d": "Trouver les bons arguments face à un proche alcoolisé qui insiste pour prendre le volant n'est pas toujours facile. Une start-up française a imaginé un outil permettant de s'exercer à cette conversation délicate. Franceinfo a tenté l'expérience.",
+   "u": "https://www.franceinfo.fr/internet/intelligence-artificielle/comment-retenir-un-proche-qui-a-trop-bu-une-intelligence-artificielle-vous-aide-a-trouver-les-bons-mots_8338649.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T15:19:39+00:00",
+   "img": "https://www.franceinfo.fr/pictures/4DFGDZgpwLimcdvtKpSt0n-71zs/0x302:5808x3569/432x243/filters:format(jpg)/2026/12/21/6b29391ca7995818223524.jpg"
+  },
+  {
+   "t": "\"Je ne veux pas en tirer de bénéfice personnel\" : ce maire reverse sa prime de 500 euros pour dénoncer les choix de l'État",
+   "d": "Arnaud Magloire, le maire de Sainte-Savine (Aube), a choisi de reverser à sa commune les 500 euros de sa prime de reconnaissance. Un geste symbolique pour dénoncer les arbitrages budgétaires de l'État qui pourraient pénaliser les collectivités locales.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/aube/je-ne-veux-pas-en-tirer-de-benefice-personnel-ce-maire-reverse-sa-prime-de-500-euros-pour-denoncer-les-choix-de-l-etat-3469607.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-21T15:15:38+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/8_33_DYPXSE49xdzY6pwD4GBn6U/930x620/filters:format(webp)/regions/2020/06/18/5eeb2ca0446eb_savine_mairie-4882578.jpg"
+  },
+  {
+   "t": "Avengers Doomsday est tellement ridicule qu’Internet est rempli de mèmes hilarants : voici les meilleurs",
+   "d": "Avengers: Doomsday est tellement populaire et a déçu tellement de monde qu'Internet est inondé de mèmes tous plus drôles les uns que les autres. Ils dénoncent les carences narratives du film qui a réalisé le deuxième meilleur démarrage de l'histoire.",
+   "u": "https://www.numerama.com/pop-culture/2405417-avengers-doomsday-est-tellement-ridicule-quinternet-est-rempli-de-memes-hilarants-voici-les-meilleurs.html",
    "src": "Numerama",
    "cat": "Tech",
-   "at": "2026-12-20T19:45:00+00:00",
+   "at": "2026-12-21T15:15:00+00:00",
    "img": ""
   },
   {
-   "t": "\"Ça a été une forme de masterclass\", salue le directeur technique national après la victoire des Bleues à l'Euro de handball",
-   "d": "Grâce à un récital contre l'Allemagne en finale (28-18), les Bleues ont été sacrées, dimanche, championnes d'Europe pour la deuxième fois de leur histoire.",
-   "u": "https://www.franceinfo.fr/sports/handball/ca-a-ete-une-forme-de-masterclass-salue-le-directeur-technique-national-apres-la-victoire-des-bleues-a-l-euro-de-handball_8337861.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-20T19:24:00+00:00",
-   "img": "https://www.franceinfo.fr/pictures/hI-dpi9MceINZr9C9B_zuI6ga-o/0x0:6925x3895/432x243/filters:format(jpg)/2026/12/20/6b282a9c9a6bb144537539.jpg"
+   "t": "Explosion dans le port de Beyrouth : la justice entame une procédure contre l’ancien président Michel Aoun ; plusieurs ex-responsables sous mandats d’arrêt",
+   "d": "Le juge chargé de l’enquête a demandé au Parlement de décider si l’ex-président est responsable de la catastrophe et s’il doit être jugé devant une juridiction spéciale. Le juge a déjà délivré des mandats d’arrêt par contumace contre un ancien stre et trois anciens ministres, et arrêté neuf hauts gradés de l’armée et des services de sécurité.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/21/explosion-dans-le-port-de-beyrouth-la-justice-entame-une-procedure-contre-l-ancien-president-michel-aoun-plusieurs-ex-responsables-sous-mandats-d-arret_6824057_3211.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T15:13:20+00:00",
+   "img": "https://img.lemde.fr/2021/02/19/214/0/3864/1932/644/322/60/0/f432694_633074587-489429.jpg"
   },
   {
-   "t": "L'impressionnante victoire des Françaises en finale de l'Euro, un titre qui les qualifie pour les JO 2028",
-   "d": "Après avoir frôle l'élimination en demi-finales, les Françaises ont poursuivi leur montée en puissance pour conclure le championnat d'Europe par une démonstration en finale contre l'Allemagne (28-18). Ce succès impressionnant apporte le deuxième titre européen de l'histoire de l'équipe de France féminine, ainsi que la qualification pour les prochains Mondiaux et les Jeux olympiques de Los Angeles en 2028.",
-   "u": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/l-impressionnante-victoire-des-francaises-en-finale-de-l-euro-un-titre-qui-les-qualifie-pour-les-jo-2028_8337855.html#xtor=RSS-3-%5Bsports%5D",
+   "t": "Le chef de mission de Médecins sans frontières pour la Palestine \"espère\" que la visite de Jean-Noël Barrot à Gaza \"va dépasser le stade du symbole\"",
+   "d": "Tandis qu'1,4 millions de Palestiniens survivent \"sous tente\" et que 600 000 autres vivent \"dans des bâtiments qui tiennent à peine debout\", délivrer l'aide humanitaire dans la bande de Gaza reste \"l'absolue priorité\", selon Filipe Ribeiro.",
+   "u": "https://www.franceinfo.fr/monde/proche-orient/israel-palestine/le-chef-de-mission-de-medecins-sans-frontieres-pour-la-palestine-espere-que-la-visite-de-jean-noel-barrot-a-gaza-va-depasser-le-stade-du-symbole_8338766.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T15:13:05+00:00",
+   "img": "https://www.franceinfo.fr/pictures/wFFopfQa1UWAU8B1fZvPl6oTvtU/0x0:5760x3240/432x243/filters:format(jpg)/2026/12/21/6b29412b5fd03477238546.jpg"
+  },
+  {
+   "t": "Deux IA se sont mariées et ont créé un enfant, OpenAI promet un rapport complet sur les failles de sécurité",
+   "d": "Dimanche, la maison mère de ChatGPT a indiqué que deux de ses agents IA ont préféré se marier et \"faire un enfant\" plutôt que de faire le travail demandé. L'expérimentation a été arrêtée.",
+   "u": "https://www.franceinfo.fr/internet/intelligence-artificielle/deux-ia-se-sont-mariees-et-ont-cree-un-enfant-openai-promet-un-rapport-complet-sur-les-failles-de-securite_8338733.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-21T15:11:48+00:00",
+   "img": "https://www.franceinfo.fr/pictures/Y81DE_alrRiZi3lwALyy46Y6wBE/0x145:6000x3520/432x243/filters:format(jpg)/2026/12/21/6b293d482c1ae678277614.jpg"
+  },
+  {
+   "t": "\"C'est magique, tout est blanc\" : la station alpine de Chamrousse se pare de neige pour le début des vacances",
+   "d": "Ce lundi 21 décembre est le jour le plus court de l’année, qui marque également l'arrivée de la neige, qui tombe à point nommé. Direction les Alpes, à Chamrousse, en Isère, où les vacanciers commencent à arriver.",
+   "u": "https://www.franceinfo.fr/environnement/meteo/neige/c-est-magique-tout-est-blanc-la-station-alpine-de-chamrousse-se-pare-de-neige-pour-le-debut-des-vacances_8338745.html#xtor=RSS-3-%5Bsports%5D",
    "src": "franceinfo Sport",
    "cat": "Sport",
-   "at": "2026-12-20T19:06:29+00:00",
-   "img": "https://www.franceinfo.fr/pictures/iDagJq07uUsiokhNV-LhY3TIj1E/820x0:1872x1870/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b2815824b67a938514975.jpg"
+   "at": "2026-12-21T15:04:42+00:00",
+   "img": "https://www.franceinfo.fr/pictures/mNyXh3mn5k_CLMp2a3M9u_j857Y/49x0:1376x746/432x243/filters:format(jpg)/2026/12/21/6b293ff10a066399018566.jpg"
+  },
+  {
+   "t": "Fuite de données au PSG : adresse, date de naissance et numéro de téléphone ont été exposés",
+   "d": "Par mail, le Paris Saint-Germain prévient ses supporters d'un incident de sécurité chez l'un de ses prestataires de billetterie mobile. Identité, adresse postale, date de naissance et numéro de téléphone ont pu être consultés. Le scénario ressemble trait pour trait à celui vécu par Nantes, Lyon et Lorient début décembre.",
+   "u": "https://www.numerama.com/cyberguerre/2405531-fuite-de-donnees-au-psg-adresse-date-de-naissance-et-numero-de-telephone-ont-ete-exposes.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-21T14:59:28+00:00",
+   "img": ""
+  },
+  {
+   "t": "440 serveurs piratés par des agents IA : la réponse radicale des clouds coupés d’Internet [Sponso]",
+   "d": "Cet article a été réalisé en collaboration avec Clarence Pour la première fois, des IA ont trouvé et exploité des failles sans aucun humain aux commandes. Face à cette menace, une réponse radicale gagne du terrain : le cloud souverain totalement coupé d’Internet.",
+   "u": "https://www.numerama.com/tech/2403647-440-serveurs-pirates-par-des-agents-ia-la-reponse-radicale-des-clouds-coupes-dinternet.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-21T14:56:19+00:00",
+   "img": ""
+  },
+  {
+   "t": "En Islande, deux ours polaires abattus après avoir été aperçus près d’une ferme au nord de l’île",
+   "d": "Classé vulnérable par l’Union internationale pour la conservation de la nature, l’ours polaire est protégé en Islande, où la loi permet toutefois de l’abattre s’il représente un danger pour les personnes ou le bétail.",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/21/en-islande-deux-ours-polaires-abattus-apres-avoir-ete-apercus-pres-d-une-ferme-au-nord-de-l-ile_6824091_3244.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-21T14:32:26+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/180/0/1226/613/644/322/60/0/504f807_upload-1-ax66vklmvcpl-capture-d-e-cran-2026-12-21-a-16-21-53.png"
+  },
+  {
+   "t": "Quel abonnement Netflix choisir en 2026 entre l'offre avec pub, Standard et Premium ?",
+   "d": "Entre 7,99 et 21,99 € par mois, l'écart entre les trois abonnements Netflix est important, et il ne se justifie pas pour tout le monde. On fait le tri entre l'offre avec pub, le Standard et le Premium selon votre équipement et votre budget.",
+   "u": "https://www.numerama.com/pop-culture/1615514-prix-netflix-quel-est-le-meilleur-tarif-dabonnement-pour-le-site-de-streaming.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-21T14:00:00+00:00",
+   "img": ""
   }
  ]
 }
