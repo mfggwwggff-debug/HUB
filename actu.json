@@ -1,68 +1,212 @@
 {
- "at": "2026-12-22T13:27:13.293438+00:00",
+ "at": "2026-12-22T15:27:19.080353+00:00",
  "items": [
   {
-   "t": "Un \"passeport\" pour aider des Ultramarins de l'Hexagone souhaitant se réinstaller en Outre-mer entrera en vigueur le 1er janvier, et pourra atteindre jusqu'à 3 700 euros",
-   "d": "Un arrêté gouvernemental publié mardi entérine plusieurs aides à la mobilité professionnelle des Ultramarins. Il fixe notamment l'allocation d'installation du passeport pour le retour : un socle de 1 500 euros, complété au besoin par les frais de déménagement.",
-   "u": "https://www.franceinfo.fr/france/outremer/jusqu-a-3-700-euros-d-allocation-pour-faciliter-la-mobilite-des-travailleurs-ultramarins_8340053.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T13:15:55+00:00",
-   "img": "https://www.franceinfo.fr/pictures/yB9XCVS-2RtGxxrvHcyToerL7ok/0x0:3838x2158/432x243/filters:format(jpg)/2026/12/22/6b2a72bae8ce4629036894.jpg"
+   "t": "The Legend of Zelda : les 6 choses à retenir de la première bande-annonce",
+   "d": "Nintendo a diffusé la toute première bande-annonce du film The Legend of Zelda en prises de vues réelles. Qu'est-ce qu'on en retient ?",
+   "u": "https://www.numerama.com/pop-culture/2406427-the-legend-of-zelda-les-6-choses-a-retenir-de-la-premiere-bande-annonce.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T15:17:55+00:00",
+   "img": ""
   },
   {
-   "t": "Présidentielle 2027 : le militant contre le narcotrafic Amine Kessaci accueille Raphaël Glucksmann à Marseille",
-   "d": "Lundi, l'élu marseillais a quitté le parti des Ecologistes, contestant le soutien à la candidature de Jean-Luc Mélenchon. \"Jamais je ne pourrai militer pour La France insoumise\", a-t-il martelé.",
-   "u": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-[lestitres]",
+   "t": "Emmanuel Macron au Liban : \"Il ne faut pas abandonner la Finul\", lance le président français avant son départ",
+   "d": "Emmanuel Macron a rencontré les Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul), qui doivent entamer un retrait progressif à partir du 31 décembre.",
+   "u": "https://www.franceinfo.fr/monde/proche-orient/liban/direct-au-deuxieme-jour-de-sa-visite-au-liban-emmanuel-macron-attendu-a-beyrouth-pour-soutenir-le-president-joseph-aoun_8339540.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-22T13:14:20+00:00",
-   "img": "https://www.franceinfo.fr/pictures/Gca-qNBQkp9jtNUTeIMTQJ-A7Fc/0x371:7134x4384/432x243/filters:format(jpg)/2026/12/22/6b2a767531f40334531581.jpg"
+   "at": "2026-12-22T15:10:01+00:00",
+   "img": "https://www.franceinfo.fr/pictures/t1ZNvsbcTpnvvGZD2nSuMZt6zzI/0x121:2326x1429/432x243/filters:format(jpg)/2026/12/22/6b2a92b95728d073701695.jpg"
+  },
+  {
+   "t": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+   "d": "A Marseille, le médiatique militant contre le narcotrafic a justifié mardi sa décision en raison de l’alliance avec La France insoumise, ajoutant qu’il ne pourra « jamais » militer pour son candidat, Jean-Luc Mélenchon.",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-22T15:06:42+00:00",
+   "img": "https://img.lemde.fr/2026/12/22/136/0/1616/808/644/322/60/0/8b92dd1_upload-1-d5cuzc2zgqaw-fke6020.jpg"
+  },
+  {
+   "t": "Raymond Mihière, figure historique de la criminalité marseillaise, mis en examen à 75 ans pour \"tentative d'assassinat en bande organisée\"",
+   "d": "Surnommé \"le Chinois\", il a été placé en détention provisoire et est suspecté d'être impliqué dans la tentative d'assassinat de Robert Acariès, autre figure du milieu.",
+   "u": "https://www.franceinfo.fr/societe/justice/raymond-mihiere-figure-historique-de-la-criminalite-marseillaise-mis-en-examen-a-75-ans-pour-tentative-d-assassinat-en-bande-organisee_8340281.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T15:05:37+00:00",
+   "img": "https://www.franceinfo.fr/pictures/_DzrKrvGV8FzCnr9Ds1yrsJoH9o/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2a917831712106940744.png"
+  },
+  {
+   "t": "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations",
+   "d": "L’explosion, survenue le dimanche 13 décembre dans une houillère du Bengale-Occidental, a fait au moins 42 morts. Alors que les secours poursuivent leurs opérations, les circonstances du drame soulèvent des questions sur les conditions d’exploitation et, notamment, le recours à des opérateurs privés.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-22T15:00:06+00:00",
+   "img": "https://img.lemde.fr/2026/12/22/551/0/6611/3305/644/322/60/0/f36b2db_ftp-1-o5je2cm8ova0-afp-e38h33k.jpg"
+  },
+  {
+   "t": "Le militant marseillais anti-narcotrafic Amine Kessaci apporte son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+   "d": "Le jeune militant anti-narcotrafic avait annoncé un peu plus tôt mardi quitter Les Ecologistes en raison de l'alliance nouée avec La France insoumise.",
+   "u": "https://www.franceinfo.fr/elections/video-le-militant-marseillais-anti-narcotrafic-amine-kessaci-apporte-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_8340191.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T15:00:00+00:00",
+   "img": "https://www.franceinfo.fr/pictures/NiEYIZT_Zbh6xJJpITFHQrYkMvA/0x0:5532x3111/432x243/filters:format(jpg)/2026/12/22/6b2a906db57a8852664766.jpg"
+  },
+  {
+   "t": "Explosion au port de Beyrouth : l’ex-président Michel Aoun accuse la justice libanaise d’avoir « bradé le sang des victimes »",
+   "d": "L’ancien chef de l’Etat libanais, visé par une procédure judiciaire inédite liée à sa responsabilité présumée dans l’explosion survenue en août 2020, dénonce une décision couvrant « un arrangement » aux dépens des victimes.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/22/explosion-au-port-de-beyrouth-l-ex-president-michel-aoun-accuse-la-justice-libanaise-de-brader-le-sang-des-victimes_6824518_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-22T14:59:52+00:00",
+   "img": "https://img.lemde.fr/2020/08/09/646/0/5470/2735/644/322/60/0/e541f48_5115375-01-06.jpg"
+  },
+  {
+   "t": "\"Une mesure de bon sens\" : on vous explique pourquoi il est recommandé de garder (un peu) d'argent liquide chez soi, pas seulement face aux cyberattaques",
+   "d": "La Banque centrale européenne a récemment conseillé de garder une petite réserve d'argent à son domicile afin de faire face à d'éventuelles perturbations du secteur bancaire en cas de cyberattaque. Un conseil qui ne se limite pas à cette seule menace.",
+   "u": "https://www.franceinfo.fr/economie/votre-argent/une-mesure-de-bon-sens-on-vous-explique-pourquoi-il-est-recommande-de-garder-un-peu-d-argent-liquide-chez-soi-pas-seulement-face-aux-cyberattaques_8340020.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T14:55:12+00:00",
+   "img": "https://www.franceinfo.fr/pictures/GQX6vEsGu0S9eDVtaOj7UE8USGw/0x0:7360x4140/432x243/filters:format(jpg)/2026/12/22/6b2a813c06ba2890869810.jpg"
+  },
+  {
+   "t": "Emballage cadeau écologique : les meilleures alternatives au papier-cadeau pour un Noël zéro déchet",
+   "d": "L'heure est aux derniers préparatifs avant Noël. Il est temps d'emballer les cadeaux avant de les poser au pied du sapin. Mais comment faire de jolis paquets-cadeaux, qui gaspillent le moins possible ? Il existe des alternatives au traditionnel papier-cadeau (aussitôt utilisé, aussitôt jeté), pour des emballages cadeau plus écologiques.",
+   "u": "https://www.numerama.com/sciences/578362-emballage-cadeau-ecologique-les-meilleures-alternatives-au-papier-pour-un-noel-zero-dechet.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T14:35:56+00:00",
+   "img": ""
+  },
+  {
+   "t": "\"Roma Elastica\" : une hallucination filmique autour de Marion Cotillard orchestrée par Bertrand Mandico",
+   "d": "Ce long-métrage est une expérience visuelle et esthétique où l'on se joue de l'apparence d'une comédienne qui se désagrège à l'intérieur.",
+   "u": "https://www.franceinfo.fr/culture/cinema/sorties-de-films/roma-elastica-une-hallucination-filmique-autour-de-marion-cotillard-orchestree-par-bertrand-mandico_8338700.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T14:31:25+00:00",
+   "img": "https://www.franceinfo.fr/pictures/raAY0D_TkR6hjFHyIXfPFN_1lUA/433x0:1600x656/432x243/filters:format(jpg)/2026/12/21/6b297331a2749610973974.jpeg"
   },
   {
    "t": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé la joueuse Jenni Hermoso de force",
-   "d": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023",
+   "d": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
    "u": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%5D",
    "src": "franceinfo Sport",
    "cat": "Sport",
-   "at": "2026-12-22T13:13:25+00:00",
+   "at": "2026-12-22T14:21:16+00:00",
    "img": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg"
   },
   {
-   "t": "Le parquet antiterroriste requiert le renvoi en procès de Margaux Dubreuil, qui avait rejoint le groupe Etat islamique en Syrie",
-   "d": "Détenue pendant cinq ans avec ses trois enfants dans un camp après la défaite du groupe jihadiste, cette \"revenante\" est emprisonnée en France depuis quatre ans.",
-   "u": "https://www.franceinfo.fr/faits-divers/terrorisme/le-parquet-antiterroriste-requiert-le-renvoi-en-proces-de-margaux-dubreuil-l-une-des-figures-des-revenantes-de-l-etat-islamique_8339996.html#xtor=RSS-3-[lestitres]",
+   "t": "SpaceX réussira-t-il à créer la première fusée 100% réutilisable ?",
+   "d": "Après avoir rattrapé avec succès le premier étage de sa fusée Starship lundi soir au Texas, l'entreprise d'Elon Musk va tenter de faire revenir l'autre partie du vaisseau spatial mardi vers 20h30 heure française.",
+   "u": "https://www.franceinfo.fr/sciences/espace/spacex-reussira-t-il-a-creer-la-premiere-fusee-100-reutilisable_8340092.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-22T13:03:55+00:00",
-   "img": "https://www.franceinfo.fr/pictures/LwXgRY4AF7ab33DKZgKVZPPYci0/0x0:7914x4451/432x243/filters:format(jpg)/2026/12/22/6b2a639f68827974669868.jpg"
+   "at": "2026-12-22T14:14:38+00:00",
+   "img": "https://www.franceinfo.fr/pictures/i6h-a-VVFFecD6v3ybIVZU2GAFk/0x0:4000x2250/432x243/filters:format(jpg)/2026/12/22/6b2a840ce28ab903329012.jpg"
   },
   {
-   "t": "En Nouvelle-Calédonie, le président du gouvernement Milakulo Tukumuli réussit son premier pari en faisant adopter les réformes sociales",
-   "d": "Moins de cinq mois après son élection à la tête du gouvernement calédonien, le président de l’Eveil océanien est parvenu à faire adopter plusieurs réformes longtemps repoussées. Le prochain chantier fiscal s’annonce plus délicat avec ses alliés non-indépendantistes.",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/22/en-nouvelle-caledonie-le-president-du-gouvernement-milakulo-tukumuli-reussit-son-premier-pari-en-faisant-adopter-les-reformes-sociales_6824505_823448.html",
+   "t": "Au Yémen, une frappe saoudienne près de Sanaa fait au moins 17 morts et 30 blessés",
+   "d": "Depuis la reprise des hostilités au Yémen cet été, l'Arabie saoudite, qui soutient le gouvernement yéménite, bombarde régulièrement les positions des Houthis.",
+   "u": "https://www.franceinfo.fr/monde/proche-orient/yemen/au-yemen-une-frappe-saoudienne-pres-de-sanaa-fait-au-moins-17-morts-et-30-blesses_8340122.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T14:10:45+00:00",
+   "img": "https://www.franceinfo.fr/pictures/uj0OBkMO10xLp5Wp_yEmC4y6-0E/0x181:3483x2140/432x243/filters:format(jpg)/2026/12/22/6b2a83f29bfe3593771725.jpg"
+  },
+  {
+   "t": "The Legend of Zelda : la première bande-annonce du film est tombée, et c’est canon",
+   "d": "Ce mardi 22 décembre à 15 heures, Nintendo a profité d’un Direct dédié pour dévoiler la toute première bande-annonce de l’adaptation en prises de vues réelles de The Legend of Zelda. Réalisé par Wes Ball, le long-métrage est attendu le 28 avril 2027 dans les salles françaises, deux jours avant sa sortie américaine du 30 avril.",
+   "u": "https://www.numerama.com/pop-culture/2406467-the-legend-of-zelda-la-premiere-bande-annonce-du-film-est-tombee-et-cest-canon.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T14:08:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Les vélos anglais Brompton ciblés par les contrefaçons asiatiques",
+   "d": "Les bicyclettes pliables de la marque londonienne sont de plus en plus souvent copiées et mises en vente en ligne. Par le passé, le droit européen a donné raison à la société britannique dans une affaire l’opposant à un fabricant de vélos coréen, sur la base du droit d’auteur.",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-velos-anglais-brompton-cibles-par-les-contrefacons-asiatiques_6824512_3234.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-22T12:45:08+00:00",
-   "img": "https://img.lemde.fr/2026/12/22/250/0/5000/2500/644/322/60/0/7ab3cb1_upload-1-x8chfrg21vmv-afp-20260731-c3me9g8-v1-highres-francenewcaledoniapoliticsvote-1.jpg"
+   "at": "2026-12-22T14:00:09+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/1160/0/7320/3660/644/322/60/0/d887bbc_upload-1-58rflkyx0ojk-afp-20260129-94dt863-v1-highres-chinabritaineconomy.jpg"
   },
   {
-   "t": "La Cnil rappelle les bonnes pratiques à adopter en cas de fuite de données personnelles",
-   "d": "La Cnil (Commission nationale de l'informatique et des libertés) a signalé lundi une intensification des violations de données personnelles. L'occasion aussi de redonner les bons conseils pour protéger ses données.",
-   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-cnil-rappelle-les-bonnes-pratiques-a-adopter-en-cas-de-fuite-de-donnees-personnelles_8340017.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T12:32:36+00:00",
-   "img": "https://www.franceinfo.fr/pictures/SZYxFXrGYeRxOUhd2gqT7SfipCI/0x235:4496x2764/432x243/filters:format(jpg)/2026/12/22/6b2a6daad4be5152172373.jpg"
+   "t": "On a vu Jumanji : Bienvenue dans notre monde, le parfait film de Noël ? (notre avis sans spoiler)",
+   "d": "Près de 10 ans après avoir relancé la franchise culte, le quatuor formé par Dwayne Johnson, Jack Black, Kevin Hart et Karen Gillan revient pour un dernier tour de piste. Vu en projection presse avant sa sortie pour les fêtes, Jumanji: Bienvenue dans notre monde ne révolutionne rien, et souffre même d’un scénario cousu de fil blanc, mais offre exactement ce qu’on lui demande : un divertissement familial hilarant et sans prise de tête.",
+   "u": "https://www.numerama.com/pop-culture/2403673-on-a-vu-jumanji-bienvenue-dans-notre-monde-le-parfait-film-de-noel-notre-avis-sans-spoiler.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T14:00:00+00:00",
+   "img": ""
   },
   {
-   "t": "\"Plus d'une vingtaine de victimes\" de violences physiques et sexuelles recensées dans deux établissements catholiques lasalliens de Reims",
-   "d": "Le président de l'association Mémoire Vérité Reconnaissance confirme mardi sur ICI Champagne-Ardenne avoir collecté des témoignages de victimes, pour des faits allant des années 1950 jusqu'aux années 2000. Quatre prédateurs sexuels ont été identifiés, ainsi qu'une \"vingtaine de bourreaux d'enfants\".",
-   "u": "https://www.franceinfo.fr/societe/harcelement-sexuel/plus-d-une-vingtaine-de-victimes-de-violences-physiques-et-sexuelles-recensees-dans-deux-etablissements-catholiques-lasalliens-de-reims_8340011.html#xtor=RSS-3-[lestitres]",
+   "t": "Volodymyr Zelensky annonce avoir frappé une cible militaire russe à l'aide d'un missile balistique ukrainien",
+   "d": "\"Il s’agit de la première frappe 100% efficace de notre missile balistique\", s'est félicité le président ukrainien.",
+   "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-avoir-cible-une-base-militaire-russe-a-l-aide-d-un-missile-balistique_8340071.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-22T12:28:27+00:00",
-   "img": "https://www.franceinfo.fr/pictures/IgzHLYWlL1f8x3EXIm81OSrSjy4/0x0:721x405/432x243/filters:format(jpg)/2026/12/22/6b2a6cc29c5cf487328401.png"
+   "at": "2026-12-22T13:53:25+00:00",
+   "img": "https://www.franceinfo.fr/pictures/1p58Qswhg2rb1R_yxGWOKsugPV8/0x32:2649x1522/432x243/filters:format(jpg)/2026/12/22/6b2a7cb5141f0913406521.jpg"
+  },
+  {
+   "t": "Explosion d’une usine en Serbie : le bilan passe à 20 morts",
+   "d": "L’explosion de l’usine Prva Iskra à Baric, le 12 décembre, qui fabriquait des explosifs à usages militaire et civil, a fait 20 morts et plus de 1 800 blessés, selon le dernier décompte des autorités.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/22/le-bilan-de-l-explosion-d-une-usine-de-produits-explosifs-en-serbie-passe-a-20-morts_6824511_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-22T13:51:22+00:00",
+   "img": "https://img.lemde.fr/2026/12/14/565/0/4000/2000/644/322/60/0/1a0cf93_upload-1-rnnd64ui7hwn-serbia-baric-explosion-32.jpg"
+  },
+  {
+   "t": "L'annulation de la Coupe du monde de fleuret masculin à Paris est \"une déflagration\" pour le président de la Fédération française d'escrime",
+   "d": "Cette décision fait suite \"aux exigences formulées par la FIE concernant l’accueil des sportifs russes et biélorusses\" auxquelles la FFE ne peut \"souscrire\", après le vote de sanctions européennes contre les athlètes russes et biélorusses.",
+   "u": "https://www.franceinfo.fr/sports/escrime/l-annulation-de-la-coupe-du-monde-de-fleuret-masculin-a-paris-est-une-deflagration-pour-le-president-de-la-federation-francaise-d-escrime_8340113.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-22T13:50:18+00:00",
+   "img": "https://www.franceinfo.fr/pictures/u_af2OYTbyZgraQ3_wHGU3evry4/0x0:2000x1125/432x243/filters:format(jpg)/2023/03/10/640ba6e14577f_000-app2002082351980.jpg"
+  },
+  {
+   "t": "Vols dans un cimetière, une quarantaine d'objets en bronze dérobés à Yutz",
+   "d": "Le lundi 21 décembre à Yutz près de Thionville, la municipalité a découvert qu'une quarantaine d'objets en bronze avaient été volés dans le Nouveau Cimetière Est.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/moselle/thionville/vols-dans-un-cimetiere-une-quarantaine-d-objets-en-bronze-derobes-a-yutz-3469610.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-22T13:38:50+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/FIEe669J5eBDODLxhrKbva6YzCY/930x620/filters:format(webp)/regions/2026/12/22/6b2a7d2a91d71445121716.jpg"
+  },
+  {
+   "t": "Alerte dans l’ISS : un système de refroidissement est en panne, et on ne peut pas le réparer pour l’instant",
+   "d": "L’une des deux boucles de refroidissement externes de la Station spatiale internationale (ISS) est tombée en panne le 21 décembre 2026. Les astronautes sont à l’abri et peuvent poursuivre leurs opérations normalement, mais la réparation est impossible actuellement, ce qui va sans doute nécessiter une sortie dans l’espace, envisage la Nasa.",
+   "u": "https://www.numerama.com/sciences/2406215-alerte-dans-liss-un-systeme-de-refroidissement-est-en-panne-et-on-ne-peut-pas-le-reparer-pour-linstant.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T13:35:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "À trois jours de Noël, Amazon retire 90 € à la Nintendo Switch 2",
+   "d": "[Deal du jour] À trois jours de Noël, la nouvelle Switch 2 à batterie remplaçable descend à 409,99 € sur Amazon grâce à un coupon à cocher sur la page produit. C'est 90 € de moins que son prix officiel, à condition de commander assez tôt pour la voir arriver avant le 24 décembre.",
+   "u": "https://www.numerama.com/tech/2351269-a-trois-jours-de-noel-la-switch-2-a-batterie-remplacable-tombe-90-e-sous-son-nouveau-prix.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-22T13:29:35+00:00",
+   "img": ""
+  },
+  {
+   "t": "Les informations personnelles de milliers de journalistes divulguées après une cyberattaque contre la Commission de la carte de presse",
+   "d": "Un hackeur a revendiqué lundi le piratage de l’organisme qui délivre chaque année plus de 35 000 cartes de presse. Nom, prénom, numéro de téléphone, mais aussi photographie, adresse postale et pseudonyme utilisé sont concernés. Le parquet de Paris a ouvert une enquête.",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/22/les-informations-personnelles-de-milliers-de-journalistes-divulguees-apres-une-cyberattaque-contre-la-commission-de-la-carte-de-presse_6824125_4408997.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-22T13:21:58+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/0/0/8256/4128/644/322/60/0/590fb32_ftp-1-j1kvku8cjevb-afp-e36n79e.jpg"
   },
   {
    "t": "« Un choix incroyable » : 007 First Light 2 aura t-il un lien avec le James Bond de Robert Pattinson ?",
@@ -83,15 +227,6 @@
    "img": "https://www.franceinfo.fr/pictures/HaZDpZ8NArdvO4ofmac0kZxSMcI/0x0:5781x3251/432x243/filters:format(jpg)/2026/12/22/6b2a4015dd35e890130763.jpg"
   },
   {
-   "t": "Hongkong : le célèbre opposant prodémocratie Jimmy Lai est hospitalisé",
-   "d": "Le magnat de 79 ans, condamné à vingt ans de prison en février, est dans un état de santé fragile et croupit dans une cellule sans chauffage ni climatisation.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/hongkong-le-celebre-opposant-prodemocratie-jimmy-lai-est-hospitalise_6824503_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-22T12:00:09+00:00",
-   "img": "https://img.lemde.fr/2026/12/22/0/0/3000/1500/644/322/60/0/f95a7c4_ftp-1-fqo2krzrdoxb-afp-e37q3ke.jpg"
-  },
-  {
    "t": "Pendant que le gouvernement se veut rassurant, Stellantis ferme son usine de Rennes pour un mois de plus",
    "d": "Stellantis arrêtera son usine de Rennes pendant tout le mois de février 2027, ont appris les salariés ce mardi 22 décembre 2026. Le même jour, Sébastien Martin, ministre délégué chargé de l'Industrie, assurait que le groupe prenait « les mesures nécessaires » pour relancer la production dans ses usines françaises.",
    "u": "https://www.numerama.com/vroom/2406297-pendant-que-le-gouvernement-se-veut-rassurant-stellantis-ferme-son-usine-de-rennes-pour-un-mois-de-plus.html",
@@ -101,15 +236,6 @@
    "img": ""
   },
   {
-   "t": "Incendie de Crans-Montana : le parquet promet d'agir avec \"célérité\", tout en respectant \"le temps nécessaire\" pour élucider les circonstances du drame",
-   "d": "\"L'instruction se poursuit activement\", a assuré le parquet chargé de l'enquête, près d'un an après le drame de la nuit de Nouvel An, qui avait fait 41 morts et 115 blessés dans un bar.",
-   "u": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/incendie-de-crans-montana-le-parquet-promet-d-agir-avec-celerite-tout-en-respectant-le-temps-necessaire-pour-elucider-les-circonstances-du-drame_8339957.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T11:40:29+00:00",
-   "img": "https://www.franceinfo.fr/pictures/sAXk8XW7CbRdrQRTFBibVGx9UWE/0x0:8256x4644/432x243/filters:format(jpg)/2026/12/22/6b2a616655a02958582203.jpg"
-  },
-  {
    "t": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa souveraineté",
    "d": "Le Congrès américain a adopté, lundi, un projet de loi visant à limiter les exportations de semi-conducteurs dans l’espoir de freiner la Chine dans la course mondiale à l’intelligence artificielle. Le texte impose aux alliés des Etats-Unis des restrictions similaires.",
    "u": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
@@ -117,15 +243,6 @@
    "cat": "France",
    "at": "2026-12-22T11:38:30+00:00",
    "img": "https://img.lemde.fr/2026/12/21/688/0/8256/4128/644/322/60/0/0bcba09_ftp-1-bn0hqvidupvu-afp-e37k6we.jpg"
-  },
-  {
-   "t": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence des responsables politiques et sécuritaires",
-   "d": "Dans un pays habitué à l’impunité, l’arrestation de neuf dignitaires et la délivrance de mandats d’arrêt par contumace contre cinq autres accusés, considérés jusqu’ici comme intouchables, provoquent un coup de tonnerre.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-22T11:30:10+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/0/0/5472/2736/644/322/60/0/f3e7632_ftp-1-heiwhqgevy3l-860c92e604fa422f913842a7839e17ff-0-8b82939c93e44b548b5ba7322ca58a37.jpg"
   },
   {
    "t": "Des milliers de Pères Noël sortent en avance pour une course urbaine",
@@ -173,15 +290,6 @@
    "img": ""
   },
   {
-   "t": "Vols dans un cimetière, une quarantaine d'objets en bronze dérobés à Yutz",
-   "d": "Le lundi 21 décembre à Yutz près de Thionville, la municipalité a découvert qu'une quarantaine d'objets en bronze avaient été volés dans le Nouveau Cimetière Est.",
-   "u": "https://france3-regions.franceinfo.fr/grand-est/moselle/thionville/vols-dans-un-cimetiere-une-quarantaine-d-objets-en-bronze-derobes-a-yutz-3469610.html",
-   "src": "France 3 Grand Est",
-   "cat": "Reims",
-   "at": "2026-12-22T10:50:14+00:00",
-   "img": "https://france3-regions.franceinfo.fr/image/kHwuDp-kp8cMiHzwX6dt_gA_1Hg/930x620/filters:format(webp)/regions/2026/12/22/6b2a53cba591b028758003.jpg"
-  },
-  {
    "t": "« N’appelez pas ça des garde-fous » : à peine sorti, Claude Opus 5.6 exaspère les utilisateurs qui testent ses limites",
    "d": "Annoncées avant la sortie du modèle, les restrictions d'Anthropic sont désormais à l'épreuve du réel. Du tokenizer à l'arbre généalogique, les témoignages de refus s'accumulent.",
    "u": "https://www.numerama.com/tech/2406155-nappelez-pas-ca-des-garde-fous-a-peine-sorti-claude-opus-5-6-exaspere-les-utilisateurs-qui-testent-ses-limites.html",
@@ -209,24 +317,6 @@
    "img": ""
   },
   {
-   "t": "Plus de 26 000 Model Y immatriculés en un mois : Tesla reprend la main sur le marché européen",
-   "d": "En novembre 2026, les véhicules électriques pèsent maintenant plus d’un tiers des ventes en Europe, laissant l’essence et le diesel loin derrière. Retour sur les véritables gagnants des nouvelles immatriculations du mois.",
-   "u": "https://www.numerama.com/vroom/2406187-plus-de-26-000-model-y-immatricules-en-un-mois-tesla-reprend-la-main-sur-le-marche-europeen.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T10:35:16+00:00",
-   "img": ""
-  },
-  {
-   "t": "Vladimir Poutine, un dialogue tout en faux-semblants avec les Russes et ses homologues du G20",
-   "d": "Lors de sa « ligne directe » télévisée avec les Russes, comme pendant son intervention en mondovision mi-décembre, le chef du Kremlin a pu dérouler ses vérités sans contradiction. Ces mises en scène s’adressent aux citoyens, mais aussi aux électeurs européens, confrontés à la guerre en Ukraine.",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/22/vladimir-poutine-un-dialogue-tout-en-faux-semblants-avec-les-russes-et-ses-homologues-du-g20_6824491_3232.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-22T10:30:04+00:00",
-   "img": "https://img.lemde.fr/2026/12/10/499/0/5972/2986/644/322/60/0/50920b9_ftp-1-ehmkq0dlwd1t-2026-12-10t145259z-540028323-rc2x4paaq4fa-rtrmadp-3-russia-putin.JPG"
-  },
-  {
    "t": "Les saisies de cocaïne restent \"à un niveau complètement inédit\" depuis 2025, indique le chef de l'Office antistupéfiants",
    "d": "Dimitri Zoulas détaille sur franceinfo le rapport de l'Ofast sur le narcotrafic en 2026, qui montre que des mineurs sont de plus en plus impliqués dans ces affaires et que la cocaïne prend de plus en plus d'importance.",
    "u": "https://www.franceinfo.fr/societe/drogue/video-les-saisies-de-cocaine-restent-a-un-niveau-completement-inedit-depuis-2025-indique-le-chef-de-l-office-antistupefiants_8339792.html#xtor=RSS-3-[lestitres]",
@@ -236,58 +326,13 @@
    "img": "https://www.franceinfo.fr/pictures/o-L0GdB_0ZLN_OQnJcbhkyzvjoY/0x0:1280x720/432x243/filters:format(jpg)/2026/12/22/6b2a23f43505c248175137.jpg"
   },
   {
-   "t": "Plusieurs hauts responsables libanais, dont un ancien Premier ministre, visés par des mandats d'arrêt après l'explosion au port de Beyrouth",
-   "d": "Survenue le 4 août 2020, l'explosion a tué plus de 200 personnes et fait plus de 6 500 blessés, dévastant une grande partie de la ville. L'enquête judiciaire a mis du temps à aboutir.",
-   "u": "https://www.franceinfo.fr/monde/proche-orient/liban/explosions-a-beyrouth/plusieurs-hauts-responsables-libanais-dont-un-ancien-premier-ministre-vises-par-des-mandats-d-arret-apres-l-explosion-au-port-de-beyrouth_8339681.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T10:01:42+00:00",
-   "img": "https://www.franceinfo.fr/pictures/s_KyxHBl_LxmNE_ULzjEYjvKegM/0x700:6720x4480/432x243/filters:format(jpg)/2026/12/22/6b2a2e0f4bf75675212300.jpg"
-  },
-  {
-   "t": "Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon",
-   "d": "A Marseille, le médiatique militant antinarcotrafic a justifié mardi sa décision en raison de l’alliance avec le parti « insoumis », ajoutant qu’il ne pourra « jamais » militer pour celui-ci.",
-   "u": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
+   "t": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones",
+   "d": "Face aux nuées de drones kamikazes saturant le front, aucun char d’assaut ne survit sans protection de fortune. C’est la tâche des mécaniciens de la 46ᵉ brigade ukrainienne, qui, dans des ateliers de campagne, soudent à la chaîne des milliers de câbles d’acier effilochés sur leurs véhicules.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-22T09:57:47+00:00",
-   "img": "https://img.lemde.fr/2026/12/22/1346/0/3855/1927/644/322/60/0/fd3d777_upload-1-h6jvdhjumtdk-afp-20261015-d3dc24q-v1-highres-francecrimedrugjustice.jpg"
-  },
-  {
-   "t": "Ce super-héros culte devrait enfin apparaitre dans Avengers Secret War et pourrait être un danger pour Doom",
-   "d": "Alors qu’Avengers: Doomsday cartonne en salles, malgré des critiques assassines, Marvel prépare déjà le coup d’après. Selon Puck, Ryan Gosling n’attendra pas son film solo de 2028 pour enfiler le blouson de cuir : le Ghost Rider pourrait faire ses grands débuts dans le MCU dès Avengers: Secret Wars, attendu en décembre 2027.",
-   "u": "https://www.numerama.com/pop-culture/2406051-ce-super-heros-culte-devrait-enfin-apparaitre-dans-avengers-secret-war-et-pourrait-etre-un-danger-pour-doom.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T09:55:00+00:00",
-   "img": ""
-  },
-  {
-   "t": "Un mois après la sortie, peu de gens ont terminé GTA 6",
-   "d": "Un peu plus d'un mois après la sortie de GTA 6, environ une personne sur cinq l'a terminé, sur PS5 comme sur Xbox. Les joueuses et les joueurs prennent leur temps.",
-   "u": "https://www.numerama.com/pop-culture/2405985-un-mois-apres-la-sortie-peu-de-gens-ont-termine-gta-6.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T09:45:00+00:00",
-   "img": ""
-  },
-  {
-   "t": "« Je pense que c’est une erreur » : pour lutter contre la concentration des pouvoirs dans l’IA, le patron français de Hugging Face défend son rachat par Nvidia",
-   "d": "Quatre sénateurs américains s’inquiètent du pouvoir que conférerait à Nvidia le rachat de Hugging Face pour près de 13 milliards de dollars. Pour Clément Delangue, le patron français de la start-up, c’est justement en rejoignant le géant américain qu’il espère lutter contre la concentration des pouvoirs dans l’IA.",
-   "u": "https://www.numerama.com/tech/2405983-je-pense-que-cest-une-erreur-pour-lutter-contre-la-concentration-des-pouvoirs-dans-lia-le-patron-francais-de-hugging-face-defend-son-rachat-par-nvidia.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T09:31:08+00:00",
-   "img": ""
-  },
-  {
-   "t": "Meta dévoile Muse Network, un réseau conçu pour que vos agents IA et ceux de votre entourage organisent vos projets communs à votre place",
-   "d": "Avec Muse Network, Meta permet à l'assistant IA d'un utilisateur de dialoguer avec ceux de ses proches et de ses collègues. La fonctionnalité est en cours de déploiement.",
-   "u": "https://www.numerama.com/tech/2406003-meta-sinvite-dans-le-ping-pong-du-quotidien-voici-muse-network-un-reseau-ou-vos-agents-ia-et-ceux-de-votre-entourage-sorganisent-a-votre-place.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T09:27:48+00:00",
-   "img": ""
+   "at": "2026-12-22T09:30:11+00:00",
+   "img": "https://img.lemde.fr/2026/12/09/549/0/4000/2000/644/322/60/0/bcacece_upload-1-whh13aoumh0y-sujet-atelier-ve-hicules-militaire-1.jpg"
   },
   {
    "t": "Le Fraternel, un café solidaire pour ceux qui cherchent à briser la solitude",
@@ -315,51 +360,6 @@
    "cat": "Sport",
    "at": "2026-12-22T09:20:29+00:00",
    "img": "https://www.franceinfo.fr/pictures/0Y1McEaKGDOtuM7xao4mUa_NgIQ/0x0:1280x720/432x243/filters:format(jpg)/2026/12/21/6b29532c621b0802902952.png"
-  },
-  {
-   "t": "Après les sanctions visant l'OM en Ligue Europa, le collectif Génération Marseille estime que l'UEFA est \"complaisante avec les nazis\"",
-   "d": "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
-   "u": "https://www.franceinfo.fr/sports/foot/ligue-europa/apres-les-sanctions-visant-l-om-en-ligue-europa-le-collectif-generation-marseille-estime-que-l-uefa-est-complaisante-avec-les-nazis_8339783.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-22T09:18:26+00:00",
-   "img": "https://www.franceinfo.fr/pictures/U2Hc0grbdGakgNij1hdOu1jSX6k/0x0:4096x2304/432x243/filters:format(jpg)/2026/12/22/6b2a3f513ad91550771879.jpg"
-  },
-  {
-   "t": "16e vol du Starship : les photos impressionnantes du décollage de la fusée et de la capture du Super Heavy par SpaceX",
-   "d": "Pour la 16e fois, le Starship a décollé, dans la soirée du lundi 21 décembre 2026. Quelques minutes plus tard, SpaceX a réussi la récupération du propulseur Super Heavy dans les bras de la tour Mechazilla. Des photographes ont immortalisé ces deux étapes importantes et partagé leurs clichés, tandis que le vol orbital continue.",
-   "u": "https://www.numerama.com/sciences/2405979-16e-vol-du-starship-les-photos-impressionantes-du-decollage-de-la-fusee-et-de-la-capture-du-super-heavy-par-spacex.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-22T09:13:01+00:00",
-   "img": ""
-  },
-  {
-   "t": "Le gouvernement demande aux distributeurs de poursuivre la baisse des prix à la pompe \"jusqu'à fin février\"",
-   "d": "Le gouvernement demande aux distributeurs des efforts supplémentaires. Invité de franceinfo mardi, Mathieu Lefèvre annonce que la libération des 10 millions de barils de gazole issus des stocks stratégiques doit se poursuivre jusqu’à fin janvier.",
-   "u": "https://www.franceinfo.fr/economie/transports/prix-des-carburants/le-gouvernement-demande-aux-distributeurs-de-poursuivre-la-baisse-des-prix-a-la-pompe-jusqu-a-fin-fevrier_8339762.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T09:03:43+00:00",
-   "img": "https://www.franceinfo.fr/pictures/pUWjHySxkIVqgz9cdlgWSTEszuQ/0x58:4800x2758/432x243/filters:format(jpg)/2026/12/22/6b2a3ae95b16d023909370.jpg"
-  },
-  {
-   "t": "Les Bleues \"encore sur un petit nuage\" après leur sacre face à l'Allemagne à l'Euro de handball",
-   "d": "La défenseuse Oriane Ondono raconte sur France Inter mardi avoir encore du mal à redescendre après la victoire des Bleues à l'Euro de handball. Un titre qui qualifie les Françaises directement aux JO de Los Angeles en 2028.",
-   "u": "https://www.franceinfo.fr/sports/handball/championnat-d-europe/les-bleues-encore-sur-un-petit-nuage-apres-leur-sacre-face-a-l-allemagne-a-l-euro-de-handball_8339744.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-22T08:52:07+00:00",
-   "img": "https://www.franceinfo.fr/pictures/FuOpP3q3ZazlyveqEf6FwCzKhy0/0x415:3985x2657/432x243/filters:format(jpg)/2026/12/22/6b2a39269c07c456377723.jpg"
-  },
-  {
-   "t": "ENTRETIEN. \"Un jour, je serai au départ de Paris-Roubaix\" : Remco Evenepoel se confie avant sa deuxième saison chez Red Bull-Bora-Hansgrohe",
-   "d": "Le Belge, champion du monde du contre-la-montre à Montréal et deuxième du Tour de France, s'est confié dans Paroles d'Experts.",
-   "u": "https://www.franceinfo.fr/sports/cyclisme/remco-evenepoel/un-jour-je-serai-au-depart-de-paris-roubaix-c-est-sur-remco-evenepoel-revient-sur-sa-premiere-saison-chez-red-bull-et-se-projette-sur-2027_8333556.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-22T08:45:43+00:00",
-   "img": "https://www.franceinfo.fr/pictures/8hGh5arwAwr6OdAmJalexPYVdpw/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/17/6b23f347f2ad8085998717.jpg"
   }
  ]
 }
