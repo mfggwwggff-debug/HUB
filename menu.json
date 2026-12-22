@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T09:25:24+00:00",
+ "at": "2026-12-22T06:05:28+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -12,8 +12,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -22,8 +28,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -32,8 +44,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -42,8 +60,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -52,8 +76,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -62,8 +92,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -72,8 +108,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -82,8 +124,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -92,8 +140,14 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ]
     }
    ]
   },
@@ -102,8 +156,15 @@
    "meals": [
     {
      "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture www.crous-reims.fr 21 décembre 2026"
+     "sections": [
+      {
+       "t": "Fermeture",
+       "items": [
+        "Structure fermée du Samedi 19 Décembre 2026 au Vendredi 1 Janvier 2027"
+       ]
+      }
+     ],
+     "msg": "www.crous-reims.fr 22 décembre 2026"
     }
    ]
   }
