@@ -1,23 +1,41 @@
 {
- "at": "2026-12-26T22:05:35.455441+00:00",
+ "at": "2026-12-27T00:05:41.567210+00:00",
  "items": [
   {
-   "t": "Cuba : l’armée américaine repositionne des avions ravitailleurs en Floride",
-   "d": "Ces mouvements interviennent alors que les spéculations se multiplient sur une possible opération américaine à Cuba.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/26/cuba-l-armee-americaine-repositionne-des-avions-ravitailleurs-en-floride_6825526_3210.html",
+   "t": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+   "d": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, entre samedi soir et les premières heures de dimanche.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-26T21:50:29+00:00",
-   "img": "https://img.lemde.fr/2026/12/26/426/0/3777/1888/644/322/60/0/4b780db_ftp-1-mwrqjdjathnd-afp-e3fb4ct.jpg"
+   "at": "2026-12-26T23:45:21+00:00",
+   "img": "https://img.lemde.fr/2026/12/26/922/0/5532/2766/644/322/60/0/47f08d2_ftp-1-a2z53q3jqh86-d68636c13b934f8896ea8bc4531503a1-0-685037608ae94b36b17f93a9608075cb.jpg"
   },
   {
-   "t": "A34 : gros accident dans le sens Rethel / Reims",
-   "d": "Un accident de la route s'est produit dans la soirée de ce samedi 26 décembre sur l'autoroute A34 dans les Ardennes en direction de Reims. La chaussée est glissante. Les autorités appellent à la prudence.",
+   "t": "A34 : 4 voitures et 7 blessés dans un suraccident dans le sens Rethel / Reims",
+   "d": "Un accident de la route s'est produit dans la soirée de ce samedi 26 décembre sur l'autoroute A34 dans les Ardennes en direction de Reims. La chaussée était glissante. Les autorités appellent à la prudence.",
    "u": "https://france3-regions.franceinfo.fr/grand-est/ardennes/a34-gros-accident-dans-le-sens-rethel-reims-3471956.html",
    "src": "France 3 Grand Est",
    "cat": "Reims",
-   "at": "2026-12-26T21:24:50+00:00",
-   "img": "https://france3-regions.franceinfo.fr/image/BbmbztCPdlmjpncgt3tU1HrKD5o/930x620/filters:format(webp)/regions/2026/10/19/6ad63a8cae03a029302625.jpg"
+   "at": "2026-12-26T22:49:17+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/V6_eIaDMFcF9r8Hd_XYYKuz0KMA/930x620/filters:format(webp)/regions/2026/12/26/6b304006d4247217887575.jpg"
+  },
+  {
+   "t": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
+   "d": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Équateur, tandis qu'au Paraguay, une ville de 7 500 habitants a dû être évacuée.",
+   "u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-26T22:28:44+00:00",
+   "img": "https://www.franceinfo.fr/pictures/MB0k0g3sPhXiRYBgOIKMKI6JZAk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b30175f645a1983089685.jpg"
+  },
+  {
+   "t": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+   "d": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
+   "u": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-26T22:07:30+00:00",
+   "img": "https://www.franceinfo.fr/pictures/97B-jEwrBjCL6TPWsfBAjuxd9RU/0x485:4656x3104/432x243/filters:format(jpg)/2026/12/26/6b301e28539ec967367082.jpg"
   },
   {
    "t": "Il nage dans une eau à -0,7 degré à 3250m d'altitude",
@@ -38,15 +56,6 @@
    "img": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg"
   },
   {
-   "t": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
-   "d": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
-   "u": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-26T20:07:12+00:00",
-   "img": "https://www.franceinfo.fr/pictures/97B-jEwrBjCL6TPWsfBAjuxd9RU/0x485:4656x3104/432x243/filters:format(jpg)/2026/12/26/6b301e28539ec967367082.jpg"
-  },
-  {
    "t": "Vie chère, eau, insécurité... au programme de la visite de Teddy Riner en Guadeloupe ce week-end",
    "d": "Attendu en Guadeloupe ce samedi 26 décembre 2026, Teddy Riner entame une visite de deux jours dans le cadre de sa campagne pour l’élection présidentielle de 2027. Au-delà de son meeting au Gosier, le champion olympique de judo doit multiplier les rencontres avec les élus, les associations, les habitants et les acteurs économiques. Vie chère, accès à l’eau, insécurité et chômage des jeunes figurent au programme de son déplacement.",
    "u": "https://la1ere.franceinfo.fr/guadeloupe/vie-chere-eau-insecurite-au-programme-de-la-visite-de-teddy-riner-en-guadeloupe-ce-week-end-1770848.html#xtor=RSS-3-[lestitres]",
@@ -54,15 +63,6 @@
    "cat": "France",
    "at": "2026-12-26T19:47:11+00:00",
    "img": "https://www.franceinfo.fr/pictures/eHEV8H0bh9wfoUuWecL5zfXvGh4/432x243/filters:format(jpg)/2026/12/26/6b2fd7983c877653853606.jpg"
-  },
-  {
-   "t": "Pérou, Équateur, Paraguay : les ravages d'El Niño en Amérique du Sud",
-   "d": "L'Amérique du Sud est durement frappée par le phénomène climatique El Niño, particulièrement violent en cette fin d'année 2026. Après la coulée de boue qui a fait 73 morts au Pérou, un glissement de terrain a tué au moins 17 personnes en Équateur, tandis qu'au Paraguay, une ville de 7 500 habitants a dû être évacuée.",
-   "u": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/perou-equateur-paraguay-les-ravages-d-el-nino-en-amerique-du-sud_8345465.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-26T19:41:49+00:00",
-   "img": "https://www.franceinfo.fr/pictures/MB0k0g3sPhXiRYBgOIKMKI6JZAk/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b30175f645a1983089685.jpg"
   },
   {
    "t": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
@@ -75,12 +75,12 @@
   },
   {
    "t": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
-   "d": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation.",
+   "d": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement représentative réside dans la participation.",
    "u": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-26T19:31:12+00:00",
-   "img": "https://img.lemde.fr/2026/12/25/544/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg"
+   "at": "2026-12-26T19:31:07+00:00",
+   "img": "https://img.lemde.fr/2026/12/25/805/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg"
   },
   {
    "t": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
@@ -108,6 +108,15 @@
    "cat": "France",
    "at": "2026-12-26T18:00:01+00:00",
    "img": "https://img.lemde.fr/2026/12/22/138/0/533/266/644/322/60/0/cc95b3e_upload-1-ld8xhf70ttn5-bureau-233-bureau233-037278-001.jpg"
+  },
+  {
+   "t": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+   "d": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-26T18:00:01+00:00",
+   "img": "https://img.lemde.fr/2026/12/22/160/0/1920/960/644/322/60/0/81d28d4_upload-1-2c29q2yss7uq-le-racisme-tue-toujours.jpg"
   },
   {
    "t": "Luka toujours introuvable : \"on est convaincus qu'il est vivant\", les recherches se poursuivent deux semaines après sa disparition",
@@ -236,6 +245,15 @@
    "img": "https://france3-regions.franceinfo.fr/image/2m9sqyC7xUObgBhdghg2BAc0oko/930x620/filters:format(webp)/regions/2026/12/26/6b2f6d34db0d3292903628.jpg"
   },
   {
+   "t": "« A la jeunesse, nous demandons tout et nous voudrions qu’elle trouve normal de recevoir si peu »",
+   "d": "Pour remédier aux difficultés financières des étudiants, les sénateurs socialistes Colombe Brossel et Patrick Kanner défendent, dans une tribune au « Monde », plusieurs mesures, dont l’instauration d’une allocation d’autonomie versée à chaque jeune de 18 à 25 ans.",
+   "u": "https://www.lemonde.fr/idees/article/2026/12/26/a-la-jeunesse-nous-demandons-tout-et-nous-voudrions-qu-elle-trouve-normal-de-recevoir-si-peu_6825507_3232.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-26T15:30:04+00:00",
+   "img": "https://img.lemde.fr/2026/02/25/63/0/1500/750/644/322/60/0/d30193e_upload-1-ks0q788kaqim-frame-1017.jpg"
+  },
+  {
    "t": "Élection présidentielle 2027 : voici la date limite pour s’inscrire sur les listes électorales, et ce n’est pas la même pour tout le monde",
    "d": "Pour voter à l'élection présidentielle de 2027, il faut être inscrit sur les listes électorales au plus tard le 5 mars 2027, ou le 1er avril dans quelques cas précis. Le scrutin a en effet été avancé aux 11 et 25 avril, a annoncé l'Élysée le 23 décembre 2026.",
    "u": "https://www.numerama.com/politique/2406181-election-presidentielle-2027-la-date-limite-pour-sinscrire-sur-les-listes-electorales-et-pourquoi-elle-pourrait-encore-changer.html",
@@ -281,15 +299,6 @@
    "img": ""
   },
   {
-   "t": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
-   "d": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-26T12:52:57+00:00",
-   "img": "https://img.lemde.fr/2026/12/19/866/0/5616/2808/644/322/60/0/419cdff_ftp-1-4pn4st7xdnnz-43c9f6f4cbda4de28417e9498a8e46e1-1-22569c9840b54304ac7dc0dd0e043a6b.jpg"
-  },
-  {
    "t": "Harry Potter : où revoir la saga des films en France avant la série HBO ?",
    "d": "La série Harry Potter de HBO arrive ce vendredi 25 décembre à 9 heures sur HBO Max, avec ses deux premiers épisodes. Pour un marathon complet ou pour comparer les films à la nouvelle adaptation, les huit longs-métrages sont disponibles en France sur deux plateformes. Voici où les regarder en streaming par abonnement (SVOD).",
    "u": "https://www.numerama.com/pop-culture/2407329-harry-potter-ou-revoir-la-saga-des-film-en-france-avant-la-serie-hbo.html",
@@ -333,15 +342,6 @@
    "cat": "Tech",
    "at": "2026-12-26T09:11:24+00:00",
    "img": ""
-  },
-  {
-   "t": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
-   "d": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
-   "u": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-26T09:00:10+00:00",
-   "img": "https://img.lemde.fr/2026/12/04/177/0/5309/2654/644/322/60/0/f402c46_ftp-1-ee5m6xeowrvp-2026-12-04t120812z-641625955-rc2z0pavnpbe-rtrmadp-3-business-ai.JPG"
   },
   {
    "t": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
