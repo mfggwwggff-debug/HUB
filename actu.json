@@ -1,8 +1,8 @@
 {
- "at": "2026-12-27T02:06:06.858670+00:00",
+ "at": "2026-12-27T04:06:12.379550+00:00",
  "items": [
   {
-   "t": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+   "t": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
    "d": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
    "u": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
    "src": "Le Monde",
@@ -83,7 +83,7 @@
    "img": "https://www.franceinfo.fr/pictures/nbuxUdmBr01lHYpBneHBfBDa20g/0x534:5413x3578/432x243/filters:format(jpg)/2026/12/26/6b2fdeff39b8a119734819.jpg"
   },
   {
-   "t": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+   "t": "En Serbie, une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
    "d": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature du professeur Radomir Saicic. L’enjeu principal de cette élection à cette fonction essentiellement représentative réside dans la participation.",
    "u": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
    "src": "Le Monde",
@@ -117,15 +117,6 @@
    "cat": "France",
    "at": "2026-12-26T18:00:01+00:00",
    "img": "https://img.lemde.fr/2026/12/22/138/0/533/266/644/322/60/0/cc95b3e_upload-1-ld8xhf70ttn5-bureau-233-bureau233-037278-001.jpg"
-  },
-  {
-   "t": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
-   "d": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
-   "u": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-26T18:00:01+00:00",
-   "img": "https://img.lemde.fr/2026/12/22/160/0/1920/960/644/322/60/0/81d28d4_upload-1-2c29q2yss7uq-le-racisme-tue-toujours.jpg"
   },
   {
    "t": "Luka toujours introuvable : \"on est convaincus qu'il est vivant\", les recherches se poursuivent deux semaines après sa disparition",
@@ -224,7 +215,7 @@
    "src": "Le Monde",
    "cat": "France",
    "at": "2026-12-26T16:00:04+00:00",
-   "img": "https://img.lemde.fr/2026/12/26/980/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg"
+   "img": "https://img.lemde.fr/2026/12/26/1378/0/6427/3213/644/322/60/0/7be831d_upload-1-5zzjjupwrygx-sitararajh-lemonde-25.jpg"
   },
   {
    "t": "Le rappeur Maes interpellé au Maroc, la justice française le soupçonne d'avoir commandité des assassinats",
@@ -342,6 +333,15 @@
    "cat": "Tech",
    "at": "2026-12-26T09:11:24+00:00",
    "img": ""
+  },
+  {
+   "t": "Bousculé par ChatGPT, Google investit massivement dans l’IA quitte à fragiliser son modèle fondé sur la publicité",
+   "d": "Le cœur de l’activité publicitaire du leader de la recherche en ligne est secoué par l’essor de l’intelligence artificielle. Mais la firme a l’avantage d’être présente sur toute la chaîne de valeur, des puces électroniques aux assistants IA, en passant par les centres de données.",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/26/bouscule-par-chatgpt-google-investit-massivement-dans-l-ia-quitte-a-fragiliser-son-modele-fonde-sur-la-publicite_6825482_3234.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-26T09:00:10+00:00",
+   "img": "https://img.lemde.fr/2026/12/04/177/0/5309/2654/644/322/60/0/f402c46_ftp-1-ee5m6xeowrvp-2026-12-04t120812z-641625955-rc2z0pavnpbe-rtrmadp-3-business-ai.JPG"
   },
   {
    "t": "Prévoyez une nuit blanche : la saison 5 de La Chronique des Bridgerton arrivera en un seul bloc sur Netflix, voici les premières images et la date de sortie",
