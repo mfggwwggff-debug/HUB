@@ -1,50 +1,113 @@
 {
- "at": "2026-12-28T00:36:49.972642+00:00",
+ "at": "2026-12-28T06:08:49.999222+00:00",
  "items": [
   {
-   "t": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba, tandis que Donald Trump entretient le doute sur une possible opération",
+   "t": "Le candidat du mouvement étudiant, Radomir Saicic, remporte la présidentielle en Serbie",
+   "d": "Novice en politique, ce professeur de chimie de 65 ans représentait une liste de la société civile, devenue majoritaire au Parlement en novembre.",
+   "u": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T05:41:52+00:00",
+   "img": "https://www.franceinfo.fr/pictures/py3-a8hCF5gmZ0sIHeyzyG1na5A/0x283:5441x3343/432x243/filters:format(jpg)/2026/12/27/6b31770dbcdcb816287751.jpg"
+  },
+  {
+   "t": "Une jeune baleine morte s'est échouée sur la plage de Bidart, dans les Pyrénées-Atlantiques",
+   "d": "Selon les autorités, l'échouage de cet animal pourrait être dû aux grandes marées des jours précédents.",
+   "u": "https://www.franceinfo.fr/environnement/biodiversite/animaux/une-jeune-baleine-morte-s-est-echouee-sur-la-plage-de-bidart-dans-les-pyrenees-atlantiques_8346596.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T05:37:56+00:00",
+   "img": "https://www.franceinfo.fr/pictures/IvDB_4JYcf2rEpU0d0-QEZ6ra8k/0x52:4902x2809/432x243/filters:format(jpg)/2026/12/28/6b31f53500a27844153027.jpg"
+  },
+  {
+   "t": "Après de nouvelles menaces de Donald Trump, Cuba assure qu'une intervention américaine serait \"dépourvue de légitimité et de légalité\"",
+   "d": "Le chef d'Etat américain a assuré à Fox News, dimanche, que les Etats-Unis avaient \"l'occasion de libérer Cuba\". L'île \"ne représente aucune menace pour les Etats-Unis\", a répliqué son président.",
+   "u": "https://www.franceinfo.fr/monde/cuba/apres-de-nouvelles-menaces-de-donald-trump-cuba-assure-qu-une-intervention-americaine-serait-depourvue-de-legitimite-et-de-legalite_8346578.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T05:28:00+00:00",
+   "img": "https://www.franceinfo.fr/pictures/PlM2Asw3qL9xz_sqXjiz8aA5lto/0x192:6000x3567/432x243/filters:format(jpg)/2026/12/28/6b31f337154ce549698690.jpg"
+  },
+  {
+   "t": "L’UE s’apprête à bannir le GNL russe, un embargo aux enjeux conséquents pour l’Europe et la Russie",
+   "d": "A compter du 1ᵉʳ janvier, l’Union européenne arrêtera d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui entraînera une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/28/l-ue-s-apprete-a-bannir-le-gnl-russe-un-embargo-aux-enjeux-consequents-pour-l-europe-et-la-russie_6826031_3234.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-28T05:12:00+00:00",
+   "img": "https://img.lemde.fr/2026/12/23/812/0/5480/2740/644/322/60/0/d17bddd_upload-1-hewxhbk266ae-afp-20230425-33dt9ac-v1-highres-croatiaeconomygasukrainerussia.jpg"
+  },
+  {
+   "t": "En Israël, les citoyens arabes confrontés à un déferlement de racisme : « Nous nous attendons à voir des gens mourir dans les rues »",
+   "d": "Depuis l’investiture du nouveau gouvernement, rendue possible par le soutien des formations politiques arabes, les agressions se multiplient en marge des manifestations de la droite radicale. Une stratégie de la tension assumée par le camp de l’ancien premier ministre, Benyamin Nétanyahou.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/28/en-israel-les-citoyens-arabes-confrontes-a-un-deferlement-de-racisme-nous-nous-attendons-a-voir-des-gens-mourir-dans-les-rues_6826030_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-28T05:00:38+00:00",
+   "img": "https://img.lemde.fr/2026/12/27/722/0/5760/2880/644/322/60/0/5c8f7c7_upload-1-hjytq8tl3p0d-lgeai-racisme-3.jpg"
+  },
+  {
+   "t": "Les Etats-Unis relancent la « guerre des fromages » en encourageant les imitations américaines de produits européens dans les pays tiers",
+   "d": "Promulgué le 23 décembre, le « Farm Bill » promeut l’exportation de plusieurs produits américains, en grande partie des fromages, sous des noms protégés en Europe, tels que le brie, le camembert ou le parmesan.",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/28/les-etats-unis-relancent-la-guerre-des-fromages-en-encourageant-les-imitations-americaines-de-produits-europeens-dans-les-pays-tiers_6826029_3234.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-28T05:00:35+00:00",
+   "img": "https://img.lemde.fr/2026/12/27/146/0/1799/899/644/322/60/0/348e61c_upload-1-dl18jedbq6gc-afp-20250505-44j22uv-v1-midres-francefoodeconomy.jpg"
+  },
+  {
+   "t": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
+   "d": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
+   "u": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T04:56:41+00:00",
+   "img": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
+  },
+  {
+   "t": "\"Une ligne peu éloignée de celle de Benyamin Nétanyahou\" : quelle est la politique militaire de Gadi Eisenkot au Liban après la mort du chef militaire du Hezbollah ?",
+   "d": "Depuis vingt ans, le nouveau Premier ministre israélien défend \"un usage disproportionné de la force\" à l'égard du Hezbollah dans les villages libanais \"qui servent de base à des tirs contre Israël\".",
+   "u": "https://www.franceinfo.fr/monde/proche-orient/liban/une-ligne-peu-eloignee-de-celle-de-benyamin-netanyahou-quelle-est-la-politique-militaire-de-gadi-eisenkot-au-liban-apres-la-mort-du-chef-militaire-du-hezbollah_8345843.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T04:55:21+00:00",
+   "img": "https://www.franceinfo.fr/pictures/GnTgMiOdcSJJzCV-lfwmfBTE0Mk/0x0:4360x2452/432x243/filters:format(jpg)/2026/12/27/6b30d67b44866042086163.jpg"
+  },
+  {
+   "t": "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+   "d": "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+   "u": "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-28T04:54:48+00:00",
+   "img": "https://www.franceinfo.fr/pictures/TxJnB8_EkbxepONUmfeEqECX2Bo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2bb2bfdc6ee219215235.png"
+  },
+  {
+   "t": "La France à l’heure du déclassement : enquête sur un modèle qui vacille",
+   "d": "« La peur du déclassement français » (1/10). De la désindustrialisation au recul des performances en matière d’éducation, en passant par la dette record et l’instabilité gouvernementale, de nombreux indicateurs alimentent un profond pessimisme quant à la situation française. Un contexte qui influence la campagne pour l’élection présidentielle de 2027.",
+   "u": "https://www.lemonde.fr/politique/article/2026/12/28/la-france-a-l-heure-du-declassement-enquete-sur-un-modele-qui-vacille_6826021_823448.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-28T04:29:39+00:00",
+   "img": "https://img.lemde.fr/2026/12/23/248/0/4724/2362/644/322/60/0/7dc32b9_upload-1-k8klpicr0sxl-mmagnin-meeting-melenchon-65.jpg"
+  },
+  {
+   "t": "Donald Trump juge « extrêmement néfaste et dangereuse » la loi restreignant les exportations de puces informatiques",
+   "d": "Le président américain redoute notamment que ce texte, qu’il ne signera pas mais qu’il laissera « suivre son cours », sans mettre son veto, ne porte « gravement atteinte » aux relations entre Washington et Pékin.",
+   "u": "https://www.lemonde.fr/international/article/2026/12/28/donald-trump-juge-extremement-nefaste-et-dangereuse-la-loi-restreignant-les-exportations-de-puces-informatiques_6825955_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-28T01:08:10+00:00",
+   "img": "https://img.lemde.fr/2026/12/24/118/0/8256/4128/644/322/60/0/75973b5_ftp-1-wsjhtzcog9im-afp-e3dr3rt.jpg"
+  },
+  {
+   "t": "Etats-Unis : des élus s’opposent à une offensive militaire à Cuba ; Donald Trump entretient le doute sur une possible opération",
    "d": "« Nous ne pouvons pas laisser ce président plonger notre nation dans un énième conflit militaire anticonstitutionnel et irréfléchi », a écrit le sénateur démocrate Cory Booker, membre de la commission des affaires étrangères du Sénat. Les Etats-Unis ont repositionné, dernièrement, une vingtaine d’avions ravitailleurs en Floride, l’Etat le plus proche de l’île.",
    "u": "https://www.lemonde.fr/international/article/2026/12/28/etats-unis-des-elus-s-opposent-a-une-offensive-militaire-a-cuba-tandis-que-donald-trump-entretient-le-doute-sur-une-possible-operation_6825922_3210.html",
    "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-27T23:15:04+00:00",
+   "at": "2026-12-27T23:15:02+00:00",
    "img": "https://img.lemde.fr/2026/12/22/588/0/5616/2808/644/322/60/0/42e1f64_ftp-1-khm2mczoxilx-2310490161.jpg"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Mykolaïv, dans le sud du pays, s’alourdit à deux morts et quatre blessés",
-   "d": "Une femme de 74 ans, blessée lors de l’attaque menée dimanche contre cette ville, est morte à l’hôpital, a annoncé l’administration militaire régionale.",
-   "u": "https://www.lemonde.fr/international/live/2026/12/27/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-mykolaiv-dans-le-sud-du-pays-s-alourdit-a-deux-morts-et-quatre-blesses_6825724_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-27T22:19:41+00:00",
-   "img": "https://img.lemde.fr/2026/12/27/333/0/4000/2000/644/322/60/0/752f2f6_ftp-1-o30br5nxtqsl-2026-12-27t164745z-1175310511-rc2fgpajgycn-rtrmadp-3-ukraine-crisis-attack-mykolaiv.JPG"
-  },
-  {
-   "t": "Au Liban, le Hezbollah jure de poursuivre le combat après la mort de son commandant tué par une frappe israélienne",
-   "d": "Le mouvement pro iranien exerce également une pression sur le gouvernement libanais qui souhaite le désarmer.",
-   "u": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-jure-de-poursuivre-le-combat-apres-la-mort-de-son-commandant-tue-par-une-frappe-israelienne_8346281.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T22:04:09+00:00",
-   "img": "https://www.franceinfo.fr/pictures/W5d_TZBQnm8ZMwB04G6VvLucsUU/0x428:8192x5036/432x243/filters:format(jpg)/2026/12/27/6b315fbb36e98267334051.jpg"
-  },
-  {
-   "t": "Une sélection de livres de poche : Nathalie Azoulai, Albert Camus, Laurent Joly, Sabri Louatah, Stephan Zweig…",
-   "d": "Les recommandations du « Monde des livres », parmi les récentes parutions en format poche.",
-   "u": "https://www.lemonde.fr/critique-litteraire/article/2026/12/27/une-selection-de-livres-de-poche-nathalie-azoulai-albert-camus-laurent-joly-sabri-louatah-stephan-zweig_6825909_5473203.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-27T22:00:07+00:00",
-   "img": "https://img.lemde.fr/2026/12/23/160/0/1920/960/644/322/60/0/f409e68_upload-1-z4hidfgmgbtr-poches-24-12.jpg"
-  },
-  {
-   "t": "Le mouvement étudiant revendique la victoire de son candidat Radomir Saicic à la présidentielle serbe",
-   "d": "Le scrutin a été marqué par une participation très faible, autour de 30%.",
-   "u": "https://www.franceinfo.fr/monde/europe/le-mouvement-etudiant-revendique-la-victoire-de-son-candidat-radomir-saicic-a-la-presidentielle-serbe_8346332.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T20:38:18+00:00",
-   "img": "https://www.franceinfo.fr/pictures/py3-a8hCF5gmZ0sIHeyzyG1na5A/0x283:5441x3343/432x243/filters:format(jpg)/2026/12/27/6b31770dbcdcb816287751.jpg"
   },
   {
    "t": "Disparition de Joy Valentin en Meurthe-et-Moselle : les recherches se poursuivent avec une vaste opération de vidange d’un canal",
@@ -110,6 +173,15 @@
    "img": "https://img.lemde.fr/2026/12/24/640/0/5120/2560/644/322/60/0/a434b33_upload-1-5nkzioi26lvi-026846-057.jpg"
   },
   {
+   "t": "Repas de fête, digestion difficile et microbes, 3 astuces pour continuer à prendre soin de sa santé",
+   "d": "Les repas s'enchaînent entre amis, famille ou collègues. On vous propose trois astuces en cette fin d'année pour préserver votre santé sans bouder les rencontres festives.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/meurthe-et-moselle/nancy/repas-de-fete-digestion-difficile-et-microbes-3-astuces-pour-continuer-a-prendre-soin-de-sa-sante-3471593.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-27T17:52:01+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/NtDceWvW7ThSpEvvWRfHZkxWZvA/930x620/filters:format(webp)/regions/2026/12/25/6b2e9792f11ef943795812.jpg"
+  },
+  {
    "t": "Au moins 21 morts et 31 blessés au Cameroun dans une bousculade avant un concert du rappeur Tiakola",
    "d": "Le chanteur, \"profondément bouleversé\" a annoncé l'annulation du reste de sa tournée en Afrique.",
    "u": "https://www.franceinfo.fr/culture/musique/rap/au-moins-neuf-morts-au-cameroun-dans-une-bousculade-avant-un-concert-du-rappeur-tiakola_8345810.html#xtor=RSS-3-[lestitres]",
@@ -119,15 +191,6 @@
    "img": "https://www.franceinfo.fr/pictures/9ZYgPDgSKfPMhQtA6yZv9hFqVww/0x296:3000x1983/432x243/filters:format(jpg)/2026/12/27/6b30bc4e08145359168334.jpg"
   },
   {
-   "t": "\"Elle était heureuse, pas dépressive\" : qui est Joy Valentin, la lycéenne de 15 ans disparue en Meurthe-et-Moselle la veille de Noël ?",
-   "d": "L'adolescente est décrite par son père, Cédric Valentin, comme \"bien dans sa tête\". Convaincu qu'il ne s'agit pas d'une fugue, il ne comprend pas ce qui a poussé sa fille \"à sortir à cette heure en pleine nuit\".",
-   "u": "https://www.franceinfo.fr/faits-divers/elle-etait-heureuse-pas-depressive-qui-est-joy-valentin-la-lyceenne-de-15-ans-disparue-en-meurthe-et-moselle-la-veille-de-noel_8346071.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T17:13:50+00:00",
-   "img": "https://www.franceinfo.fr/pictures/ImlWlgpTcK5knsrk5Hy6fO6ORtg/0x0:1071x602/432x243/filters:format(jpg)/2026/12/26/6b2f7df7324f8074802534.png"
-  },
-  {
    "t": "La Boisserie, demeure familiale du général de Gaulle classée monument historique : \"Une décision essentielle pour préserver ce lieu de mémoire\"",
    "d": "Après l'annonce du classement aux monuments historiques de l'ancienne demeure du général de Gaulle à Colombey-les-Deux-Églises ce dimanche 27 décembre, le président du conseil départemental de la Haute-Marne, Nicolas Lacroix, salue une décision importante et attendue.",
    "u": "https://france3-regions.franceinfo.fr/grand-est/haute-marne/la-boisserie-demeure-familiale-du-general-de-gaulle-classee-monument-historique-une-decision-essentielle-pour-preserver-ce-lieu-de-memoire-3472133.html",
@@ -135,15 +198,6 @@
    "cat": "Reims",
    "at": "2026-12-27T17:11:15+00:00",
    "img": "https://france3-regions.franceinfo.fr/image/3Zc2KUb3kQUbOZqkjE8E1HCnLbM/930x620/filters:format(webp)/regions/2026/12/27/6b31368812350730267870.jpeg"
-  },
-  {
-   "t": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
-   "d": "La cyberattaque a eu lieu au mois de novembre, annonce Mistral AI dimanche. Le groupe précise que les clients concernés ont tous été tenus au courant par mail.",
-   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T17:10:16+00:00",
-   "img": "https://www.franceinfo.fr/pictures/dHYrggyFaX1bWOcxgzM3swNOhsk/0x470:4516x3011/432x243/filters:format(jpg)/2026/12/27/6b31449b64115744204363.jpg"
   },
   {
    "t": "Feux d'artifice du 31 décembre : l'entreprise de pyrotechnie Aquarêve de Metz sera en première ligne",
@@ -180,24 +234,6 @@
    "cat": "Tech",
    "at": "2026-12-27T16:35:00+00:00",
    "img": ""
-  },
-  {
-   "t": "A Lisieux, un homme en garde à vue pour avoir fait des saluts nazis et proféré des menaces d’attentat",
-   "d": "L'homme, âgé de 54 ans et connu des services de police, était dans un train au moment des faits.",
-   "u": "https://www.franceinfo.fr/faits-divers/un-homme-en-garde-a-vue-a-lisieux-pour-avoir-fait-des-saluts-nazis-et-profere-des-menaces-d-attentat_8346116.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T16:19:09+00:00",
-   "img": "https://www.franceinfo.fr/pictures/lB0g65o2O38ovvlOHUaYAwg21TI/0x0:6016x3384/432x243/filters:format(jpg)/2026/12/27/6b312d4aefb31101516869.jpg"
-  },
-  {
-   "t": "Comment les chercheurs parviennent à dater l’histoire du vivant avec l’ADN",
-   "d": "Les études utilisant le concept d’horloge moléculaire pour dater l’apparition de grandes lignées du vivant, des chauves-souris aux crocodiles, se multiplient, car les fossiles ne peuvent pas tout dire.",
-   "u": "https://www.lemonde.fr/sciences/article/2026/12/27/comment-les-chercheurs-parviennent-a-dater-l-histoire-du-vivant-avec-l-adn_6825890_1650684.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-27T16:00:07+00:00",
-   "img": "https://img.lemde.fr/2026/12/21/816/0/4896/2448/644/322/60/0/b362ddb_upload-1-me1ertc25tb2-afp-20100205-par3039697-v3002-highres.jpg"
   },
   {
    "t": "Disparition de Joy Valentin : après la découverte de son téléphone portable, le canal sera entièrement vidé",
@@ -272,15 +308,6 @@
    "img": "https://www.franceinfo.fr/pictures/2nF4WTgCwfIDA_M2QhLEPCXoLOw/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/27/6b3106ecf2aa6402175422.jpg"
   },
   {
-   "t": "La part de mystère de Nathan Fielder, coréalisateur de « You Can See Everything », le documentaire dont tout le monde parle",
-   "d": "Nommé aux Oscars pour son film, le réalisateur, acteur et humoriste canadien âgé de 43 ans est passé maître dans l’art de brouiller les frontières entre le réel et la simulation.",
-   "u": "https://www.lemonde.fr/culture/article/2026/12/27/la-part-de-mystere-de-nathan-fielder-corealisateur-de-you-can-see-everything-le-documentaire-dont-tout-le-monde-parle_6825873_3246.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-27T12:00:04+00:00",
-   "img": "https://img.lemde.fr/2026/11/30/0/0/4881/2440/644/322/60/0/0b4da33_ftp-1-v66tmkw77io8-63cb7a18b24642499010957150dc97f6-0-c7d825125bd544e4a64c6cd1aa7f7940.jpg"
-  },
-  {
    "t": "Le coureur de la Groupama-FDJ United Kevin Geniets agressé par un automobiliste lors d’une sortie sur route",
    "d": "Le Luxembourgeois de 29 ans a partagé une photo après l'altercation sur son compte Instagram, samedi, appelant à la vigilance et au respect des cyclistes.",
    "u": "https://www.franceinfo.fr/sports/cyclisme/le-coureur-de-la-groupama-fdj-united-kevin-geniets-violemment-agresse-par-un-automobiliste-lors-d-une-sortie-sur-route_8345987.html#xtor=RSS-3-%5Bsports%5D",
@@ -299,6 +326,15 @@
    "img": ""
   },
   {
+   "t": "\"Ils ont fait Noël en famille et moi au cimetière\" : quatre ans après la mort de son fils de 9 ans à l'hôpital de Troyes, elle porte plainte",
+   "d": "En 2022, Warren, 9 ans, est transporté au Centre Hospitalier de Troyes, quelques heures plus tard, il décède. Des années après, sa mère cherche encore à connaître la vérité. En novembre, un expert judiciaire mandaté par le tribunal administratif, rend ses conclusions ce qui relance la procédure. Aujourd'hui, Christelle Roland annonce qu'elle va porter plainte.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/aube/troyes/ils-ont-fait-noel-en-famille-et-moi-au-cimetiere-quatre-ans-apres-la-mort-de-son-fils-de-9-ans-a-l-hopital-de-troyes-elle-porte-plainte-3471986.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-27T11:19:23+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/G90ksGRkzEOaepLX7T5lDPGr_GU/930x620/filters:format(webp)/regions/2026/12/27/6b30e2776bed8879343359.jpg"
+  },
+  {
    "t": "Pas toujours exemplaire dans les buts, critiqué par la presse anglaise... Gianluigi Donnarumma dans la tourmente avec Manchester City",
    "d": "Le portier italien des Skyblues, auteur d'une nouvelle bévue, samedi, contre Newcastle, traverse une passe compliquée.",
    "u": "https://www.franceinfo.fr/sports/foot/premier-league/pas-toujours-exemplaire-dans-les-buts-critique-par-la-presse-anglaise-gianluigi-donnarumma-dans-la-tourmente-avec-manchester-city_8345909.html#xtor=RSS-3-%5Bsports%5D",
@@ -306,24 +342,6 @@
    "cat": "Sport",
    "at": "2026-12-27T11:07:07+00:00",
    "img": "https://www.franceinfo.fr/pictures/KTENMEyoYWMhsTdXhyy_uTLvU_w/0x118:1200x793/432x243/filters:format(jpg)/2026/12/27/6b30f14e60572499534529.jpg"
-  },
-  {
-   "t": "« StravaLeaks » : comment « Le Monde » a enquêté sur les déplacements indiscrets d’agents de sécurité de Vladimir Poutine",
-   "d": "Des données disponibles publiquement sur l’application sportive ont permis de constater, lors d’absences du président russe en août 2025, que l’un de ses gardes du corps courait près de luxueuses villas, au nord de Saint-Pétersbourg. Accréditant les enquêtes qui en prêtent la propriété à Vladimir Poutine.",
-   "u": "https://www.lemonde.fr/videos/video/2026/12/27/stravaleaks-comment-le-monde-a-enquete-sur-les-deplacements-indiscrets-d-agents-de-securite-de-vladimir-poutine_6825868_1669088.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-27T11:00:08+00:00",
-   "img": "https://img.lemde.fr/2026/12/22/159/1067/681/341/644/322/60/0/a2446d2_upload-1-ckn1yybzaxsc-strava-villas-poutine-sans.png"
-  },
-  {
-   "t": "Dans la Somme, un jeune homme de 17 ans tué par un tir de fusil lors d'une partie de chasse en famille",
-   "d": "Les circonstances du drame sont encore à éclaircir. Une enquête a été ouverte et les investigations sont confiées à la brigade de recherches de la gendarmerie d’Abbeville, rapporte ICI Picardie.",
-   "u": "https://www.franceinfo.fr/faits-divers/dans-la-somme-un-jeune-homme-de-17-ans-tue-par-un-tir-de-fusil-lors-d-une-partie-de-chasse-en-famille_8345930.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-27T10:42:00+00:00",
-   "img": "https://www.franceinfo.fr/pictures/lzGmCMUdjboq5wG10e97MaI4ofk/0x139:5472x3217/432x243/filters:format(jpg)/2026/12/27/6b30eaf765698376724269.jpg"
   },
   {
    "t": "Le patron de Mistral tacle Anthropic, Claude publie 222 notes de cryptographie d’un coup et des agents d’OpenAI se prennent pour des poètes : on vous raconte la semaine Cyberguerre",
@@ -342,24 +360,6 @@
    "cat": "Sport",
    "at": "2026-12-27T09:25:41+00:00",
    "img": "https://www.franceinfo.fr/pictures/mMe93WUVvKhlqlRuec6Gznzj4Xw/0x63:1200x738/432x243/filters:format(jpg)/2026/12/27/6b30d920f2237767872211.jpg"
-  },
-  {
-   "t": "\"Être Madame Noël le lendemain de Noël, c'est magnifique\" : à Reims, un mariage pas comme les autres",
-   "d": "La magie des fêtes a joué les prolongations ce samedi 26 décembre à la mairie de Reims. Géraldine Foulon est devenue Madame Noël en épousant Florent Noël, au lendemain de Noël. Entre tradition familiale et clin d'œil du destin, retour sur une union pas comme les autres.",
-   "u": "https://france3-regions.franceinfo.fr/grand-est/marne/reims/etre-madame-noel-le-lendemain-de-noel-c-est-magnifique-a-reims-un-mariage-pas-comme-les-autres-3471890.html",
-   "src": "France 3 Grand Est",
-   "cat": "Reims",
-   "at": "2026-12-27T08:25:15+00:00",
-   "img": "https://france3-regions.franceinfo.fr/image/uLrrXJDhJj2Dy8hg11kH1N4Doo0/930x620/filters:format(webp)/regions/2026/12/26/6b2fe7533ddf3734257067.jpg"
-  },
-  {
-   "t": "On accepte de dépenser sans compter pour une vieille thermique, mais pas pour une électrique",
-   "d": "Une vieille thermique du siècle dernier à 15 000 € ? C'est la passion. Une électrique neuve au même prix ? C'est encore trop cher. Cherchez l'erreur. Voilà un édito de la newsletter Watt Else du 24 décembre 2026 qui risque de faire grincer les dents des amateurs de vieilles bagnoles.",
-   "u": "https://www.numerama.com/vroom/2407917-on-accepte-de-depenser-sans-compter-pour-une-vieille-thermique-mais-pas-pour-une-electrique.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-27T07:18:00+00:00",
-   "img": ""
   }
  ]
 }
