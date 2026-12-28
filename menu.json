@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T11:24:54+00:00",
+ "at": "2026-12-28T10:09:04+00:00",
  "resto": {
   "id": "r103",
   "name": "Resto U' Moulin de la Housse",
@@ -7,56 +7,6 @@
   "addr": "4 chemin des Rouliers, 51100 Reims"
  },
  "days": [
-  {
-   "date": "2026-12-21",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-22",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-23",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-24",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
-    }
-   ]
-  },
-  {
-   "date": "2026-12-25",
-   "meals": [
-    {
-     "meal": "midi",
-     "sections": [],
-     "msg": "Fermeture"
-    }
-   ]
-  },
   {
    "date": "2026-12-28",
    "meals": [
@@ -103,7 +53,7 @@
     {
      "meal": "midi",
      "sections": [],
-     "msg": "Fermeture www.crous-reims.fr 24 décembre 2026"
+     "msg": "Fermeture www.crous-reims.fr 28 décembre 2026"
     }
    ]
   }
