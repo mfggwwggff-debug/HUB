@@ -1,23 +1,131 @@
 {
- "at": "2026-12-30T08:06:59.106026+00:00",
+ "at": "2026-12-30T10:07:04.171303+00:00",
  "items": [
   {
-   "t": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après la frappe américaine sur La Havane",
+   "t": "Le gardien brésilien de Santos Diogenes porté disparu en mer dans un accident de bateau ayant fait trois morts",
+   "d": "Son club a confirmé la nouvelle dans un communiqué publié dans la nuit de mardi à mercredi.",
+   "u": "https://www.franceinfo.fr/sports/foot/le-gardien-bresilien-de-santos-diogenes-porte-disparu-en-mer-dans-un-accident-de-bateau-ayant-fait-trois-morts_8349683.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-30T09:50:34+00:00",
+   "img": "https://www.franceinfo.fr/pictures/jKhBlPeq3vwmstAb_KqoMvVhmfA/0x0:3414x1920/432x243/filters:format(jpg)/2026/12/30/6b34d03f62d85422995852.jpg"
+  },
+  {
+   "t": "L'effondrement d'un immeuble en Allemagne a fait huit morts",
+   "d": "La police et le parquet ont ouvert mardi une enquête contre un habitant de l'immeuble soupçonné d'avoir provoqué une explosion.",
+   "u": "https://www.franceinfo.fr/monde/europe/allemagne/le-bilan-de-l-effondrement-d-un-immeuble-en-allemagne-grimpe-a-huit-morts_8349668.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-30T09:50:07+00:00",
+   "img": "https://www.franceinfo.fr/pictures/9v_2hUBMOMndmt4h6FM6WWOr6Tw/0x14:1024x590/432x243/filters:format(jpg)/2026/12/30/6b34d086a46cb688093362.jpg"
+  },
+  {
+   "t": "Prime au rétrofit : l’aide de l’État définitivement supprimée au 1er janvier 2027",
+   "d": "Le décret a été publié au Journal officiel ce mercredi 30 décembre. La prime au rétrofit est supprimée au 1er janvier 2027. Seules les conversions facturées au plus tard ce jeudi 31 décembre y ont encore droit.",
+   "u": "https://www.numerama.com/vroom/2410079-prime-au-retrofit-laide-de-letat-definitivement-supprimee-au-1er-janvier-2027.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-30T09:28:05+00:00",
+   "img": ""
+  },
+  {
+   "t": "« Il m’est désormais difficile de suivre » : il avait battu l’IA d’OpenAI en 2025, ce champion de code raconte comment elle l’a dépassé",
+   "d": "En juillet 2025, le Polonais Przemysław Dębiak était le seul humain à finir devant l'IA d'OpenAI lors de la finale mondiale d'AtCoder. Fin décembre 2026, il a raconté sur X son année face à l'IA générative : la défaite des humains qu'il a commentée en direct, puis les tests où il mesure lui-même l'avance prise par les modèles. La discipline et sa propre pratique ont irrémédiablement changé.",
+   "u": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-30T09:24:02+00:00",
+   "img": ""
+  },
+  {
+   "t": "Un lot de saumon fumé vendu par Intermarché rappelé pour risque de listériose",
+   "d": "Le site appelle les consommateurs à \"ne plus consommer\" le lot et à \"rapporter le produit au point de vente\". Les personnes qui l'auraient consommé et qui présenteraient des symptômes \"sont invitées à consulter leur médecin traitant\", explique Rappel Conso.",
+   "u": "https://www.franceinfo.fr/sante/alimentation/un-lot-de-saumon-fume-vendu-par-intermarche-rappele-pour-risque-de-listeriose_8349578.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-30T09:23:56+00:00",
+   "img": "https://www.franceinfo.fr/pictures/cRxH6GmjEpvuSGZQzQO8PHNsmoQ/0x106:1024x682/432x243/filters:format(jpg)/2026/12/30/6b34c12b045c5684821412.jpg"
+  },
+  {
+   "t": "Fugue d'une adolescente dans les Ardennes : la jeune fille de 14 ans retrouvée",
+   "d": "Une adolescente de 14 ans était recherchée depuis mardi 29 décembre dans le secteur de Charleville-Mézières (Ardennes) après une fugue signalée la veille. La gendarmerie avait diffusé un appel à témoins. Elle a finalement été retrouvée.",
+   "u": "https://france3-regions.franceinfo.fr/grand-est/ardennes/charleville-mezieres/une-adolescente-de-14-ans-recherchee-dans-les-ardennes-apres-une-fugue-3472832.html",
+   "src": "France 3 Grand Est",
+   "cat": "Reims",
+   "at": "2026-12-30T09:21:53+00:00",
+   "img": "https://france3-regions.franceinfo.fr/image/pRmNmHTrP9fUkmcM6lIBzjW1BN0/930x620/filters:format(webp)/regions/2026/12/30/6b34cd073cc3e195925788.jpg"
+  },
+  {
+   "t": "Des frappes russes provoquent une panne d'électricité totale dans le centre de l'Ukraine, des centaines de mineurs bloqués sous terre",
+   "d": "La compagnie régionale d'électricité n'a pas précisé quand le courant serait rétabli. La population ukrainienne doit éviter les déplacements non indispensables.",
+   "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/des-frappes-russes-causent-une-panne-d-electricite-totale-dans-le-centre-de-l-ukraine-223-mineurs-sont-bloques-sous-terre_8349470.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-30T09:10:58+00:00",
+   "img": "https://www.franceinfo.fr/pictures/WMS84ZfX6Sam4IFLOFQ9-W8MlIc/0x189:1920x1269/432x243/filters:format(jpg)/2026/12/30/6b349fa66d4e2004428219.jpg"
+  },
+  {
+   "t": "GTA 6 : Rockstar aurait discrètement durci son système de romance, et les joueurs sont mécontents",
+   "d": "Rockstar Games aurait apporté des changements au système de romance dans GTA 6, qui permet d'entretenir la relation entre Jason et Lucia. Il serait encore plus punitif qu'avant.",
+   "u": "https://www.numerama.com/pop-culture/2410077-gta-6-rockstar-aurait-discretement-durci-son-systeme-de-romance-et-les-joueurs-sont-mecontents.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-30T09:02:00+00:00",
+   "img": ""
+  },
+  {
+   "t": "Le patron de l’IA de Meta, Alexandr Wang, s’excuse après avoir qualifié les humains d’« attardés »",
+   "d": "« On est vraiment des attardés. Les humains sont tellement stupides. L’IA sera à coup sûr meilleure que les humains pour monter des entreprises », avait lancé le dirigeant de 29 ans l’été dernier devant des fondateurs de start-up de la Silicon Valley.",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/30/le-patron-de-l-ia-de-meta-alexandr-wang-s-excuse-apres-avoir-qualifie-les-humains-d-attardes_6826566_4408996.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-30T08:54:21+00:00",
+   "img": "https://img.lemde.fr/2026/12/30/158/0/5000/2500/644/322/60/0/98ac2bb_upload-1-1xqfov37a7lb-2026-09-23t231606z-1536784864-rc2bpnamc6eo-rtrmadp-3-meta-platforms-conference.JPG"
+  },
+  {
+   "t": "EN DIRECT, guerre en Ukraine : Kiev attaque Sébastopol, en Crimée ; le bilan de l’attaque nocturne dans la capitale s’alourdit",
+   "d": "Des explosions ont été entendues à Sébastopol au cours de la nuit. Le gouverneur installé par Moscou affirmait encore, mercredi matin, que la défense antiaérienne et des groupes mobiles repoussaient des drones ukrainiens dans la péninsule, annexée par la Russie en 2014.",
+   "u": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-le-pays-attaque-sebastopol-en-crimee-occupee-le-bilan-de-l-attaque-nocturne-a-kiev-s-alourdit_6825724_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-30T08:51:21+00:00",
+   "img": "https://img.lemde.fr/2026/12/30/85/0/1200/600/644/322/60/0/986b86f_ftp-1-b4zfkd7mcw1r-2026-12-30t074237z-642063648-rc27ipanhwpi-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG"
+  },
+  {
+   "t": "Fallout 4 cache une fin alternative inspirée de Dune, oubliée depuis 10 ans",
+   "d": "Plus de dix ans après sa sortie, Fallout 4 continue de réserver quelques surprises. Des datamineurs ont découvert les traces d'une fin alternative très étrange, qui aurait envoyé les joueuses et les joueurs dans un univers inspiré de Dune.",
+   "u": "https://www.numerama.com/pop-culture/2410097-fallout-4-cache-une-fin-alternative-inspiree-de-dune-oubliee-depuis-10-ans.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-30T08:47:02+00:00",
+   "img": ""
+  },
+  {
+   "t": "Page noire et cheveux roses : un hacker a défiguré les sites de l’Assemblée nationale et des élections législatives, et revendique aussi le vol du cadastre",
+   "d": "Les deux sites étaient en maintenance ce mercredi 30 décembre au matin, après avoir affiché pendant plusieurs heures une page noire signée d'un pirate. La veille, le même pseudonyme revendiquait le vol de 81 millions d'enregistrements du cadastre.",
+   "u": "https://www.numerama.com/cyberguerre/2410099-page-noire-et-cheveux-roses-un-hacker-a-defigure-les-sites-de-lassemblee-nationale-et-des-elections-legislatives-et-revendique-aussi-le-vol-du-cadastre.html",
+   "src": "Numerama",
+   "cat": "Tech",
+   "at": "2026-12-30T08:39:42+00:00",
+   "img": ""
+  },
+  {
+   "t": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d’année",
+   "d": "Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée de piratages. Et ce n'est sans doute que le début.",
+   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-30T08:35:43+00:00",
+   "img": "https://www.franceinfo.fr/pictures/I6PnymQJRLJXDfDtpANMyI5brr4/0x286:5500x3380/432x243/filters:format(jpg)/2026/12/29/6b337107233cb887658539.jpg"
+  },
+  {
+   "t": "\"C'est le peuple qui souffre et c'est terrible\" : à Miami, les timides critiques de la communauté cubaine après les frappes américaines sur La Havane",
    "d": "Alors que la communauté internationale appelle à ne pas continuer les attaques contre Cuba, les ressortissants cubains installés aux États-Unis ont des réactions divergentes face à l'intervention de leur président.",
    "u": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/reportage-c-est-le-peuple-qui-souffre-et-c-est-terrible-a-miami-la-communaute-cubaine-divisee-apres-la-frappe-de-donald-trump-sur-la-havane_8349440.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
-   "at": "2026-12-30T07:58:20+00:00",
+   "at": "2026-12-30T08:17:04+00:00",
    "img": "https://www.franceinfo.fr/pictures/WxQfzf3W8lo8amlpC9sKGyNv3M4/0x203:3900x2396/432x243/filters:format(jpg)/2026/12/30/6b34a4937eef8800298664.jpg"
-  },
-  {
-   "t": "La capitale ukrainienne Kiev attaquée quelques heures avant la trêve du Nouvel An",
-   "d": "D'après le maire de la ville, Vitali Klitschko, deux sites de la rive est du Dniepr, le fleuve qui traverse Kiev, ont été touchés.",
-   "u": "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-capitale-ukrainienne-kiev-attaquee-quelques-heures-avant-la-treve-du-nouvel-an_8349584.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-30T07:57:48+00:00",
-   "img": "https://www.franceinfo.fr/pictures/rOIFvSk3ouayV00GppViJsFKipo/0x0:1024x576/432x243/filters:format(jpg)/2026/12/30/6b34b969820e4580655293.jpg"
   },
   {
    "t": "« La magie a disparu » : des joueurs de World of Warcraft Forever commencent déjà à quitter le jeu après avoir atteint le niveau 60",
@@ -38,24 +146,6 @@
    "img": "https://img.lemde.fr/2024/01/29/250/0/3000/1500/644/322/60/0/25fcee9_1706537776796-media-appel-ia-7.jpg"
   },
   {
-   "t": "Mesures floues, revirements et \"convergences\" avec Sarah Knafo… La mauvaise passe médiatique de David Lisnard",
-   "d": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de Cannes peine à clarifier sa politique.",
-   "u": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-30T07:28:31+00:00",
-   "img": "https://www.franceinfo.fr/pictures/YNAZHdWjXbl3geSdHwl7eB514Oc/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/29/6b341fb98b7be359719998.jpg"
-  },
-  {
-   "t": "Cyril Hanouna devient la personnalité télé préférée des Français, selon le classement du \"Figaro TV Magazine\"",
-   "d": "Karine Le Marchand (M6) et Jean-Luc Reichmann (TF1) complètent le podium, alors que Cyril Féraud (France Télévisions), leader en 2025, rétrograde à la quatrième place.",
-   "u": "https://www.franceinfo.fr/culture/tv/cyril-hanouna-devient-la-personnalite-tele-preferee-des-francais-selon-le-classement-du-figaro-tv-magazine_8349512.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-30T07:25:58+00:00",
-   "img": "https://www.franceinfo.fr/pictures/bKTo99pQN4FXS5uY5hsNuvJ4YHE/0x0:1800x1012/432x243/filters:format(jpg)/2026/12/30/6b34ace1b9694020143395.jpg"
-  },
-  {
    "t": "Avengers Doomsday : Disney a trouvé un nouveau moyen honteux pour attirer les fans au cinéma",
    "d": "Après le format concurrent à l'IMAX, les versions Extended et les scènes bonus, Disney a trouvé un nouveau moyen de forcer les fans à aller revoir Avengers: Doomsday. Aux États-Unis, il sera possible d'activer des commentaires audio des réalisateurs dès ce vendredi 1er janvier.",
    "u": "https://www.numerama.com/pop-culture/2410049-avengers-doomsday-disney-a-trouve-un-nouveau-moyen-honteux-pour-attirer-les-fans-au-cinema.html",
@@ -74,8 +164,8 @@
    "img": ""
   },
   {
-   "t": "\"Je commence vraiment à ressentir beaucoup de colère, de frustration\", témoigne le frère de Christophe Gleizes, détenu en Algérie",
-   "d": "L'attente est \"insupportable et elle est de longue haleine\", raconte Maxime Gleizes, mardi sur France Inter. Le journaliste français Christophe Gleizes a été arrêté en Algérie en mai 2024 puis condamné en 2025 à sept ans de prison pour \"apologie du terrorisme\"",
+   "t": "\"On sent qu'il n’y a plus d'espoir\" : le frère de Christophe Gleizes témoigne et lance un appel à l\"aide au PSG",
+   "d": "L'attente est \"insupportable et elle est de longue haleine\", raconte Maxime Gleizes, mercredi sur France Inter. Le journaliste français Christophe Gleizes a été arrêté en Algérie en mai 2024 puis condamné en 2025 à sept ans de prison pour \"apologie du terrorisme\"",
    "u": "https://www.franceinfo.fr/culture/livres/emprisonnement-du-journaliste-christophe-gleizes-en-algerie/il-va-bien-mais-on-sent-qu-il-n-y-a-plus-d-espoir-se-desole-le-frere-de-christophe-gleizes-detenu-en-algerie_8349554.html#xtor=RSS-3-[lestitres]",
    "src": "franceinfo",
    "cat": "France",
@@ -119,15 +209,6 @@
    "img": "https://www.franceinfo.fr/pictures/arsMwuTUIE_p5P29wvZl_B5kFF8/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/28/6b32941ccee61311297380.png"
   },
   {
-   "t": "\"Le format papier résiste à l'envahisseur du numérique\" : les cartes de vœux s'offrent une seconde jeunesse",
-   "d": "À l'heure des SMS et des réseaux sociaux, la carte de vœux physique est de plus en plus plébiscitée. Près d'un Français sur deux compte en offrir une en 2026.",
-   "u": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-le-format-papier-resiste-a-l-envahisseur-du-numerique-les-cartes-de-v-ux-s-offrent-une-seconde-jeunesse_8321415.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-30T06:19:34+00:00",
-   "img": "https://www.franceinfo.fr/pictures/vP_pryb6e2UqA_I_1b2cc4LUG_A/0x0:4032x2268/432x243/filters:format(jpg)/2026/12/29/6b33ff70c940f410493005.jpg"
-  },
-  {
    "t": "Seixas, Malonga, Fils, Wembanyama : 2026, année de prise de pouvoir de jeunes Français à la précocité inédite",
    "d": "Ils s'appellent Paul Seixas, Victor Wembanyama, Arthur Fils, Louis Bielle-Biarrey, Dominique Malonga, Elena Colas, Désiré Doué ou encore Mary-Ambre Moluh. Ils ont entre 16 et 23 ans, et sont déjà le présent du sport français, tout en représentant un futur plus que prometteur. En alignant des performances au plus haut niveau mondial, ils affolent les compteurs de précocité.",
    "u": "https://www.franceinfo.fr/sports/seixas-malonga-fils-wembanyama-2026-annee-de-prise-de-pouvoir-de-jeunes-francais-a-la-precocite-inedite_8348573.html#xtor=RSS-3-%5Bsports%5D",
@@ -137,13 +218,13 @@
    "img": "https://www.franceinfo.fr/pictures/lFpUghAdDbIOwsGR3CCzDE-5zlo/213x0:2517x4096/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/17/6b23c75382db5927866585.jpg"
   },
   {
-   "t": "Les sites de l'Assemblée nationale et des élections législatives piratés",
-   "d": "Les deux sites ont été l'objet d'une cyberattaque dans la nuit de mardi à mercredi et sont depuis inaccessibles.",
-   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-pirates_8349425.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
+   "t": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette",
+   "d": "Pour finir l’année 2026 en douceur et commencer 2027 avec des idées et de l’espoir, une sélection de films et de podcasts de l’équipe du podcast « Chaleur humaine »",
+   "u": "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
+   "src": "Le Monde",
    "cat": "France",
-   "at": "2026-12-30T05:21:43+00:00",
-   "img": "https://www.franceinfo.fr/pictures/HrCdizjNaqssfRNhgPQimXfod0I/0x94:1200x769/432x243/filters:format(jpg)/2026/12/30/6b3494cf6493b018506889.jpg"
+   "at": "2026-12-30T05:30:04+00:00",
+   "img": "https://img.lemde.fr/2026/12/21/750/0/3000/1500/644/322/60/0/c442e7d_upload-1-x74ndhi3mfz6-chaleur-humaine-motif-noel-carre.jpg"
   },
   {
    "t": "Pas d’autoroute ni de pluie ou de grand froid : MKBHD teste son Tesla Cybercab et pointe ses limites",
@@ -153,15 +234,6 @@
    "cat": "Tech",
    "at": "2026-12-30T05:17:29+00:00",
    "img": ""
-  },
-  {
-   "t": "En Egypte, l’heure de vérité pour le site d’information « Mada Masr », épine dans le pied du régime Al-Sissi",
-   "d": "Rare média indépendant encore en activité en Egypte, le site joue sa survie, mercredi 30 décembre, lors d’un procès en appel. En première instance, la justice avait ordonné sa fermeture pour défaut de licence. Depuis sa création en 2013, l’organe d’informations, à l’origine de nombreux scoops retentissants, est la cible d’une campagne de harcèlement des autorités.",
-   "u": "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-30T05:00:31+00:00",
-   "img": "https://img.lemde.fr/2026/11/09/404/0/4845/2422/644/322/60/0/6293840_ftp-1-wc8tngngxext-52571047623b46a7876b152908fb8323-2-545e2309571643e2a330281651ed2645.jpg"
   },
   {
    "t": "Bombardements américains à Cuba : au Conseil de sécurité de l’ONU, les Etats-Unis rejouent, de manière peu crédible, la crise des missiles de 1962",
@@ -191,15 +263,6 @@
    "img": "https://www.franceinfo.fr/pictures/SSH-2U6O9QyA4HCs6CV-PoJ0ry8/208x69:1831x982/432x243/filters:format(jpg)/2026/12/18/6b2511b23083a520524064.jpg"
   },
   {
-   "t": "\"Le coût d'une attaque a drastiquement diminué\" : pourquoi les cyberattaques se multiplient en cette fin d’année",
-   "d": "Entre le développement d'IA spécialisées en cyberattaques, la découverte régulière de failles de sécurité critiques et la persistance de vulnérabilités élémentaires, tous les ingrédients sont réunis pour un raz-de-marée de piratages. Et ce n'est sans doute que le début.",
-   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-cout-d-une-attaque-a-drastiquement-diminue-pourquoi-les-cyberattaques-se-multiplient-en-cette-fin-d-annee_8348294.html#xtor=RSS-3-[lestitres]",
-   "src": "franceinfo",
-   "cat": "France",
-   "at": "2026-12-30T04:59:37+00:00",
-   "img": "https://www.franceinfo.fr/pictures/I6PnymQJRLJXDfDtpANMyI5brr4/0x286:5500x3380/432x243/filters:format(jpg)/2026/12/29/6b337107233cb887658539.jpg"
-  },
-  {
    "t": "Thermostat obligatoire dans les logements neufs, hausse du prix du gaz, revalorisation des pensions de retraite… Ce qui change en janvier",
    "d": "Chaque début d'année marque l'entrée en vigueur de nouvelles mesures affectant directement le quotidien et le budget des Français.",
    "u": "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-[lestitres]",
@@ -216,15 +279,6 @@
    "cat": "France",
    "at": "2026-12-30T04:30:10+00:00",
    "img": "https://img.lemde.fr/2026/12/23/683/708/7257/3629/644/322/60/0/93f5655_upload-1-qrwu3mp2zjyx-afp-20260925-c9bx2bk-v2-highres-francevaticanreligionpope.jpg"
-  },
-  {
-   "t": "EN DIRECT, guerre en Ukraine : un mort et un blessé dans de nouvelles attaques contre Kiev",
-   "d": "Une pause de quarante-huit heures dans les combats – la deuxième des trois trêves de Noël et du Nouvel An négociées sous l’égide des Etats-Unis – doit entrer en vigueur mercredi soir.",
-   "u": "https://www.lemonde.fr/international/live/2026/12/30/en-direct-guerre-en-ukraine-un-mort-et-un-blesse-dans-de-nouvelles-attaques-contre-kiev_6825724_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-30T04:15:25+00:00",
-   "img": "https://img.lemde.fr/2026/12/30/487/0/5842/2921/644/322/60/0/7166343_ftp-1-aqmoxd3fupau-afp-e3m38tc.jpg"
   },
   {
    "t": "L’Europe ferme une partie de ses marchés aux produits issus de terres déforestées, une mesure phare du pacte vert",
@@ -263,15 +317,6 @@
    "img": "https://img.lemde.fr/2026/12/30/113/0/4256/2128/644/322/60/0/484cc79_upload-1-xrjobb1ubyvn-afp-20101208-par3649548-v2001-highres-interneteconomiefinance.jpg"
   },
   {
-   "t": "Google victime du vol de secrets de fabrication de ses modèles d’IA Gemini 4",
-   "d": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-29T22:59:23+00:00",
-   "img": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG"
-  },
-  {
    "t": "La Chine part à la conquête des sports d'hiver",
    "d": "En Chine, le ski connaît un essor spectaculaire. Le pays compte déjà 748 stations et 26 millions de skieurs, encouragés par les subventions publiques et la gratuité pour certains écoliers. Pékin veut désormais démocratiser les sports d’hiver, mais aussi former de futurs champions capables de briller aux Jeux olympiques.",
    "u": "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bsports%5D",
@@ -279,6 +324,15 @@
    "cat": "Sport",
    "at": "2026-12-29T22:12:17+00:00",
    "img": "https://www.franceinfo.fr/pictures/NJckHrKGsZnoFOZF_mXmitEHKAk/0x33:1349x791/432x243/filters:format(jpg)/2026/12/29/6b34247c02edf965928872.jpg"
+  },
+  {
+   "t": "Le jeu vidéo de navigation Virtual Regatta victime d'une cyberattaque, des données personnelles des joueurs dérobées",
+   "d": "L'éditeur du jeu explique que les adresses mails, pseudos ou encore le pays d'origine des joueurs ont été copiés. La cyberattaque a eu lieu entre dimanche et lundi.",
+   "u": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-jeu-video-de-navigation-virtual-regatta-victime-d-une-cyberattaque-des-donnees-personnelles-des-joueurs-derobees_8349047.html#xtor=RSS-3-[lestitres]",
+   "src": "franceinfo",
+   "cat": "France",
+   "at": "2026-12-29T20:30:33+00:00",
+   "img": "https://www.franceinfo.fr/pictures/ctT3v_L2mH3zJhe__JS7JwDFjhI/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/29/6b34172a2e961544274803.jpg"
   },
   {
    "t": "Des Ardennes à Cuba, la solidarité pourra-t-elle continuer après l'attaque américaine ?",
@@ -306,60 +360,6 @@
    "cat": "Reims",
    "at": "2026-12-29T17:45:54+00:00",
    "img": "https://france3-regions.franceinfo.fr/image/7QdCqrbeta-N3ucs7r3Bo91KDgg/930x620/filters:format(webp)/regions/2026/12/29/6b33bfff369cb685522548.jpg"
-  },
-  {
-   "t": "Bambu Lab P1S : l’excellente imprimante 3D dans sa version Combo avec l’AMS 2 Pro est à moins de 500 €",
-   "d": "[Deal du jour] Bambulab baisse de 50 € le prix de son imprimante 3D P1S vendue avec l'AMS 2 Pro, le module qui gère quatre bobines de filament et les sèche. Le pack passe à 499 € au lieu de 549 €.",
-   "u": "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-29T17:20:00+00:00",
-   "img": ""
-  },
-  {
-   "t": "Meilleures alternatives à Tesla en 2026 : 12 voitures électriques face aux Model 3, Y, S et X",
-   "d": "L'époque où Tesla faisait cavalier seul dans l'offre des voitures électriques est de l'histoire ancienne. Aujourd'hui, le parc (Model 3, X, Y et S) fait face à une offre solide de voitures électriques venant d'autres constructeurs. Voici nos alternatives pour chaque modèle de la gamme.",
-   "u": "https://www.numerama.com/vroom/1978089-quelles-sont-les-meilleures-alternatives-a-tesla-en-2026-nos-selections-pour-chaque-modele.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-29T17:06:30+00:00",
-   "img": ""
-  },
-  {
-   "t": "Pour bâtir l’avenir de la saga Star Wars, Dave Filoni parie sur la formule de 1977",
-   "d": "Dans une interview accordée au magazine SFX, relayée ce lundi 28 décembre par GamesRadar, Dave Filoni, président de Lucasfilm, explique vouloir faire de la guerre entre Thrawn et la Nouvelle République, au cœur de la saison 2 d'Ahsoka, le décor d'autres récits Star Wars.",
-   "u": "https://www.numerama.com/pop-culture/2409681-pour-batir-lavenir-de-la-saga-star-wars-dave-filoni-parie-sur-la-formule-de-1977.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-29T16:56:47+00:00",
-   "img": ""
-  },
-  {
-   "t": "Springer Nature paralysé depuis Noël : plus de 3 000 revues scientifiques toujours inaccessibles",
-   "d": "Depuis le 24 décembre, les sites liés à l’éditeur Springer Nature sont inaccessibles. Une panne liée à un « incident de cybersécurité », dont l’éditeur n’a pas détaillé la nature, et qui inquiète le milieu de la recherche.",
-   "u": "https://www.numerama.com/tech/2409401-springer-nature-paralyse-depuis-noel-plus-de-3-000-revues-scientifiques-toujours-inaccessibles.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-29T16:55:11+00:00",
-   "img": ""
-  },
-  {
-   "t": "\"Mon message était mauvais, mais je n'ai jamais voulu manquer de respect au club\" : pourquoi Wesley Fofana est pris en grippe par les supporters de Chelsea",
-   "d": "Le défenseur français, critiqué pour avoir tenu des propos inappropriés lors d'une interview fin novembre, s'est excusé publiquement, mardi.",
-   "u": "https://www.franceinfo.fr/sports/foot/premier-league/mon-message-etait-mauvais-mais-je-n-ai-jamais-voulu-manquer-de-respect-au-club-pourquoi-wesley-fofana-est-pris-en-grippe-par-les-supporters-de-chelsea_8348720.html#xtor=RSS-3-%5Bsports%5D",
-   "src": "franceinfo Sport",
-   "cat": "Sport",
-   "at": "2026-12-29T16:22:00+00:00",
-   "img": "https://www.franceinfo.fr/pictures/7fa4TDz1fP0JCNYhyg7nIgukCHs/0x0:1024x576/432x243/filters:format(jpg)/2026/12/29/6b33cf543d3b6083382563.jpg"
-  },
-  {
-   "t": "Harry Potter sur HBO : tous les détails cachés et clins d’œil que vous avez peut-être manqués dans les deux premiers épisodes",
-   "d": "La série Harry Potter de HBO ne manque pas de petits détails destinés aux fans de la saga. En seulement deux épisodes, les plus attentifs auront sûrement pointé leur TV du doigt plusieurs fois. Voici les clins d'œil, références et autres secrets dissimulés dans les deux premiers épisodes.",
-   "u": "https://www.numerama.com/pop-culture/2409691-harry-potter-sur-hbo-tous-les-details-caches-et-clins-doeil-que-vous-avez-peut-etre-manques-dans-les-deux-premiers-episodes.html",
-   "src": "Numerama",
-   "cat": "Tech",
-   "at": "2026-12-29T16:13:37+00:00",
-   "img": ""
   }
  ]
 }
