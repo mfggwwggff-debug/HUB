@@ -1,6 +1,24 @@
 {
- "at": "2026-12-30T00:11:32.425830+00:00",
+ "at": "2026-12-30T02:11:39.198137+00:00",
  "items": [
+  {
+   "t": "Le Brésil, interdit d’exporter sa viande et son miel vers l’Union européenne, envisage des mesures de « réciprocité »",
+   "d": "Brasilia dénonce un traitement discriminatoire de l’UE et menace d’utiliser tous les recours juridiques pour défendre ses exportations agricoles.",
+   "u": "https://www.lemonde.fr/economie/article/2026/12/30/le-bresil-interdit-d-exporter-sa-viande-et-son-miel-vers-l-union-europeenne-envisage-des-mesures-de-reciprocite_6826417_3234.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-30T00:36:25+00:00",
+   "img": "https://img.lemde.fr/2026/12/30/308/0/3691/1845/644/322/60/0/b3d061d_upload-1-t5yvtf3o2frk-2026-01-07t120046z-1746562632-rc2ciia39i7c-rtrmadp-3-global-beef-brazil.JPG"
+  },
+  {
+   "t": "Google victime d’un vol de secrets de fabrication de ses modèles d’IA Gemini 4",
+   "d": "Le groupe travaille avec le FBI pour identifier l’auteur du vol, qui a exploité « une vulnérabilité impliquant un identifiant d’employé » pour s’introduire dans un espace en ligne isolé, réservé aux tests.",
+   "u": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2026-12-29T22:59:23+00:00",
+   "img": "https://img.lemde.fr/2026/10/13/305/0/5000/2500/644/322/60/0/140454f_ftp-1-ptvclipshr9i-2026-10-13t160324z-1336090057-rc29yjada4c6-rtrmadp-3-google-ai.JPG"
+  },
   {
    "t": "Google annonce qu'un pirate a copié des secrets de fabrication de son IA",
    "d": "L'intrus a accédé à \"des copies de code\" de deux modèles, baptisés Gemini 4 Hydrogen et Gemini 4 Charbon. La maison mère de Google a déclaré l'intrusion dans la catégorie boursière des incidents de cybersécurité \"importants\".",
@@ -81,15 +99,6 @@
    "cat": "France",
    "at": "2026-12-29T20:46:43+00:00",
    "img": "https://www.franceinfo.fr/pictures/uvMItS9UQv4o50HXH6-AvkB4fXU/0x0:5907x3322/432x243/filters:format(jpg)/2026/12/29/6b341ad55b952492416475.jpg"
-  },
-  {
-   "t": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-   "d": "Le skipper breton, qui a réfuté toutes les accusations en première instance, dit avoir pris cette décision pour préserver sa famille et ses proches, « qui ont beaucoup souffert des procédures ».",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-29T20:38:08+00:00",
-   "img": "https://img.lemde.fr/2026/11/09/0/0/3543/1771/644/322/60/0/8672a3f_ftp-1-lirzl57mst3t-afp-d6vx3zq.jpg"
   },
   {
    "t": "Frappes américaines sur Cuba : à l'ONU, les Etats-Unis exhortés à s'abstenir de toute nouvelle attaque",
@@ -297,15 +306,6 @@
    "cat": "Reims",
    "at": "2026-12-29T15:15:44+00:00",
    "img": "https://france3-regions.franceinfo.fr/image/tNmMhCQX2b9Jlfux-1uGWStaYaM/930x620/filters:format(webp)/regions/2026/12/29/6b33c82e6ec6c489562856.jpg"
-  },
-  {
-   "t": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
-   "d": "Neuf jours après sa libération sous bracelet électronique, à la suite d’une erreur de procédure, ce quadragénaire originaire de la Seine-Saint-Denis, soupçonné d’être l’un des plus importants trafiquants de drogue de France, a disparu.",
-   "u": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-29T14:59:18+00:00",
-   "img": "https://img.lemde.fr/2026/12/16/897/0/5379/2689/644/322/60/0/114dfe9_upload-1-9ylrgpdhhdwn-afp-20251112-83qv2c6-v1-highres-franceprisonjustice.jpg"
   },
   {
    "t": "L’ID. Up aperçue sans camouflage : voici à quoi ressemble la prochaine citadine à 20 000 euros de Volkswagen",
