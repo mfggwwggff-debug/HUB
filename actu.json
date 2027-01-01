@@ -1,6 +1,24 @@
 {
- "at": "2027-01-01T01:21:48.939936+00:00",
+ "at": "2027-01-01T03:21:54.663679+00:00",
  "items": [
+  {
+   "t": "Washington augmente les droits de douane sur les voitures provenant du Canada, Ottawa dénonce des mesures « injustifiées »",
+   "d": "Un autre décret présidentiel met en place un taux réduit à 10 % pour les constructeurs qui entameraient des démarches pour augmenter ou créer des capacités de production aux Etats-Unis, avant la fin de l’année 2027.",
+   "u": "https://www.lemonde.fr/international/article/2027/01/01/washington-augmente-les-droits-de-douane-sur-les-voitures-provenant-du-canada-ottawa-denonce-des-mesures-injustifiees_6827143_3210.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2027-01-01T01:56:56+00:00",
+   "img": "https://img.lemde.fr/2025/02/02/446/0/5352/2676/644/322/60/0/7419659_ftp-import-images-1-h3kqmwgdjy4b-5918647-01-06.jpg"
+  },
+  {
+   "t": "Cyberattaques en série contre les services publics : le gouvernement annonce une réunion de crise lundi",
+   "d": "En réaction à ces intrusions répétées, qui peuvent mener à des vols de données personnelles, l’exécutif a décidé d’interrompre certains services numériques, « le temps de corriger les failles et d’empêcher la propagation de l’attaque ».",
+   "u": "https://www.lemonde.fr/pixels/article/2027/01/01/cyberattaques-en-serie-contre-les-services-publics-le-gouvernement-annonce-une-reunion-de-crise-lundi_6827110_4408996.html",
+   "src": "Le Monde",
+   "cat": "France",
+   "at": "2027-01-01T01:32:30+00:00",
+   "img": "https://img.lemde.fr/2026/12/31/453/0/5434/2717/644/322/60/0/5296972_ftp-1-62oqnm2qzv5u-afp-e3qh2cr.jpg"
+  },
   {
    "t": "A l’occasion de ses derniers vœux, Emmanuel Macron défend son bilan et loue « l’esprit de résistance »",
    "d": "Le chef de l’Etat a prononcé jeudi soir ses derniers vœux depuis l’Elysée. Il s’est attaché à défendre longuement son action politique, tout en admettant n’avoir « pas tout réussi ». Et a promis fidélité à la France et aux Français.",
@@ -45,15 +63,6 @@
    "cat": "France",
    "at": "2026-12-31T17:53:03+00:00",
    "img": "https://www.franceinfo.fr/pictures/BZHU0Q-heYB5XGIKhZzbX_wgO0s/0x0:1200x675/432x243/filters:format(jpg)/2026/12/31/6b367fc0f2561648784187.jpg"
-  },
-  {
-   "t": "Cyberattaque du site de l’Assemblée nationale : des données personnelles de visiteurs potentiellement compromises ; pas d’informations volées sur les députés",
-   "d": "Selon un communiqué de l’Assemblée, la plupart des données qui ont pu être extraites lors de la cyberattaque dans la nuit de mardi à mercredi « étaient déjà publiques ». Le site Internet devrait être à nouveau accessible « dans les plus brefs délais », selon l’institution.",
-   "u": "https://www.lemonde.fr/pixels/article/2026/12/31/cyberattaque-du-site-de-l-assemblee-nationale-des-donnees-personnelles-de-visiteurs-potentiellement-compromises-pas-d-informations-volees-sur-les-deputes_6827010_4408996.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-31T17:50:22+00:00",
-   "img": "https://img.lemde.fr/2023/05/31/297/0/5472/2736/644/322/60/0/e08daaf_1685535640242-000-1pj90d.jpg"
   },
   {
    "t": "Un double carambolage fait une trentaine de blessés dont 10 graves sur l'A64 dans les Pyrénées-Atlantiques",
@@ -288,15 +297,6 @@
    "cat": "France",
    "at": "2026-12-31T14:13:52+00:00",
    "img": "https://www.franceinfo.fr/pictures/B5syMhHFlj1LS13EsPp6WI69Sbc/0x63:1200x738/432x243/filters:format(jpg)/2026/12/31/6b365c99138bf742072166.jpg"
-  },
-  {
-   "t": "Chez les Cubains de Miami, l’espoir tenace d’une chute du castrisme : « J’ai voté pour Trump parce qu’il combat les communistes »",
-   "d": "Une partie de la diaspora cubaine a salué les frappes américaines sur le port de La Havane du 28 décembre, fidèle à son anticommunisme né du rejet de la révolution castriste. Mais derrière l’euphorie de ces exilés qui ne rêvent plus d’un retour au pays, les nouvelles générations, plus américanisées, privilégient une solution négociée.",
-   "u": "https://www.lemonde.fr/international/article/2026/12/31/chez-les-cubains-de-miami-l-espoir-tenace-d-une-chute-du-castrisme-j-ai-vote-pour-trump-parce-qu-il-combat-les-communistes_6826989_3210.html",
-   "src": "Le Monde",
-   "cat": "France",
-   "at": "2026-12-31T14:00:06+00:00",
-   "img": "https://img.lemde.fr/2026/12/31/690/0/2400/1200/644/322/60/0/097c148_upload-1-jsa50q5yisfp-12302026-lemonde-0025.jpg"
   },
   {
    "t": "« Le marché s’oriente vers une consommation réactive » : Harry Potter sur HBO Max fait jusqu’à +423 % d’inscriptions en un seul week-end",
